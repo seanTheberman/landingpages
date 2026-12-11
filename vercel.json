@@ -4,6 +4,26 @@
   "rewrites": [
     {
       "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cavan.*"
+        }
+      ],
+      "destination": "/cavan/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin.*"
+        }
+      ],
+      "destination": "/dublin/"
+    },
+    {
+      "source": "/",
       "destination": "/home/"
     }
   ]

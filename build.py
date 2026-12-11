@@ -107,13 +107,15 @@ def main():
     counties = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "data").glob("*.json"))}
 
     def canonical_for(slug):
+        # Without a listed domain, "/" = root of whichever domain serves the page.
         hosts = domains_cfg.get(slug) or []
-        return f"https://{hosts[0]}/" if hosts else f"/{slug}/"
+        return f"https://{hosts[0]}/" if hosts else "/"
 
     def county_url(slug):
         if slug not in counties:
             return None
-        return canonical_for(slug)
+        hosts = domains_cfg.get(slug) or []
+        return f"https://{hosts[0]}/" if hosts else f"/{slug}/"
 
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["j2", "html"]))
     tpl = env.get_template("county.html.j2")
@@ -141,6 +143,9 @@ def main():
             raise SystemExit(f"domains.json maps to '{slug}' but data/{slug}.json does not exist")
         for host in hosts:
             rewrites.append({"source": "/", "has": [{"type": "host", "value": host}], "destination": f"/{slug}/"})
+    # Any other domain containing the county name (e.g. bercertdublin10.ie) opens that county.
+    for slug in counties:
+        rewrites.append({"source": "/", "has": [{"type": "host", "value": f".*{slug}.*"}], "destination": f"/{slug}/"})
     rewrites.append({"source": "/", "destination": "/home/"})
     vercel = {"cleanUrls": True, "trailingSlash": True, "rewrites": rewrites}
     (ROOT / "vercel.json").write_text(json.dumps(vercel, indent=2) + "\n")
@@ -154,7 +159,7 @@ def main():
     (ROOT / "home" / "index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BER Cert Ireland | {BRAND}</title><meta name="robots" content="noindex">
-<script>(function(){{var m={json.dumps(host_map)};var s=m[location.hostname];if(s)location.replace("/"+s+"/");}})();</script>
+<script>(function(){{var m={json.dumps(host_map)};var c={json.dumps(list(counties))};var h=location.hostname.toLowerCase();var s=m[h]||c.filter(function(x){{return h.indexOf(x)>-1;}})[0];if(s)location.replace("/"+s+"/");}})();</script>
 <link rel="stylesheet" href="/assets/styles.css"></head>
 <body><main class="section"><div class="container"><div class="section-head"><h1>BER Cert by County</h1></div>
 <ul class="counties">

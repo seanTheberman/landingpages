@@ -1,5 +1,5 @@
 {
-  "_help": "Map each county to the domains that should open it. First domain is used as the canonical URL. Run `python3 build.py` after editing.",
+  "_help": "Domains containing a county name (e.g. bercertdublin10.ie) route to that county automatically. List a domain here only if its name does not contain the county, or to set the canonical domain (first entry). Run `python3 build.py` after editing.",
   "counties": {
     "dublin": [],
     "cavan": []
