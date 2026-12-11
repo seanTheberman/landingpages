@@ -1,0 +1,269 @@
+{
+  "slug": "cavan",
+  "name": "Cavan",
+  "county_label": "County Cavan",
+  "short": "Co. Cavan",
+  "province": "Ulster",
+  "geo_region": "IE-CN",
+  "geo_placename": "Cavan",
+  "center": [
+    53.9908,
+    -7.3606
+  ],
+  "zoom": 9,
+  "focus_zoom": 12,
+  "phone_display": "049 000 0000",
+  "phone_tel": "+353490000000",
+  "email": "cavan@example.ie",
+  "prices": {
+    "apartment": 150,
+    "house": 180,
+    "large": 220
+  },
+  "price_range": "€150 - €450",
+  "title": "BER Cert Cavan | SEAI-Registered BER Assessors from €150 | County Cavan",
+  "meta_description": "Need a BER Cert in Cavan? Book a local SEAI-registered BER assessor in Cavan Town, Virginia, Bailieborough, Cootehill, Belturbet, Kingscourt & all of Co. Cavan. Fast 48-hour certs from €150.",
+  "og_description": "Book a BER assessment anywhere in County Cavan. SEAI-registered assessors, certs in 48 hours.",
+  "hero_lead": "Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in Co. Cavan — from Cavan Town to Blacklion — and get your BER Certificate within 48 hours.",
+  "travel_tick": "No travel charges in Cavan",
+  "stats": {
+    "completed": "2,400+",
+    "rating": "4.9",
+    "reviews": "312",
+    "areas": "40+"
+  },
+  "area_word": "town / area",
+  "area_plural": "towns & villages",
+  "area_article": "a town",
+  "a_or_an": "a",
+  "areas_intro": "Our local assessors live and work in Cavan, so we can usually visit within 2–3 working days — wherever your property is in the county.",
+  "eircodes": [
+    [
+      "H12",
+      "Cavan"
+    ],
+    [
+      "H14",
+      "Belturbet"
+    ],
+    [
+      "H16",
+      "Cootehill"
+    ],
+    [
+      "A82",
+      "Kells (Virginia, Bailieborough, Kingscourt)"
+    ]
+  ],
+  "pricing_note": "No travel charges anywhere in County Cavan.",
+  "large_house_desc": "Detached & rural homes",
+  "why_local": "Assessors based in Cavan who know the county's housing stock — from Victorian townhouses to rural farmhouses.",
+  "cost_answer": "A BER Cert in County Cavan typically costs from €150 for an apartment and €180–€220 for a house, depending on size and type. Rural properties are covered at no extra travel charge.",
+  "local_copy": [
+    {
+      "h": "Why Cavan homes often score lower",
+      "p": "Much of County Cavan's housing stock is made up of older detached rural homes and traditional stone-built farmhouses. These properties often rely on oil heating and have limited wall insulation, which commonly results in D–F ratings. A BER assessment highlights exactly where heat is being lost and which upgrades will give the biggest improvement."
+    },
+    {
+      "h": "Selling or renting property in Cavan",
+      "p": "Whether you're selling a townhouse in Cavan Town, letting an apartment in Cootehill, or putting a family home on the market in Virginia or Bailieborough, you must have a valid BER before you advertise. Auctioneers in Cavan will ask for your BER number before listing on Daft.ie or MyHome.ie."
+    },
+    {
+      "h": "SEAI grants for Cavan homeowners",
+      "p": "Cavan homeowners can access SEAI grants for attic and wall insulation, heat pumps and solar PV. Many of these schemes require a BER before and after the works. Our assessors carry out grant-compliant BERs and can advise on the upgrades most likely to move your home up the scale."
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Booked on Monday, assessor was out Wednesday and I had the cert Friday. Made selling our house in Cavan Town so much easier.",
+      "name": "Siobhán M.",
+      "area": "Cavan Town"
+    },
+    {
+      "text": "Very professional and explained the advisory report clearly. Great advice on which grants to go for on our farmhouse.",
+      "name": "Pádraig O.",
+      "area": "Bailieborough"
+    },
+    {
+      "text": "Needed a BER for a rental in Cootehill at short notice. Saturday appointment, fair price, no fuss. Highly recommend.",
+      "name": "Aoife K.",
+      "area": "Cootehill"
+    }
+  ],
+  "towns_heading": "Towns We Cover in County Cavan",
+  "towns_intro": "SEAI-registered BER assessors serving every town, village and rural townland in Co. Cavan.",
+  "map_towns": [
+    [
+      "Cavan Town",
+      53.9908,
+      -7.3606
+    ],
+    [
+      "Virginia",
+      53.8339,
+      -7.0786
+    ],
+    [
+      "Bailieborough",
+      53.9136,
+      -6.9714
+    ],
+    [
+      "Cootehill",
+      54.0736,
+      -7.0814
+    ],
+    [
+      "Belturbet",
+      54.1019,
+      -7.4483
+    ],
+    [
+      "Kingscourt",
+      53.9069,
+      -6.8044
+    ],
+    [
+      "Ballyjamesduff",
+      53.8644,
+      -7.2047
+    ],
+    [
+      "Ballyconnell",
+      54.1167,
+      -7.5833
+    ],
+    [
+      "Killeshandra",
+      54.0131,
+      -7.53
+    ],
+    [
+      "Arva",
+      53.9222,
+      -7.5797
+    ],
+    [
+      "Mullagh",
+      53.8136,
+      -6.9481
+    ],
+    [
+      "Shercock",
+      53.9958,
+      -6.9008
+    ],
+    [
+      "Blacklion",
+      54.2917,
+      -7.8767
+    ],
+    [
+      "Swanlinbar",
+      54.1944,
+      -7.7044
+    ],
+    [
+      "Butlersbridge",
+      54.045,
+      -7.379
+    ],
+    [
+      "Ballinagh",
+      53.931,
+      -7.405
+    ],
+    [
+      "Ballyhaise",
+      54.05,
+      -7.317
+    ],
+    [
+      "Bawnboy",
+      54.122,
+      -7.682
+    ],
+    [
+      "Dowra",
+      54.188,
+      -8.016
+    ],
+    [
+      "Kilnaleck",
+      53.863,
+      -7.322
+    ],
+    [
+      "Mountnugent",
+      53.815,
+      -7.28
+    ],
+    [
+      "Stradone",
+      53.98,
+      -7.24
+    ],
+    [
+      "Gowna",
+      53.874,
+      -7.556
+    ]
+  ],
+  "all_towns": [
+    "Ardlougher",
+    "Arva",
+    "Bailieborough",
+    "Ballinagh",
+    "Ballyconnell",
+    "Ballyhaise",
+    "Ballyheelan",
+    "Ballyjamesduff",
+    "Ballymacgovern",
+    "Bawnboy",
+    "Belturbet",
+    "Blacklion",
+    "Butlersbridge",
+    "Carrickaboy",
+    "Castlerahan",
+    "Cavan Town",
+    "Cloverhill",
+    "Cootehill",
+    "Corlough",
+    "Cornafean",
+    "Crossdoney",
+    "Crosserlough",
+    "Crosskeys",
+    "Dowra",
+    "Finea",
+    "Garadice",
+    "Glangevlin",
+    "Gowna",
+    "Kilcogy",
+    "Killeshandra",
+    "Kilnaleck",
+    "Kingscourt",
+    "Larah",
+    "Loughduff",
+    "Mountnugent",
+    "Mullagh",
+    "Redhills",
+    "Shercock",
+    "Stradone",
+    "Swanlinbar",
+    "Virginia"
+  ],
+  "footer_areas": [
+    "Cavan Town",
+    "Virginia",
+    "Cootehill",
+    "Bailieborough",
+    "Belturbet"
+  ],
+  "nearby": [
+    "Monaghan",
+    "Meath",
+    "Leitrim",
+    "Longford",
+    "Westmeath"
+  ]
+}

@@ -1,0 +1,419 @@
+{
+  "slug": "dublin",
+  "name": "Dublin",
+  "county_label": "County Dublin",
+  "short": "Co. Dublin",
+  "province": "Leinster",
+  "geo_region": "IE-D",
+  "geo_placename": "Dublin",
+  "center": [
+    53.3498,
+    -6.2603
+  ],
+  "zoom": 10,
+  "focus_zoom": 14,
+  "phone_display": "01 000 0000",
+  "phone_tel": "+35310000000",
+  "email": "dublin@example.ie",
+  "prices": {
+    "apartment": 150,
+    "house": 180,
+    "large": 220
+  },
+  "price_range": "€150 - €450",
+  "title": "BER Cert Dublin | SEAI-Registered BER Assessors from €150 | County Dublin",
+  "meta_description": "Need a BER Cert in Dublin? Book a local SEAI-registered BER assessor in Dublin City, Rathmines, Clontarf, Swords, Lucan, Tallaght, Dún Laoghaire & all of Co. Dublin. Fast 48-hour certs from €150.",
+  "og_description": "Book a BER assessment anywhere in County Dublin. SEAI-registered assessors, certs in 48 hours.",
+  "hero_lead": "Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in Co. Dublin — from the city centre to Balbriggan, Howth to Tallaght — and get your BER Certificate within 48 hours.",
+  "travel_tick": "No travel charges in Dublin",
+  "stats": {
+    "completed": "9,800+",
+    "rating": "4.9",
+    "reviews": "1,140",
+    "areas": "75+"
+  },
+  "area_word": "area / suburb",
+  "area_plural": "areas & suburbs",
+  "area_article": "an area",
+  "a_or_an": "a",
+  "areas_intro": "Our assessors cover every Dublin postcode and suburb — Dublin City, Fingal, South Dublin and Dún Laoghaire–Rathdown — with appointments usually available within 2–3 working days.",
+  "eircodes": [
+    [
+      "D01–D24",
+      "Dublin City & suburbs"
+    ],
+    [
+      "D6W",
+      "Terenure / Templeogue"
+    ],
+    [
+      "A94",
+      "Blackrock"
+    ],
+    [
+      "A96",
+      "Dún Laoghaire / Dalkey"
+    ],
+    [
+      "K32",
+      "Balbriggan"
+    ],
+    [
+      "K34",
+      "Skerries"
+    ],
+    [
+      "K36",
+      "Malahide"
+    ],
+    [
+      "K45",
+      "Lusk"
+    ],
+    [
+      "K56",
+      "Rush"
+    ],
+    [
+      "K67",
+      "Swords"
+    ],
+    [
+      "K78",
+      "Lucan"
+    ]
+  ],
+  "pricing_note": "No travel or parking charges anywhere in County Dublin.",
+  "large_house_desc": "Detached & period homes",
+  "why_local": "Dublin-based assessors who know the city's housing stock — from Georgian and Victorian red-bricks to modern apartments and new estates.",
+  "cost_answer": "A BER Cert in County Dublin typically costs from €150 for an apartment and €180–€220 for a house, depending on size and type. There are no travel or parking charges anywhere in Co. Dublin.",
+  "local_copy": [
+    {
+      "h": "Dublin's mixed housing stock",
+      "p": "Dublin has everything from Georgian townhouses and Victorian red-brick terraces in Rathmines, Ranelagh and Phibsborough to 1930s–70s semi-detached homes in suburbs like Crumlin, Raheny and Templeogue, plus thousands of modern apartments. Period homes with solid walls and single glazing often land in the E–G bands, while newer apartments commonly rate A or B. A BER assessment shows exactly where your property sits and what would improve it."
+    },
+    {
+      "h": "Selling or renting in Dublin",
+      "p": "Dublin has Ireland's busiest property and rental market, and every home listed on Daft.ie or MyHome.ie must display a valid BER. Landlords letting apartments in the IFSC, Smithfield or Sandyford, and homeowners selling in Clontarf, Castleknock or Dún Laoghaire, all need a BER before advertising — we can usually turn one around within 48 hours to keep your sale or letting on schedule."
+    },
+    {
+      "h": "SEAI grants for Dublin homeowners",
+      "p": "Dublin homeowners can claim SEAI grants for attic, cavity and external wall insulation, heat pumps and solar PV, and the One Stop Shop scheme for deep retrofits. Many of these require a BER before and after the works. Our assessors carry out grant-compliant BERs and can advise on the upgrades most likely to move your home up the new A0–G scale."
+    }
+  ],
+  "reviews": [
+    {
+      "text": "Needed a BER for our Rathmines apartment before listing. Assessor came the next day and the cert was on the SEAI register within 48 hours.",
+      "name": "Ciara D.",
+      "area": "Rathmines, Dublin 6"
+    },
+    {
+      "text": "Really thorough on our 1930s semi in Clontarf and gave us a clear plan for the insulation and heat pump grants.",
+      "name": "Mark F.",
+      "area": "Clontarf, Dublin 3"
+    },
+    {
+      "text": "Saturday morning slot, no parking hassle, fair price. Ideal for a landlord with a couple of units in Swords.",
+      "name": "Niamh B.",
+      "area": "Swords, Co. Dublin"
+    }
+  ],
+  "towns_heading": "Dublin Areas & Suburbs We Cover",
+  "towns_intro": "SEAI-registered BER assessors serving every Dublin postcode, suburb and town — north, south, east and west.",
+  "map_towns": [
+    [
+      "Dublin City Centre",
+      53.3498,
+      -6.2603
+    ],
+    [
+      "Rathmines",
+      53.3219,
+      -6.2655
+    ],
+    [
+      "Ranelagh",
+      53.326,
+      -6.256
+    ],
+    [
+      "Ballsbridge",
+      53.329,
+      -6.231
+    ],
+    [
+      "Donnybrook",
+      53.321,
+      -6.237
+    ],
+    [
+      "Sandymount",
+      53.333,
+      -6.216
+    ],
+    [
+      "Drumcondra",
+      53.37,
+      -6.256
+    ],
+    [
+      "Glasnevin",
+      53.372,
+      -6.27
+    ],
+    [
+      "Clontarf",
+      53.364,
+      -6.205
+    ],
+    [
+      "Raheny",
+      53.381,
+      -6.177
+    ],
+    [
+      "Howth",
+      53.387,
+      -6.065
+    ],
+    [
+      "Malahide",
+      53.451,
+      -6.154
+    ],
+    [
+      "Portmarnock",
+      53.423,
+      -6.137
+    ],
+    [
+      "Swords",
+      53.4597,
+      -6.2181
+    ],
+    [
+      "Balbriggan",
+      53.612,
+      -6.182
+    ],
+    [
+      "Skerries",
+      53.582,
+      -6.108
+    ],
+    [
+      "Rush",
+      53.522,
+      -6.093
+    ],
+    [
+      "Lusk",
+      53.526,
+      -6.166
+    ],
+    [
+      "Donabate",
+      53.485,
+      -6.151
+    ],
+    [
+      "Santry",
+      53.398,
+      -6.251
+    ],
+    [
+      "Finglas",
+      53.39,
+      -6.298
+    ],
+    [
+      "Blanchardstown",
+      53.388,
+      -6.377
+    ],
+    [
+      "Castleknock",
+      53.373,
+      -6.362
+    ],
+    [
+      "Lucan",
+      53.357,
+      -6.448
+    ],
+    [
+      "Clondalkin",
+      53.32,
+      -6.394
+    ],
+    [
+      "Tallaght",
+      53.288,
+      -6.373
+    ],
+    [
+      "Templeogue",
+      53.295,
+      -6.31
+    ],
+    [
+      "Terenure",
+      53.309,
+      -6.283
+    ],
+    [
+      "Rathfarnham",
+      53.299,
+      -6.283
+    ],
+    [
+      "Crumlin",
+      53.326,
+      -6.308
+    ],
+    [
+      "Ballyfermot",
+      53.342,
+      -6.357
+    ],
+    [
+      "Dundrum",
+      53.292,
+      -6.245
+    ],
+    [
+      "Stillorgan",
+      53.288,
+      -6.199
+    ],
+    [
+      "Blackrock",
+      53.302,
+      -6.178
+    ],
+    [
+      "Dún Laoghaire",
+      53.294,
+      -6.134
+    ],
+    [
+      "Dalkey",
+      53.277,
+      -6.1
+    ],
+    [
+      "Foxrock",
+      53.267,
+      -6.174
+    ],
+    [
+      "Sandyford",
+      53.277,
+      -6.221
+    ],
+    [
+      "Saggart",
+      53.28,
+      -6.443
+    ],
+    [
+      "Coolock",
+      53.39,
+      -6.2
+    ]
+  ],
+  "all_towns": [
+    "Adamstown",
+    "Artane",
+    "Balbriggan",
+    "Baldoyle",
+    "Ballinteer",
+    "Ballsbridge",
+    "Ballyfermot",
+    "Ballymun",
+    "Beaumont",
+    "Blackrock",
+    "Blanchardstown",
+    "Booterstown",
+    "Cabinteely",
+    "Cabra",
+    "Castleknock",
+    "Chapelizod",
+    "Citywest",
+    "Clondalkin",
+    "Clongriffin",
+    "Clonsilla",
+    "Clontarf",
+    "Coolock",
+    "Crumlin",
+    "Dalkey",
+    "Donabate",
+    "Donnybrook",
+    "Drimnagh",
+    "Drumcondra",
+    "Dublin City Centre",
+    "Dundrum",
+    "Dún Laoghaire",
+    "Finglas",
+    "Firhouse",
+    "Foxrock",
+    "Glasnevin",
+    "Glenageary",
+    "Goatstown",
+    "Harold's Cross",
+    "Howth",
+    "Inchicore",
+    "Killiney",
+    "Kilmainham",
+    "Kilternan",
+    "Kimmage",
+    "Knocklyon",
+    "Leopardstown",
+    "Lucan",
+    "Lusk",
+    "Malahide",
+    "Marino",
+    "Mount Merrion",
+    "Ongar",
+    "Palmerstown",
+    "Phibsborough",
+    "Portmarnock",
+    "Portobello",
+    "Raheny",
+    "Ranelagh",
+    "Rathcoole",
+    "Rathfarnham",
+    "Rathmines",
+    "Ringsend",
+    "Rush",
+    "Saggart",
+    "Sandyford",
+    "Sandymount",
+    "Santry",
+    "Shankill",
+    "Skerries",
+    "Smithfield",
+    "Stillorgan",
+    "Stoneybatter",
+    "Sutton",
+    "Swords",
+    "Tallaght",
+    "Templeogue",
+    "Terenure",
+    "Whitehall"
+  ],
+  "footer_areas": [
+    "Dublin City Centre",
+    "Rathmines",
+    "Clontarf",
+    "Swords",
+    "Tallaght",
+    "Dún Laoghaire"
+  ],
+  "nearby": [
+    "Wicklow",
+    "Kildare",
+    "Meath",
+    "Louth"
+  ]
+}
