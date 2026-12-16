@@ -5,7 +5,7 @@ Per-county BER Cert landing pages (static HTML) with domain-based routing on Ver
 ## Structure
 - `data/<county>.json`: all county-specific content (areas, map pins, Eircodes, copy, reviews, prices, phone).
 - `templates/county.html.j2`: shared page template.
-- `<county>/index.html` – generated page; `<county>/boundary.js`: county outline for the map.
+- `<county>/index.html`: generated page; `<county>/boundary.js`: county outline for the map.
 - `assets/`: shared CSS and map/form JS.
 - `data/districts/<county>.json`: postal districts (e.g. Dublin 10) with their areas and map pins; each gets its own page at `/dublin-10/`.
 - `domains.json`: which domains open which county.

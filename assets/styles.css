@@ -140,7 +140,7 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 .faq summary{cursor:pointer;font-weight:700;padding:20px 0;list-style:none;display:flex;justify-content:space-between;gap:1rem}
 .faq summary::-webkit-details-marker{display:none}
 .faq summary:after{content:"+";font-size:1.4rem;color:var(--green);line-height:1}
-.faq details[open] summary:after{content:"–"}
+.faq details[open] summary:after{content:"\2212"}
 .faq details p{padding:0 0 20px;color:var(--muted)}
 
 /* Counties */
