@@ -1,13 +1,7 @@
 (function(){
   var P = window.PAGE || {};
-  var sel = document.getElementById("town");
-  (P.allTowns || []).forEach(function(n){ sel.add(new Option(n, n)); });
-  sel.add(new Option("Other (" + P.countyShort + ")", "Other"));
-
-  function pickTown(name){
-    var has = Array.prototype.some.call(sel.options, function(o){ return o.value === name; });
-    sel.value = has ? name : "Other";
-  }
+  var area = "";
+  function pickTown(name){ area = name; }
 
   var map = L.map("map", {scrollWheelZoom:false}).setView(P.center, P.zoom || 9);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
@@ -15,7 +9,7 @@
   }).addTo(map);
   if (window.COUNTY_BOUNDARY){
     var b = L.geoJSON(window.COUNTY_BOUNDARY, {style:{color:"#0b8a4a",weight:2.5,fillColor:"#0b8a4a",fillOpacity:.12}}).addTo(map);
-    map.fitBounds(b.getBounds(), {padding:[20,20]});
+    if (!P.fitTowns) map.fitBounds(b.getBounds(), {padding:[20,20]});
   }
   var icon = L.divIcon({className:"",html:'<div style="width:16px;height:16px;border-radius:50%;background:#0b8a4a;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35)"></div>',iconSize:[16,16],iconAnchor:[8,8]});
   var list = document.getElementById("townList");
@@ -31,6 +25,9 @@
     };
     list.appendChild(btn);
   });
+  if (P.fitTowns && (P.mapTowns || []).length > 1){
+    map.fitBounds(P.mapTowns.map(function(t){ return [t[1], t[2]]; }), {padding:[40,40], maxZoom:P.zoom});
+  }
 
   document.querySelectorAll("[data-town]").forEach(function(a){
     a.addEventListener("click", function(){ pickTown(a.getAttribute("data-town")); });
@@ -39,10 +36,23 @@
   document.getElementById("quoteForm").addEventListener("submit", function(e){
     e.preventDefault();
     var f = e.target;
-    if(!f.town.value || !f.name.value.trim() || !f.phone.value.trim()){
-      [f.town, f.name, f.phone].forEach(function(el){ el.style.borderColor = el.value.trim() ? "" : "#ec1c24"; });
-      return;
-    }
-    f.style.display = "none"; document.getElementById("formSuccess").style.display = "block";
+    var eircode = f.eircode.value.toUpperCase().replace(/\s+/g, "");
+    var eircodeOk = /^[A-Z][0-9]{2}[0-9A-Z]{4}$|^D6W[0-9A-Z]{4}$/.test(eircode);
+    f.eircode.style.borderColor = eircodeOk ? "" : "#ec1c24";
+    [f.name, f.phone].forEach(function(el){ el.style.borderColor = el.value.trim() ? "" : "#ec1c24"; });
+    if(!eircodeOk || !f.name.value.trim() || !f.phone.value.trim()) return;
+    eircode = eircode.slice(0, 3) + " " + eircode.slice(3);
+    var btn = f.querySelector("button[type=submit]"), err = document.getElementById("formError");
+    var label = btn.innerHTML;
+    btn.disabled = true; btn.textContent = "Sending..."; err.style.display = "none";
+    var lead = {
+      page: P.countyName, eircode: eircode, area: area, propertyType: f.ptype.value, bedrooms: f.beds.value,
+      reason: f.reason.value, name: f.name.value.trim(), phone: f.phone.value.trim(),
+      website: f.website.value, url: location.href
+    };
+    fetch(P.leadEndpoint, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(lead)})
+      .then(function(r){ if(!r.ok) throw new Error(r.status); })
+      .then(function(){ f.style.display = "none"; document.getElementById("formSuccess").style.display = "block"; })
+      .catch(function(){ err.style.display = "block"; btn.disabled = false; btn.innerHTML = label; });
   });
 })();

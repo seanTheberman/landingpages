@@ -41,16 +41,9 @@
 </head>
 <body>
 
-<div class="topbar">
-  <div class="container">
-    <span>SEAI-registered BER assessors covering all of {{ c.county_label }}</span>
-    <span>Call us: <a href="tel:{{ c.phone_tel }}">{{ c.phone_display }}</a> · Mon–Sat 8am–7pm</span>
-  </div>
-</div>
-
 <header class="nav">
   <div class="container">
-    <a href="/" class="logo"><span class="logo-mark">BER</span>{{ brand }}</a>
+    <a href="/" class="logo"><span class="logo-mark">BER</span>{{ c.name }}</a>
     <nav class="nav-links">
       <a href="#areas">Areas</a>
       <a href="#pricing">Prices</a>
@@ -70,13 +63,13 @@
     <div class="hero-grid">
       <div>
         <span class="eyebrow">{{ c.county_label }} · {{ c.province }}</span>
-        <h1>BER Cert <em>{{ c.name }}</em> – Local Assessors, Fast Results</h1>
+        <h1>BER Cert <em>{{ c.name }}</em> <br>Local Assessors, Fast Results</h1>
         <p class="lead">{{ c.hero_lead }}</p>
         <ul class="hero-ticks">
           <li><span class="tick">✓</span>SEAI-registered assessors</li>
           <li><span class="tick">✓</span>Certs in 48 hours</li>
           <li><span class="tick">✓</span>{{ c.travel_tick }}</li>
-          <li><span class="tick">✓</span>Evening &amp; Saturday slots</li>
+          <li><span class="tick">✓</span>Open Monday to Sunday</li>
         </ul>
         <div class="hero-cta">
           <a href="#quote" class="btn btn-primary">Get My Free Quote →</a>
@@ -94,10 +87,8 @@
           <h3>Get your {{ c.name }} BER quote</h3>
           <p class="sub">Compare quotes from local SEAI assessors · Free, no obligation</p>
           <div class="field">
-            <label for="town">Property location</label>
-            <select id="town" name="town" required>
-              <option value="">Select {{ c.area_word }} in {{ c.name }}</option>
-            </select>
+            <label for="eircode">Property Eircode</label>
+            <input id="eircode" name="eircode" required autocomplete="postal-code" maxlength="8" placeholder="e.g. {{ c.eircodes[0][0][:3] }} X2Y3" style="text-transform:uppercase">
           </div>
           <div class="row2">
             <div class="field">
@@ -109,7 +100,7 @@
             <div class="field">
               <label for="beds">Bedrooms</label>
               <select id="beds" name="beds">
-                <option>1–2</option><option selected>3</option><option>4</option><option>5+</option>
+                <option>1-2</option><option selected>3</option><option>4</option><option>5+</option>
               </select>
             </div>
           </div>
@@ -121,9 +112,11 @@
           </div>
           <div class="row2">
             <div class="field"><label for="name">Name</label><input id="name" name="name" required placeholder="Your name"></div>
-            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required placeholder="08x xxx xxxx"></div>
+            <div class="field"><label for="phone">Phone</label><input id="phone" name="phone" type="tel" required placeholder="087 123 4567"></div>
           </div>
+          <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px">
           <button type="submit" class="btn btn-primary">Get My Quote →</button>
+          <p class="form-error" id="formError">Sorry, something went wrong. Please call us on <a href="tel:{{ c.phone_tel }}">{{ c.phone_display }}</a>.</p>
           <p class="form-note">{{ icon("lock") }} Your details are never shared.</p>
         </form>
         <div class="form-success" id="formSuccess">
@@ -138,7 +131,7 @@
 
 <section class="stats" aria-label="Key figures">
   <div class="container">
-    <div><b>{{ c.stats.completed }}</b><span>BERs completed in {{ c.name }}</span></div>
+    <div><b>{{ c.stats.completed }}</b><span>BERs completed in {{ c.stats_scope }}</span></div>
     <div><b>48 hrs</b><span>Average cert turnaround</span></div>
     <div><b>{{ c.stats.areas }}</b><span>{{ c.name }} {{ c.area_plural }} covered</span></div>
     <div><b>{{ c.stats.rating }}★</b><span>Average customer rating</span></div>
@@ -174,9 +167,9 @@
       <h2>Your {{ c.name }} BER Cert in 4 Simple Steps</h2>
     </div>
     <div class="steps">
-      <div class="step"><h3>Request a quote</h3><p>Tell us your property type and location in {{ c.name }}. Get a fixed price instantly — no hidden fees.</p></div>
-      <div class="step"><h3>Pick a time</h3><p>Choose a weekday, evening or Saturday slot that suits you. Usually within 2–3 days.</p></div>
-      <div class="step"><h3>Home survey</h3><p>Your SEAI-registered assessor visits for 1–2 hours to inspect insulation, windows, heating and ventilation.</p></div>
+      <div class="step"><h3>Request a quote</h3><p>Tell us your property type and location in {{ c.name }}. Get a fixed price instantly, with no hidden fees.</p></div>
+      <div class="step"><h3>Pick a time</h3><p>Choose any day from Monday to Sunday, at a time that suits you. Usually within 2-3 days.</p></div>
+      <div class="step"><h3>Home survey</h3><p>Your SEAI-registered assessor visits for 1-2 hours to inspect insulation, windows, heating and ventilation.</p></div>
       <div class="step"><h3>Get your BER</h3><p>Your BER Certificate and Advisory Report are published on the SEAI register, typically within 48 hours.</p></div>
     </div>
   </div>
@@ -187,7 +180,7 @@
     <div class="ber-copy">
       <span class="eyebrow">What is a BER?</span>
       <h2>Understanding Your Building Energy Rating</h2>
-      <p>A BER (Building Energy Rating) Certificate rates your home's energy performance on a scale from <b>A0</b> (most efficient, no fossil fuels) to <b>G</b> (least efficient) — the simplified 8-band scale introduced on 24 May 2026. It is legally required in Ireland whenever a property is sold or rented, and is often needed for SEAI home energy grants.</p>
+      <p>A BER (Building Energy Rating) Certificate rates your home's energy performance on a scale from <b>A0</b> (most efficient, no fossil fuels) to <b>G</b> (least efficient), on the simplified 8-band scale introduced on 24 May 2026. It is legally required in Ireland whenever a property is sold or rented, and is often needed for SEAI home energy grants.</p>
       <ul>
         <li>Mandatory for selling or renting in Ireland</li>
         <li>Valid for up to 10 years</li>
@@ -199,7 +192,7 @@
     <div class="scale" aria-label="New BER rating scale A0 to G">
       <p class="scale-note"><b>New BER scale since 24 May 2026</b> · 8 bands, down from 15</p>
       {% for b, color, desc, dark in BANDS %}<div class="bar" style="width:{{ 44 + loop.index0 * 7.5 }}%;background:{{ color }}{% if dark %};color:#333;text-shadow:none{% endif %}">{{ b }} <small>{{ desc }}</small></div>
-      {% endfor %}<p class="scale-foot">Older A1–G certificates remain valid for up to 10 years.</p>
+      {% endfor %}<p class="scale-foot">Older A1-G certificates remain valid for up to 10 years.</p>
     </div>
   </div>
 </section>
@@ -244,10 +237,10 @@
     <div class="why">
       <div class="why-card"><div class="ic">{{ icon("pin", 24, "#0b8a4a") }}</div><h3>Truly local</h3><p>{{ c.why_local }}</p></div>
       <div class="why-card"><div class="ic">{{ icon("check", 24, "#0b8a4a") }}</div><h3>SEAI registered</h3><p>Every assessor is registered with the Sustainable Energy Authority of Ireland and fully insured.</p></div>
-      <div class="why-card"><div class="ic">{{ icon("bolt", 24, "#0b8a4a") }}</div><h3>Fast turnaround</h3><p>Most {{ c.name }} BER Certs are published within 48 hours — ideal when your sale or letting is on a deadline.</p></div>
+      <div class="why-card"><div class="ic">{{ icon("bolt", 24, "#0b8a4a") }}</div><h3>Fast turnaround</h3><p>Most {{ c.name }} BER Certs are published within 48 hours, ideal when your sale or letting is on a deadline.</p></div>
       <div class="why-card"><div class="ic">{{ icon("euro", 24, "#0b8a4a") }}</div><h3>Fixed, fair prices</h3><p>Clear pricing with no surprise travel or admin fees, wherever you are in {{ c.short }}.</p></div>
       <div class="why-card"><div class="ic">{{ icon("home", 24, "#0b8a4a") }}</div><h3>Grant support</h3><p>Pre- and post-works BERs for SEAI Better Energy Homes and One Stop Shop grants.</p></div>
-      <div class="why-card"><div class="ic">{{ icon("clock", 24, "#0b8a4a") }}</div><h3>Flexible times</h3><p>Early morning, evening and Saturday appointments to fit around work and viewings.</p></div>
+      <div class="why-card"><div class="ic">{{ icon("clock", 24, "#0b8a4a") }}</div><h3>Flexible times</h3><p>Open Monday to Sunday, with early morning and evening appointments to fit around work and viewings.</p></div>
     </div>
   </div>
 </section>
@@ -279,7 +272,7 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">FAQ</span>
-      <h2>BER Cert {{ c.name }} – Frequently Asked Questions</h2>
+      <h2>Frequently Asked Questions about BER Certs in {{ c.name }}</h2>
     </div>
     <div class="faq">
       {% for q, a in faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>
@@ -336,11 +329,11 @@
   <div class="container">
     <div class="cols">
       <div>
-        <a href="/" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">BER</span>{{ brand }}</a>
+        <a href="/" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">BER</span>{{ c.name }}</a>
         <p>SEAI-registered BER assessments for homes and businesses in {{ c.name }} and across Ireland.</p>
       </div>
       <div><h4>{{ c.name }} areas</h4>{% for t in c.footer_areas %}<a href="#quote" data-town="{{ t }}">{{ t }}</a>{% endfor %}</div>
-      <div><h4>Nearby counties</h4>{% for n in c.nearby %}{% if county_url(n|lower) %}<a href="{{ county_url(n|lower) }}">{{ n }}</a>{% else %}<span class="soon">{{ n }}</span>{% endif %}{% endfor %}</div>
+      <div><h4>{{ c.nearby_heading }}</h4>{% for n in c.nearby %}{% if county_url(n) %}<a href="{{ county_url(n) }}">{{ n }}</a>{% else %}<span class="soon">{{ n }}</span>{% endif %}{% endfor %}</div>
       <div><h4>Contact</h4><a href="tel:{{ c.phone_tel }}">{{ c.phone_display }}</a><a href="mailto:{{ c.email }}">{{ c.email }}</a><a href="#quote">Get a quote</a></div>
     </div>
     <div class="copy">© {{ year }} {{ brand }}. All BER assessments carried out by SEAI-registered assessors.</div>
@@ -349,11 +342,11 @@
 
 <div class="sticky-cta">
   <a href="tel:{{ c.phone_tel }}" class="btn btn-ghost">{{ icon("phone") }} Call</a>
-  <a href="#quote" class="btn btn-primary">Get Quote</a>
+  <a href="https://wa.me/{{ whatsapp }}?text={{ ('Hi, I need a BER Cert in ' ~ c.name)|urlencode }}" class="btn btn-whatsapp" target="_blank" rel="noopener">{{ icon("whatsapp") }} WhatsApp</a>
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script src="/{{ c.slug }}/boundary.js"></script>
+<script src="/{{ c.boundary_slug }}/boundary.js"></script>
 <script>window.PAGE = {{ page_js|safe }};</script>
 <script src="/assets/map.js"></script>
 </body>

@@ -12,6 +12,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = pathlib.Path(__file__).parent
 BRAND = "BER Ireland"
+WHATSAPP = "35319462180"
+LEAD_ENDPOINT = "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead"
 
 ICONS = {
     "phone": '<path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1.9.4 1.8.7 2.7a2 2 0 0 1-.5 2.1L8 9.8a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.7.7a2 2 0 0 1 1.7 2z"/>',
@@ -23,14 +25,15 @@ ICONS = {
     "euro": '<path d="M18 7a6 6 0 1 0 0 10"/><path d="M4 10h9M4 14h9"/>',
     "home": '<path d="m3 9 9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><path d="M9 22V12h6v10"/>',
     "clock": '<circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/>',
+    "whatsapp": '<path d="M3 21l1.65-3.8a9 9 0 1 1 3.4 2.9L3 21"/><path d="M9 10a.5.5 0 0 0 1 0V9a.5.5 0 0 0-1 0v1a5 5 0 0 0 5 5h1a.5.5 0 0 0 0-1h-1a.5.5 0 0 0 0 1"/>',
 }
 
 BANDS = [
-    ("A0", "#1e88e5", "Zero fossil fuels – new top rating", False),
+    ("A0", "#1e88e5", "Zero fossil fuels, new top rating", False),
     ("A", "#00843d", "Highly efficient", False),
     ("B", "#4caf48", "Very good", False),
-    ("C", "#b5d334", "Good – typical 2000s home", True),
-    ("D", "#fdd20a", "Average – typical older home", True),
+    ("C", "#b5d334", "Good, typical 2000s home", True),
+    ("D", "#fdd20a", "Average, typical older home", True),
     ("E", "#f7941d", "Below average", False),
     ("F", "#ef4a23", "Poor", False),
     ("G", "#b3191f", "Least efficient", False),
@@ -48,24 +51,24 @@ def faqs_for(c):
     n, label = c["name"], c["county_label"]
     return [
         (f"How much does a BER Cert cost in {n}?", c["cost_answer"]),
-        ("How long does a BER assessment take?", "The on-site survey takes 1–2 hours for most homes. Your BER Certificate and Advisory Report are published on the SEAI register, usually within 48 hours."),
+        ("How long does a BER assessment take?", "The on-site survey takes 1-2 hours for most homes. Your BER Certificate and Advisory Report are published on the SEAI register, usually within 48 hours."),
         (f"Do I need a BER Cert to sell or rent my home in {n}?", "Yes. Under Irish law a BER is required when a property is advertised for sale or rent, and the rating must be shown in all advertisements."),
         ("How long is a BER Cert valid?", "A BER Certificate is valid for up to 10 years, provided there are no material changes to the property that would affect its energy performance."),
         ("Do I need a BER for an SEAI grant?", f"Many SEAI home energy grants require a BER assessment before and/or after works. Our {n} assessors can carry out pre- and post-works BERs."),
         (f"Who needs a BER Certificate in {n}?", f"Anyone selling or renting a home or commercial property in {label} needs a BER, as do owners of new builds before occupation and homeowners applying for many SEAI grants."),
-        ("What is the new A0–G BER scale?", "Since 24 May 2026, new BERs use a simplified 8-band scale from A0 to G instead of the previous 15 bands (A1–G). A0 is reserved for homes that use no fossil fuels. Existing A1–G certificates remain valid for up to 10 years."),
+        ("What is the new A0-G BER scale?", "Since 24 May 2026, new BERs use a simplified 8-band scale from A0 to G instead of the previous 15 bands (A1-G). A0 is reserved for homes that use no fossil fuels. Existing A1-G certificates remain valid for up to 10 years."),
         (f"How can I improve my BER rating in {n}?", "The biggest gains usually come from attic and wall insulation, upgrading windows and doors, and replacing oil, gas or solid-fuel boilers with a heat pump. Your Advisory Report lists the most effective upgrades for your home."),
         ("Can I book a BER assessment online?", f"Yes. Fill in the quote form with your property details and location in {n}, choose a date and time, and your assessor will confirm the booking."),
     ]
 
 
-def schema_for(c, canonical, faqs):
+def schema_for(c, canonical, faqs, brand):
     biz_id = canonical + "#business"
     graph = [
         {
             "@type": "ProfessionalService",
             "@id": biz_id,
-            "name": f"{BRAND} – {c['name']}",
+            "name": brand,
             "description": f"SEAI-registered BER assessments for homes and businesses across {c['county_label']}.",
             "url": canonical,
             "telephone": c["phone_tel"],
@@ -76,7 +79,7 @@ def schema_for(c, canonical, faqs):
             "areaServed": [{"@type": "AdministrativeArea", "name": c["county_label"]}]
             + [{"@type": "Place", "name": f"{t}, {c['short']}"} for t in c["all_towns"]],
             "openingHoursSpecification": [{"@type": "OpeningHoursSpecification",
-                                           "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+                                           "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
                                            "opens": "08:00", "closes": "19:00"}],
         },
         {
@@ -102,17 +105,57 @@ def schema_for(c, canonical, faqs):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
 
 
+def district_pages(county, districts):
+    """Derive one page per postal district (e.g. Dublin 10) from the county page data."""
+    pages = {}
+    nums = [d["num"] for d in districts]
+    for i, d in enumerate(districts):
+        num, areas = d["num"], d["areas"]
+        name = f"{county['name']} {num}"
+        names = [a[0] for a in areas]
+        listed = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]
+        lat = sum(a[1] for a in areas) / len(areas)
+        lng = sum(a[2] for a in areas) / len(areas)
+        others = [f"{county['name']} {n}" for n in (nums[max(0, i - 3):i] + nums[i + 1:i + 4])]
+        c = dict(county)
+        c.update({
+            "slug": f"{county['slug']}-{num.lower()}", "name": name, "short": name, "county_label": name,
+            "province": county["county_label"], "geo_placename": name, "center": [lat, lng],
+            "zoom": 13, "focus_zoom": 15, "fit_towns": True, "boundary_slug": county["slug"],
+            "stats_scope": county["name"],
+            "title": f"BER Cert {name} ({', '.join(names[:2])}) | SEAI BER Assessors from €{county['prices']['apartment']}",
+            "meta_description": f"Need a BER Cert in {name}? Book a local SEAI-registered BER assessor in {listed}. Fast 48-hour BER certs from €{county['prices']['apartment']}, open Monday to Sunday.",
+            "og_description": f"Book a BER assessment anywhere in {name} ({listed}). SEAI-registered assessors, certs in 48 hours.",
+            "hero_lead": f"Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in {name}, including {listed}, and get your BER Certificate within 48 hours.",
+            "travel_tick": f"No travel charges in {name}",
+            "areas_intro": f"Our assessors cover every street in {name}, including {listed}, with appointments usually available within 2-3 working days.",
+            "eircodes": [[f"D{num.zfill(2) if num.isdigit() else num}", name]],
+            "pricing_note": f"No travel or parking charges anywhere in {name}.",
+            "cost_answer": f"A BER Cert in {name} typically costs from €{county['prices']['apartment']} for an apartment and €{county['prices']['house']}-€{county['prices']['large']} for a house, depending on size and type. There are no travel or parking charges in {name}.",
+            "towns_heading": f"{name} Areas We Cover",
+            "towns_intro": f"SEAI-registered BER assessors serving all of {name}: {listed}.",
+            "map_towns": areas, "all_towns": names, "footer_areas": names[:6],
+            "nearby": others, "nearby_heading": f"Other {county['name']} areas",
+        })
+        pages[c["slug"]] = c
+    return pages
+
+
 def main():
     domains_cfg = json.loads((ROOT / "domains.json").read_text())["counties"]
     counties = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "data").glob("*.json"))}
+    pages = dict(counties)
+    for p in sorted((ROOT / "data" / "districts").glob("*.json")):
+        pages.update(district_pages(counties[p.stem], json.loads(p.read_text())))
 
     def canonical_for(slug):
         # Without a listed domain, "/" = root of whichever domain serves the page.
         hosts = domains_cfg.get(slug) or []
         return f"https://{hosts[0]}/" if hosts else "/"
 
-    def county_url(slug):
-        if slug not in counties:
+    def county_url(name):
+        slug = name.lower().replace(" ", "-")
+        if slug not in pages:
             return None
         hosts = domains_cfg.get(slug) or []
         return f"https://{hosts[0]}/" if hosts else f"/{slug}/"
@@ -121,31 +164,38 @@ def main():
     tpl = env.get_template("county.html.j2")
     year = datetime.date.today().year
 
-    for slug, c in counties.items():
+    for slug, c in pages.items():
+        c.setdefault("boundary_slug", slug)
+        c.setdefault("stats_scope", c["name"])
+        c.setdefault("nearby_heading", "Nearby counties")
         canonical = canonical_for(slug)
+        brand = f"BER {c['name']}"
         faqs = faqs_for(c)
         page_js = json.dumps({
-            "center": c["center"], "zoom": c["zoom"], "focusZoom": c["focus_zoom"],
-            "countyShort": c["short"], "mapTowns": c["map_towns"], "allTowns": c["all_towns"],
+            "center": c["center"], "zoom": c["zoom"], "focusZoom": c["focus_zoom"], "fitTowns": c.get("fit_towns", False),
+            "countyName": c["name"], "leadEndpoint": LEAD_ENDPOINT, "mapTowns": c["map_towns"],
         }, ensure_ascii=False)
-        html = tpl.render(c=c, canonical=canonical, brand=BRAND, year=year, faqs=faqs,
-                          schema=schema_for(c, canonical, faqs), page_js=page_js,
+        html = tpl.render(c=c, canonical=canonical, brand=brand, year=year, faqs=faqs,
+                          schema=schema_for(c, canonical, faqs, brand), page_js=page_js, whatsapp=WHATSAPP,
                           ICONS=ICONS, BANDS=BANDS, PROVINCES=PROVINCES, county_url=county_url)
         out = ROOT / slug / "index.html"
         out.parent.mkdir(exist_ok=True)
         out.write_text(html)
         print("built", out.relative_to(ROOT), "->", canonical)
 
-    # Vercel: each domain serves its county folder at "/".
+    # Vercel: each domain serves its page folder at "/".
     rewrites = []
     for slug, hosts in domains_cfg.items():
-        if slug not in counties:
-            raise SystemExit(f"domains.json maps to '{slug}' but data/{slug}.json does not exist")
+        if slug not in pages:
+            raise SystemExit(f"domains.json maps to '{slug}' but no such page exists")
         for host in hosts:
             rewrites.append({"source": "/", "has": [{"type": "host", "value": host}], "destination": f"/{slug}/"})
-    # Any other domain containing the county name (e.g. bercertdublin10.ie) opens that county.
-    for slug in counties:
-        rewrites.append({"source": "/", "has": [{"type": "host", "value": f".*{slug}.*"}], "destination": f"/{slug}/"})
+    # Any other domain containing the page name opens it, e.g. bercertdublin10.ie -> /dublin-10/.
+    # Longest keys first so "dublin10" wins over "dublin1" and "dublin".
+    keys = sorted(((slug.replace("-", ""), slug) for slug in pages), key=lambda k: -len(k[0]))
+    for _key, slug in keys:
+        pattern = ".*" + slug.replace("-", "-?") + ".*"
+        rewrites.append({"source": "/", "has": [{"type": "host", "value": pattern}], "destination": f"/{slug}/"})
     rewrites.append({"source": "/", "destination": "/home/"})
     vercel = {"cleanUrls": True, "trailingSlash": True, "rewrites": rewrites}
     (ROOT / "vercel.json").write_text(json.dumps(vercel, indent=2) + "\n")
@@ -153,15 +203,15 @@ def main():
 
     # Fallback home page (preview URLs / unmapped domains).
     host_map = {h: s for s, hs in domains_cfg.items() for h in hs}
-    links = "\n".join(f'      <li><a href="/{s}/">BER Cert {c["name"]}</a></li>' for s, c in counties.items())
+    links = "\n".join(f'      <li><a href="/{s}/">BER Cert {c["name"]}</a></li>' for s, c in pages.items())
     # Must not live at /index.html: Vercel serves files before rewrites, which would block the host rewrites for "/".
     (ROOT / "home").mkdir(exist_ok=True)
     (ROOT / "home" / "index.html").write_text(f"""<!DOCTYPE html>
 <html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BER Cert Ireland | {BRAND}</title><meta name="robots" content="noindex">
-<script>(function(){{var m={json.dumps(host_map)};var c={json.dumps(list(counties))};var h=location.hostname.toLowerCase();var s=m[h]||c.filter(function(x){{return h.indexOf(x)>-1;}})[0];if(s)location.replace("/"+s+"/");}})();</script>
+<script>(function(){{var m={json.dumps(host_map)};var k={json.dumps(keys)};var h=location.hostname.toLowerCase().replace(/-/g,"");var s=m[location.hostname.toLowerCase()];for(var i=0;!s&&i<k.length;i++)if(h.indexOf(k[i][0])>-1)s=k[i][1];if(s)location.replace("/"+s+"/");}})();</script>
 <link rel="stylesheet" href="/assets/styles.css"></head>
-<body><main class="section"><div class="container"><div class="section-head"><h1>BER Cert by County</h1></div>
+<body><main class="section"><div class="container"><div class="section-head"><h1>BER Cert by Area</h1></div>
 <ul class="counties">
 {links}
 </ul></div></main></body></html>

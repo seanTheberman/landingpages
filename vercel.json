@@ -7,10 +7,220 @@
       "has": [
         {
           "type": "host",
-          "value": ".*cavan.*"
+          "value": ".*dublin-?6w.*"
         }
       ],
-      "destination": "/cavan/"
+      "destination": "/dublin-6w/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?10.*"
+        }
+      ],
+      "destination": "/dublin-10/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?11.*"
+        }
+      ],
+      "destination": "/dublin-11/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?12.*"
+        }
+      ],
+      "destination": "/dublin-12/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?13.*"
+        }
+      ],
+      "destination": "/dublin-13/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?14.*"
+        }
+      ],
+      "destination": "/dublin-14/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?15.*"
+        }
+      ],
+      "destination": "/dublin-15/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?16.*"
+        }
+      ],
+      "destination": "/dublin-16/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?17.*"
+        }
+      ],
+      "destination": "/dublin-17/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?18.*"
+        }
+      ],
+      "destination": "/dublin-18/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?20.*"
+        }
+      ],
+      "destination": "/dublin-20/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?22.*"
+        }
+      ],
+      "destination": "/dublin-22/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?24.*"
+        }
+      ],
+      "destination": "/dublin-24/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?1.*"
+        }
+      ],
+      "destination": "/dublin-1/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?2.*"
+        }
+      ],
+      "destination": "/dublin-2/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?3.*"
+        }
+      ],
+      "destination": "/dublin-3/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?4.*"
+        }
+      ],
+      "destination": "/dublin-4/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?5.*"
+        }
+      ],
+      "destination": "/dublin-5/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?6.*"
+        }
+      ],
+      "destination": "/dublin-6/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?7.*"
+        }
+      ],
+      "destination": "/dublin-7/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?8.*"
+        }
+      ],
+      "destination": "/dublin-8/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?9.*"
+        }
+      ],
+      "destination": "/dublin-9/"
     },
     {
       "source": "/",
@@ -21,6 +231,16 @@
         }
       ],
       "destination": "/dublin/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cavan.*"
+        }
+      ],
+      "destination": "/cavan/"
     },
     {
       "source": "/",
