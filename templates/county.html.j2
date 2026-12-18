@@ -8,10 +8,10 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{{ c.title }}</title>
 <meta name="description" content="{{ c.meta_description }}">
-<link rel="canonical" href="{{ canonical }}">
+{% if absolute_canonical %}<link rel="canonical" href="{{ canonical }}">
 <link rel="alternate" hreflang="en-IE" href="{{ canonical }}">
 <link rel="alternate" hreflang="x-default" href="{{ canonical }}">
-<meta name="robots" content="index, follow, max-image-preview:large">
+<meta name="robots" content="index, follow, max-image-preview:large">{% else %}<meta name="robots" content="noindex, follow">{% endif %}
 
 <!-- Geo targeting -->
 <meta name="geo.region" content="{{ c.geo_region }}">
@@ -25,15 +25,26 @@
 <meta property="og:site_name" content="{{ brand }}">
 <meta property="og:title" content="BER Cert {{ c.name }} | Local SEAI BER Assessors from €{{ c.prices.apartment }}">
 <meta property="og:description" content="{{ c.og_description }}">
-<meta property="og:url" content="{{ canonical }}">
-{% if not c.landmarks %}<meta property="og:image" content="{{ canonical }}og-ber-{{ c.slug }}.jpg">
-<meta name="twitter:card" content="summary_large_image">{% endif %}
+{% if absolute_canonical %}<meta property="og:url" content="{{ canonical }}">{% endif %}
+{% if og_image %}<meta property="og:image" content="{{ og_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="BER Cert {{ c.name }} | SEAI-registered BER assessors">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="BER Cert {{ c.name }} | Local SEAI BER Assessors from €{{ c.prices.apartment }}">
+<meta name="twitter:description" content="{{ c.og_description }}">
+<meta name="twitter:image" content="{{ og_image }}">{% endif %}
+<link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<meta name="theme-color" content="#0b8a4a">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
-<link rel="stylesheet" href="/assets/styles.css">
+<link rel="preload" as="style" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap">
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet"></noscript>
+<link href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="" rel="stylesheet" media="print" onload="this.media='all'">
+<noscript><link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""></noscript>
+<style>{{ inline_css|safe }}</style>
 
 <script type="application/ld+json">
 {{ schema|safe }}
@@ -85,7 +96,7 @@
       <div class="quote-card" id="quote">
         <div class="price-tag">From <b>€{{ c.prices.apartment }}</b></div>
         <form id="quoteForm" novalidate>
-          <h3>Get your {{ c.name }} BER quote</h3>
+          <h2 class="form-h">Get your {{ c.name }} BER quote</h2>
           <p class="sub">Compare quotes from local SEAI assessors · Free, no obligation</p>
           <div class="field">
             <label for="eircode">Property Eircode</label>
@@ -179,7 +190,7 @@
             <h3>{{ item.name }}</h3>
             <p>{{ item.caption }}</p>
             <a href="https://www.google.com/maps/search/?api=1&amp;query={{ (item.name ~ ', ' ~ item.place ~ ', ' ~ c.name ~ ', Ireland')|urlencode }}"
-               target="_blank" rel="noopener" aria-label="Open {{ item.name }} in Google Maps">Open in Google Maps ↗</a>
+               target="_blank" rel="noopener" aria-label="Open in Google Maps: {{ item.name }}">Open in Google Maps ↗</a>
           </div>
         </article>
         {%- endfor %}
@@ -365,10 +376,10 @@
         <a href="/" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">BER</span>{{ c.name }}</a>
         <p>SEAI-registered BER assessments for homes and businesses in {{ c.name }}{% if not c.landmarks %} and across Ireland{% endif %}.</p>
       </div>
-      <div><h4>{{ c.name }} areas</h4>{% for t in c.footer_areas %}<a href="#quote" data-town="{{ t }}">{{ t }}</a>{% endfor %}</div>
-      {% if c.landmarks %}<div><h4>Explore {{ c.name }}</h4><a href="#areas">Coverage map</a><a href="#landmarks">Local landmarks</a><a href="#pricing">BER prices</a><a href="#faq">FAQs</a></div>
-      {%- else %}<div><h4>{{ c.nearby_heading }}</h4>{% for n in c.nearby %}{% if county_url(n) %}<a href="{{ county_url(n) }}">{{ n }}</a>{% else %}<span class="soon">{{ n }}</span>{% endif %}{% endfor %}</div>{% endif %}
-      <div><h4>Contact</h4><a href="tel:{{ c.phone_tel }}">{{ c.phone_display }}</a><a href="mailto:{{ c.email }}">{{ c.email }}</a><a href="#quote">Get a quote</a></div>
+      <div><h3 class="foot-h">{{ c.name }} areas</h3>{% for t in c.footer_areas %}<a href="#quote" data-town="{{ t }}">{{ t }}</a>{% endfor %}</div>
+      {% if c.landmarks %}<div><h3 class="foot-h">Explore {{ c.name }}</h3><a href="#areas">Coverage map</a><a href="#landmarks">Local landmarks</a><a href="#pricing">BER prices</a><a href="#faq">FAQs</a></div>
+      {%- else %}<div><h3 class="foot-h">{{ c.nearby_heading }}</h3>{% for n in c.nearby %}{% if county_url(n) %}<a href="{{ county_url(n) }}">{{ n }}</a>{% else %}<span class="soon">{{ n }}</span>{% endif %}{% endfor %}</div>{% endif %}
+      <div><h3 class="foot-h">Contact</h3><a href="tel:{{ c.phone_tel }}">{{ c.phone_display }}</a><a href="mailto:{{ c.email }}">{{ c.email }}</a><a href="#quote">Get a quote</a></div>
     </div>
     <div class="copy">© {{ year }} {{ brand }}. All BER assessments carried out by SEAI-registered assessors.</div>
   </div>
@@ -379,9 +390,9 @@
   <a href="https://wa.me/{{ whatsapp }}?text={{ ('Hi, I need a BER Cert in ' ~ c.name)|urlencode }}" class="btn btn-whatsapp" target="_blank" rel="noopener">{{ icon("whatsapp") }} WhatsApp</a>
 </div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-{% if c.boundary_slug %}<script src="/{{ c.boundary_slug }}/boundary.js"></script>{% endif %}
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+{% if c.boundary_slug %}<script src="/{{ c.boundary_slug }}/boundary.js" defer></script>{% endif %}
 <script>window.PAGE = {{ page_js|safe }};</script>
-<script src="/assets/map.js"></script>
+<script src="/assets/map.js" defer></script>
 </body>
 </html>

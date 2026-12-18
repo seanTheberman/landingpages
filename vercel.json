@@ -13,6 +13,36 @@
       "destination": "/adamstown/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertadamstown.ie"
+        }
+      ],
+      "destination": "/seo/adamstown/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertadamstown.ie"
+        }
+      ],
+      "destination": "/seo/adamstown/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertadamstown.ie"
+        }
+      ],
+      "destination": "/seo/adamstown/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -21,6 +51,36 @@
         }
       ],
       "destination": "/adamstown/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertadamstown.ie"
+        }
+      ],
+      "destination": "/seo/adamstown/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertadamstown.ie"
+        }
+      ],
+      "destination": "/seo/adamstown/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertadamstown.ie"
+        }
+      ],
+      "destination": "/seo/adamstown/llms.txt"
     },
     {
       "source": "/",
@@ -33,6 +93,36 @@
       "destination": "/artane/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertartane.ie"
+        }
+      ],
+      "destination": "/seo/artane/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertartane.ie"
+        }
+      ],
+      "destination": "/seo/artane/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertartane.ie"
+        }
+      ],
+      "destination": "/seo/artane/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -41,6 +131,36 @@
         }
       ],
       "destination": "/artane/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertartane.ie"
+        }
+      ],
+      "destination": "/seo/artane/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertartane.ie"
+        }
+      ],
+      "destination": "/seo/artane/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertartane.ie"
+        }
+      ],
+      "destination": "/seo/artane/llms.txt"
     },
     {
       "source": "/",
@@ -53,6 +173,36 @@
       "destination": "/balbriggan/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbalbriggan.ie"
+        }
+      ],
+      "destination": "/seo/balbriggan/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbalbriggan.ie"
+        }
+      ],
+      "destination": "/seo/balbriggan/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbalbriggan.ie"
+        }
+      ],
+      "destination": "/seo/balbriggan/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -61,6 +211,36 @@
         }
       ],
       "destination": "/balbriggan/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertbalbriggan.ie"
+        }
+      ],
+      "destination": "/seo/balbriggan/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertbalbriggan.ie"
+        }
+      ],
+      "destination": "/seo/balbriggan/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertbalbriggan.ie"
+        }
+      ],
+      "destination": "/seo/balbriggan/llms.txt"
     },
     {
       "source": "/",
@@ -73,6 +253,36 @@
       "destination": "/baldoyle/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/seo/baldoyle/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/seo/baldoyle/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/seo/baldoyle/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -81,6 +291,36 @@
         }
       ],
       "destination": "/baldoyle/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/seo/baldoyle/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/seo/baldoyle/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/seo/baldoyle/llms.txt"
     },
     {
       "source": "/",
@@ -93,6 +333,36 @@
       "destination": "/ballinteer/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballinteer.ie"
+        }
+      ],
+      "destination": "/seo/ballinteer/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballinteer.ie"
+        }
+      ],
+      "destination": "/seo/ballinteer/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballinteer.ie"
+        }
+      ],
+      "destination": "/seo/ballinteer/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -101,6 +371,36 @@
         }
       ],
       "destination": "/ballinteer/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballinteer.ie"
+        }
+      ],
+      "destination": "/seo/ballinteer/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballinteer.ie"
+        }
+      ],
+      "destination": "/seo/ballinteer/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballinteer.ie"
+        }
+      ],
+      "destination": "/seo/ballinteer/llms.txt"
     },
     {
       "source": "/",
@@ -113,6 +413,36 @@
       "destination": "/ballsbridge/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/seo/ballsbridge/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/seo/ballsbridge/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/seo/ballsbridge/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -121,6 +451,36 @@
         }
       ],
       "destination": "/ballsbridge/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/seo/ballsbridge/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/seo/ballsbridge/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/seo/ballsbridge/llms.txt"
     },
     {
       "source": "/",
@@ -133,6 +493,36 @@
       "destination": "/blackrock/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertblackrock.ie"
+        }
+      ],
+      "destination": "/seo/blackrock/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertblackrock.ie"
+        }
+      ],
+      "destination": "/seo/blackrock/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertblackrock.ie"
+        }
+      ],
+      "destination": "/seo/blackrock/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -141,6 +531,36 @@
         }
       ],
       "destination": "/blackrock/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertblackrock.ie"
+        }
+      ],
+      "destination": "/seo/blackrock/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertblackrock.ie"
+        }
+      ],
+      "destination": "/seo/blackrock/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertblackrock.ie"
+        }
+      ],
+      "destination": "/seo/blackrock/llms.txt"
     },
     {
       "source": "/",
@@ -153,6 +573,36 @@
       "destination": "/churchtown/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/seo/churchtown/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/seo/churchtown/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/seo/churchtown/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -161,6 +611,36 @@
         }
       ],
       "destination": "/churchtown/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/seo/churchtown/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/seo/churchtown/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/seo/churchtown/llms.txt"
     },
     {
       "source": "/",
@@ -173,6 +653,36 @@
       "destination": "/citywest/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcitywest.ie"
+        }
+      ],
+      "destination": "/seo/citywest/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcitywest.ie"
+        }
+      ],
+      "destination": "/seo/citywest/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcitywest.ie"
+        }
+      ],
+      "destination": "/seo/citywest/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -181,6 +691,36 @@
         }
       ],
       "destination": "/citywest/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcitywest.ie"
+        }
+      ],
+      "destination": "/seo/citywest/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcitywest.ie"
+        }
+      ],
+      "destination": "/seo/citywest/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcitywest.ie"
+        }
+      ],
+      "destination": "/seo/citywest/llms.txt"
     },
     {
       "source": "/",
@@ -193,6 +733,36 @@
       "destination": "/clonsilla/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/seo/clonsilla/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/seo/clonsilla/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/seo/clonsilla/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -201,6 +771,36 @@
         }
       ],
       "destination": "/clonsilla/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/seo/clonsilla/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/seo/clonsilla/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/seo/clonsilla/llms.txt"
     },
     {
       "source": "/",
@@ -213,6 +813,36 @@
       "destination": "/clontarf/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclontarf.ie"
+        }
+      ],
+      "destination": "/seo/clontarf/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclontarf.ie"
+        }
+      ],
+      "destination": "/seo/clontarf/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclontarf.ie"
+        }
+      ],
+      "destination": "/seo/clontarf/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -221,6 +851,36 @@
         }
       ],
       "destination": "/clontarf/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclontarf.ie"
+        }
+      ],
+      "destination": "/seo/clontarf/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclontarf.ie"
+        }
+      ],
+      "destination": "/seo/clontarf/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclontarf.ie"
+        }
+      ],
+      "destination": "/seo/clontarf/llms.txt"
     },
     {
       "source": "/",
@@ -233,6 +893,36 @@
       "destination": "/cork-city/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/seo/cork-city/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/seo/cork-city/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/seo/cork-city/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -241,6 +931,36 @@
         }
       ],
       "destination": "/cork-city/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/seo/cork-city/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/seo/cork-city/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/seo/cork-city/llms.txt"
     },
     {
       "source": "/",
@@ -253,6 +973,36 @@
       "destination": "/drumcondra/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/seo/drumcondra/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/seo/drumcondra/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/seo/drumcondra/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -261,6 +1011,36 @@
         }
       ],
       "destination": "/drumcondra/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/seo/drumcondra/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/seo/drumcondra/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/seo/drumcondra/llms.txt"
     },
     {
       "source": "/",
@@ -273,6 +1053,36 @@
       "destination": "/dublin-10/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin10.ie"
+        }
+      ],
+      "destination": "/seo/dublin-10/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin10.ie"
+        }
+      ],
+      "destination": "/seo/dublin-10/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin10.ie"
+        }
+      ],
+      "destination": "/seo/dublin-10/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -281,6 +1091,36 @@
         }
       ],
       "destination": "/dublin-10/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin10.ie"
+        }
+      ],
+      "destination": "/seo/dublin-10/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin10.ie"
+        }
+      ],
+      "destination": "/seo/dublin-10/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin10.ie"
+        }
+      ],
+      "destination": "/seo/dublin-10/llms.txt"
     },
     {
       "source": "/",
@@ -293,6 +1133,36 @@
       "destination": "/dublin-11/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin11.ie"
+        }
+      ],
+      "destination": "/seo/dublin-11/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin11.ie"
+        }
+      ],
+      "destination": "/seo/dublin-11/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin11.ie"
+        }
+      ],
+      "destination": "/seo/dublin-11/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -301,6 +1171,36 @@
         }
       ],
       "destination": "/dublin-11/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin11.ie"
+        }
+      ],
+      "destination": "/seo/dublin-11/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin11.ie"
+        }
+      ],
+      "destination": "/seo/dublin-11/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin11.ie"
+        }
+      ],
+      "destination": "/seo/dublin-11/llms.txt"
     },
     {
       "source": "/",
@@ -313,6 +1213,36 @@
       "destination": "/dublin-12/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin12.ie"
+        }
+      ],
+      "destination": "/seo/dublin-12/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin12.ie"
+        }
+      ],
+      "destination": "/seo/dublin-12/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin12.ie"
+        }
+      ],
+      "destination": "/seo/dublin-12/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -321,6 +1251,36 @@
         }
       ],
       "destination": "/dublin-12/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin12.ie"
+        }
+      ],
+      "destination": "/seo/dublin-12/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin12.ie"
+        }
+      ],
+      "destination": "/seo/dublin-12/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin12.ie"
+        }
+      ],
+      "destination": "/seo/dublin-12/llms.txt"
     },
     {
       "source": "/",
@@ -333,6 +1293,36 @@
       "destination": "/dublin-13/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin13.ie"
+        }
+      ],
+      "destination": "/seo/dublin-13/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin13.ie"
+        }
+      ],
+      "destination": "/seo/dublin-13/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin13.ie"
+        }
+      ],
+      "destination": "/seo/dublin-13/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -341,6 +1331,36 @@
         }
       ],
       "destination": "/dublin-13/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin13.ie"
+        }
+      ],
+      "destination": "/seo/dublin-13/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin13.ie"
+        }
+      ],
+      "destination": "/seo/dublin-13/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin13.ie"
+        }
+      ],
+      "destination": "/seo/dublin-13/llms.txt"
     },
     {
       "source": "/",
@@ -353,6 +1373,36 @@
       "destination": "/dublin-14/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin14.ie"
+        }
+      ],
+      "destination": "/seo/dublin-14/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin14.ie"
+        }
+      ],
+      "destination": "/seo/dublin-14/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin14.ie"
+        }
+      ],
+      "destination": "/seo/dublin-14/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -361,6 +1411,36 @@
         }
       ],
       "destination": "/dublin-14/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin14.ie"
+        }
+      ],
+      "destination": "/seo/dublin-14/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin14.ie"
+        }
+      ],
+      "destination": "/seo/dublin-14/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin14.ie"
+        }
+      ],
+      "destination": "/seo/dublin-14/llms.txt"
     },
     {
       "source": "/",
@@ -373,6 +1453,36 @@
       "destination": "/dublin-16/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin16.ie"
+        }
+      ],
+      "destination": "/seo/dublin-16/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin16.ie"
+        }
+      ],
+      "destination": "/seo/dublin-16/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin16.ie"
+        }
+      ],
+      "destination": "/seo/dublin-16/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -381,6 +1491,36 @@
         }
       ],
       "destination": "/dublin-16/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin16.ie"
+        }
+      ],
+      "destination": "/seo/dublin-16/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin16.ie"
+        }
+      ],
+      "destination": "/seo/dublin-16/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin16.ie"
+        }
+      ],
+      "destination": "/seo/dublin-16/llms.txt"
     },
     {
       "source": "/",
@@ -393,6 +1533,36 @@
       "destination": "/dublin-17/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin17.ie"
+        }
+      ],
+      "destination": "/seo/dublin-17/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin17.ie"
+        }
+      ],
+      "destination": "/seo/dublin-17/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin17.ie"
+        }
+      ],
+      "destination": "/seo/dublin-17/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -401,6 +1571,36 @@
         }
       ],
       "destination": "/dublin-17/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin17.ie"
+        }
+      ],
+      "destination": "/seo/dublin-17/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin17.ie"
+        }
+      ],
+      "destination": "/seo/dublin-17/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin17.ie"
+        }
+      ],
+      "destination": "/seo/dublin-17/llms.txt"
     },
     {
       "source": "/",
@@ -413,6 +1613,36 @@
       "destination": "/dublin-18/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin18.ie"
+        }
+      ],
+      "destination": "/seo/dublin-18/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin18.ie"
+        }
+      ],
+      "destination": "/seo/dublin-18/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin18.ie"
+        }
+      ],
+      "destination": "/seo/dublin-18/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -421,6 +1651,36 @@
         }
       ],
       "destination": "/dublin-18/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin18.ie"
+        }
+      ],
+      "destination": "/seo/dublin-18/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin18.ie"
+        }
+      ],
+      "destination": "/seo/dublin-18/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin18.ie"
+        }
+      ],
+      "destination": "/seo/dublin-18/llms.txt"
     },
     {
       "source": "/",
@@ -433,6 +1693,36 @@
       "destination": "/dublin-20/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin20.ie"
+        }
+      ],
+      "destination": "/seo/dublin-20/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin20.ie"
+        }
+      ],
+      "destination": "/seo/dublin-20/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin20.ie"
+        }
+      ],
+      "destination": "/seo/dublin-20/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -441,6 +1731,36 @@
         }
       ],
       "destination": "/dublin-20/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin20.ie"
+        }
+      ],
+      "destination": "/seo/dublin-20/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin20.ie"
+        }
+      ],
+      "destination": "/seo/dublin-20/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin20.ie"
+        }
+      ],
+      "destination": "/seo/dublin-20/llms.txt"
     },
     {
       "source": "/",
@@ -453,6 +1773,36 @@
       "destination": "/dublin-22/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin22.ie"
+        }
+      ],
+      "destination": "/seo/dublin-22/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin22.ie"
+        }
+      ],
+      "destination": "/seo/dublin-22/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin22.ie"
+        }
+      ],
+      "destination": "/seo/dublin-22/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -461,6 +1811,36 @@
         }
       ],
       "destination": "/dublin-22/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin22.ie"
+        }
+      ],
+      "destination": "/seo/dublin-22/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin22.ie"
+        }
+      ],
+      "destination": "/seo/dublin-22/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin22.ie"
+        }
+      ],
+      "destination": "/seo/dublin-22/llms.txt"
     },
     {
       "source": "/",
@@ -473,6 +1853,36 @@
       "destination": "/dublin-24/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin24.ie"
+        }
+      ],
+      "destination": "/seo/dublin-24/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin24.ie"
+        }
+      ],
+      "destination": "/seo/dublin-24/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin24.ie"
+        }
+      ],
+      "destination": "/seo/dublin-24/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -481,6 +1891,36 @@
         }
       ],
       "destination": "/dublin-24/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin24.ie"
+        }
+      ],
+      "destination": "/seo/dublin-24/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin24.ie"
+        }
+      ],
+      "destination": "/seo/dublin-24/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin24.ie"
+        }
+      ],
+      "destination": "/seo/dublin-24/llms.txt"
     },
     {
       "source": "/",
@@ -493,6 +1933,36 @@
       "destination": "/dundrum/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdundrum.ie"
+        }
+      ],
+      "destination": "/seo/dundrum/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdundrum.ie"
+        }
+      ],
+      "destination": "/seo/dundrum/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdundrum.ie"
+        }
+      ],
+      "destination": "/seo/dundrum/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -501,6 +1971,36 @@
         }
       ],
       "destination": "/dundrum/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdundrum.ie"
+        }
+      ],
+      "destination": "/seo/dundrum/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdundrum.ie"
+        }
+      ],
+      "destination": "/seo/dundrum/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdundrum.ie"
+        }
+      ],
+      "destination": "/seo/dundrum/llms.txt"
     },
     {
       "source": "/",
@@ -513,6 +2013,36 @@
       "destination": "/firhouse/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/seo/firhouse/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/seo/firhouse/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/seo/firhouse/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -521,6 +2051,36 @@
         }
       ],
       "destination": "/firhouse/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/seo/firhouse/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/seo/firhouse/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/seo/firhouse/llms.txt"
     },
     {
       "source": "/",
@@ -533,6 +2093,36 @@
       "destination": "/glasnevin/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/seo/glasnevin/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/seo/glasnevin/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/seo/glasnevin/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -541,6 +2131,36 @@
         }
       ],
       "destination": "/glasnevin/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/seo/glasnevin/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/seo/glasnevin/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/seo/glasnevin/llms.txt"
     },
     {
       "source": "/",
@@ -553,6 +2173,36 @@
       "destination": "/howth/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerthowth.ie"
+        }
+      ],
+      "destination": "/seo/howth/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerthowth.ie"
+        }
+      ],
+      "destination": "/seo/howth/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerthowth.ie"
+        }
+      ],
+      "destination": "/seo/howth/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -561,6 +2211,36 @@
         }
       ],
       "destination": "/howth/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerthowth.ie"
+        }
+      ],
+      "destination": "/seo/howth/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerthowth.ie"
+        }
+      ],
+      "destination": "/seo/howth/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerthowth.ie"
+        }
+      ],
+      "destination": "/seo/howth/llms.txt"
     },
     {
       "source": "/",
@@ -573,6 +2253,36 @@
       "destination": "/knocklyon/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/seo/knocklyon/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/seo/knocklyon/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/seo/knocklyon/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -581,6 +2291,36 @@
         }
       ],
       "destination": "/knocklyon/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/seo/knocklyon/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/seo/knocklyon/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/seo/knocklyon/llms.txt"
     },
     {
       "source": "/",
@@ -593,6 +2333,36 @@
       "destination": "/malahide/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmalahide.ie"
+        }
+      ],
+      "destination": "/seo/malahide/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmalahide.ie"
+        }
+      ],
+      "destination": "/seo/malahide/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmalahide.ie"
+        }
+      ],
+      "destination": "/seo/malahide/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -601,6 +2371,36 @@
         }
       ],
       "destination": "/malahide/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmalahide.ie"
+        }
+      ],
+      "destination": "/seo/malahide/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmalahide.ie"
+        }
+      ],
+      "destination": "/seo/malahide/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmalahide.ie"
+        }
+      ],
+      "destination": "/seo/malahide/llms.txt"
     },
     {
       "source": "/",
@@ -613,6 +2413,36 @@
       "destination": "/mulhuddart/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/seo/mulhuddart/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/seo/mulhuddart/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/seo/mulhuddart/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -621,6 +2451,36 @@
         }
       ],
       "destination": "/mulhuddart/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/seo/mulhuddart/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/seo/mulhuddart/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/seo/mulhuddart/llms.txt"
     },
     {
       "source": "/",
@@ -633,6 +2493,36 @@
       "destination": "/phibsborough/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/seo/phibsborough/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/seo/phibsborough/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/seo/phibsborough/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -641,6 +2531,36 @@
         }
       ],
       "destination": "/phibsborough/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/seo/phibsborough/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/seo/phibsborough/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/seo/phibsborough/llms.txt"
     },
     {
       "source": "/",
@@ -653,6 +2573,36 @@
       "destination": "/portmarnock/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/seo/portmarnock/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/seo/portmarnock/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/seo/portmarnock/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -661,6 +2611,36 @@
         }
       ],
       "destination": "/portmarnock/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/seo/portmarnock/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/seo/portmarnock/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/seo/portmarnock/llms.txt"
     },
     {
       "source": "/",
@@ -673,6 +2653,36 @@
       "destination": "/raheny/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertraheny.ie"
+        }
+      ],
+      "destination": "/seo/raheny/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertraheny.ie"
+        }
+      ],
+      "destination": "/seo/raheny/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertraheny.ie"
+        }
+      ],
+      "destination": "/seo/raheny/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -681,6 +2691,36 @@
         }
       ],
       "destination": "/raheny/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertraheny.ie"
+        }
+      ],
+      "destination": "/seo/raheny/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertraheny.ie"
+        }
+      ],
+      "destination": "/seo/raheny/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertraheny.ie"
+        }
+      ],
+      "destination": "/seo/raheny/llms.txt"
     },
     {
       "source": "/",
@@ -693,6 +2733,36 @@
       "destination": "/ranelagh/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertranelagh.ie"
+        }
+      ],
+      "destination": "/seo/ranelagh/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertranelagh.ie"
+        }
+      ],
+      "destination": "/seo/ranelagh/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertranelagh.ie"
+        }
+      ],
+      "destination": "/seo/ranelagh/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -701,6 +2771,36 @@
         }
       ],
       "destination": "/ranelagh/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertranelagh.ie"
+        }
+      ],
+      "destination": "/seo/ranelagh/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertranelagh.ie"
+        }
+      ],
+      "destination": "/seo/ranelagh/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertranelagh.ie"
+        }
+      ],
+      "destination": "/seo/ranelagh/llms.txt"
     },
     {
       "source": "/",
@@ -713,6 +2813,36 @@
       "destination": "/rathgar/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrathgar.ie"
+        }
+      ],
+      "destination": "/seo/rathgar/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrathgar.ie"
+        }
+      ],
+      "destination": "/seo/rathgar/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrathgar.ie"
+        }
+      ],
+      "destination": "/seo/rathgar/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -721,6 +2851,36 @@
         }
       ],
       "destination": "/rathgar/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrathgar.ie"
+        }
+      ],
+      "destination": "/seo/rathgar/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrathgar.ie"
+        }
+      ],
+      "destination": "/seo/rathgar/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrathgar.ie"
+        }
+      ],
+      "destination": "/seo/rathgar/llms.txt"
     },
     {
       "source": "/",
@@ -733,6 +2893,36 @@
       "destination": "/rush/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrush.ie"
+        }
+      ],
+      "destination": "/seo/rush/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrush.ie"
+        }
+      ],
+      "destination": "/seo/rush/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrush.ie"
+        }
+      ],
+      "destination": "/seo/rush/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -741,6 +2931,36 @@
         }
       ],
       "destination": "/rush/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrush.ie"
+        }
+      ],
+      "destination": "/seo/rush/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrush.ie"
+        }
+      ],
+      "destination": "/seo/rush/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrush.ie"
+        }
+      ],
+      "destination": "/seo/rush/llms.txt"
     },
     {
       "source": "/",
@@ -753,6 +2973,36 @@
       "destination": "/sandyford/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsandyford.ie"
+        }
+      ],
+      "destination": "/seo/sandyford/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsandyford.ie"
+        }
+      ],
+      "destination": "/seo/sandyford/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsandyford.ie"
+        }
+      ],
+      "destination": "/seo/sandyford/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -761,6 +3011,36 @@
         }
       ],
       "destination": "/sandyford/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsandyford.ie"
+        }
+      ],
+      "destination": "/seo/sandyford/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsandyford.ie"
+        }
+      ],
+      "destination": "/seo/sandyford/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsandyford.ie"
+        }
+      ],
+      "destination": "/seo/sandyford/llms.txt"
     },
     {
       "source": "/",
@@ -773,6 +3053,36 @@
       "destination": "/santry/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsantry.ie"
+        }
+      ],
+      "destination": "/seo/santry/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsantry.ie"
+        }
+      ],
+      "destination": "/seo/santry/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsantry.ie"
+        }
+      ],
+      "destination": "/seo/santry/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -781,6 +3091,36 @@
         }
       ],
       "destination": "/santry/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsantry.ie"
+        }
+      ],
+      "destination": "/seo/santry/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsantry.ie"
+        }
+      ],
+      "destination": "/seo/santry/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsantry.ie"
+        }
+      ],
+      "destination": "/seo/santry/llms.txt"
     },
     {
       "source": "/",
@@ -793,6 +3133,36 @@
       "destination": "/shankill/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertshankill.ie"
+        }
+      ],
+      "destination": "/seo/shankill/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertshankill.ie"
+        }
+      ],
+      "destination": "/seo/shankill/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertshankill.ie"
+        }
+      ],
+      "destination": "/seo/shankill/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -801,6 +3171,36 @@
         }
       ],
       "destination": "/shankill/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertshankill.ie"
+        }
+      ],
+      "destination": "/seo/shankill/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertshankill.ie"
+        }
+      ],
+      "destination": "/seo/shankill/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertshankill.ie"
+        }
+      ],
+      "destination": "/seo/shankill/llms.txt"
     },
     {
       "source": "/",
@@ -813,6 +3213,36 @@
       "destination": "/skerries/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertskerries.ie"
+        }
+      ],
+      "destination": "/seo/skerries/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertskerries.ie"
+        }
+      ],
+      "destination": "/seo/skerries/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertskerries.ie"
+        }
+      ],
+      "destination": "/seo/skerries/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -821,6 +3251,36 @@
         }
       ],
       "destination": "/skerries/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertskerries.ie"
+        }
+      ],
+      "destination": "/seo/skerries/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertskerries.ie"
+        }
+      ],
+      "destination": "/seo/skerries/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertskerries.ie"
+        }
+      ],
+      "destination": "/seo/skerries/llms.txt"
     },
     {
       "source": "/",
@@ -833,6 +3293,36 @@
       "destination": "/stillorgan/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/seo/stillorgan/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/seo/stillorgan/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/seo/stillorgan/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -841,6 +3331,36 @@
         }
       ],
       "destination": "/stillorgan/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/seo/stillorgan/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/seo/stillorgan/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/seo/stillorgan/llms.txt"
     },
     {
       "source": "/",
@@ -853,6 +3373,36 @@
       "destination": "/templeogue/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/seo/templeogue/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/seo/templeogue/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/seo/templeogue/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -861,6 +3411,36 @@
         }
       ],
       "destination": "/templeogue/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/seo/templeogue/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/seo/templeogue/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/seo/templeogue/llms.txt"
     },
     {
       "source": "/",
@@ -873,6 +3453,36 @@
       "destination": "/terenure/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertterenure.ie"
+        }
+      ],
+      "destination": "/seo/terenure/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertterenure.ie"
+        }
+      ],
+      "destination": "/seo/terenure/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertterenure.ie"
+        }
+      ],
+      "destination": "/seo/terenure/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -881,6 +3491,36 @@
         }
       ],
       "destination": "/terenure/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertterenure.ie"
+        }
+      ],
+      "destination": "/seo/terenure/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertterenure.ie"
+        }
+      ],
+      "destination": "/seo/terenure/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertterenure.ie"
+        }
+      ],
+      "destination": "/seo/terenure/llms.txt"
     },
     {
       "source": "/",
@@ -893,6 +3533,36 @@
       "destination": "/phibsborough/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*phibsborough.*"
+        }
+      ],
+      "destination": "/seo/phibsborough/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*phibsborough.*"
+        }
+      ],
+      "destination": "/seo/phibsborough/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*phibsborough.*"
+        }
+      ],
+      "destination": "/seo/phibsborough/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -901,6 +3571,36 @@
         }
       ],
       "destination": "/portmarnock/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*portmarnock.*"
+        }
+      ],
+      "destination": "/seo/portmarnock/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*portmarnock.*"
+        }
+      ],
+      "destination": "/seo/portmarnock/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*portmarnock.*"
+        }
+      ],
+      "destination": "/seo/portmarnock/llms.txt"
     },
     {
       "source": "/",
@@ -913,6 +3613,36 @@
       "destination": "/ballsbridge/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballsbridge.*"
+        }
+      ],
+      "destination": "/seo/ballsbridge/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballsbridge.*"
+        }
+      ],
+      "destination": "/seo/ballsbridge/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballsbridge.*"
+        }
+      ],
+      "destination": "/seo/ballsbridge/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -921,6 +3651,36 @@
         }
       ],
       "destination": "/templeogue/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*templeogue.*"
+        }
+      ],
+      "destination": "/seo/templeogue/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*templeogue.*"
+        }
+      ],
+      "destination": "/seo/templeogue/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*templeogue.*"
+        }
+      ],
+      "destination": "/seo/templeogue/llms.txt"
     },
     {
       "source": "/",
@@ -933,6 +3693,36 @@
       "destination": "/stillorgan/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*stillorgan.*"
+        }
+      ],
+      "destination": "/seo/stillorgan/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*stillorgan.*"
+        }
+      ],
+      "destination": "/seo/stillorgan/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*stillorgan.*"
+        }
+      ],
+      "destination": "/seo/stillorgan/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -941,6 +3731,36 @@
         }
       ],
       "destination": "/mulhuddart/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*mulhuddart.*"
+        }
+      ],
+      "destination": "/seo/mulhuddart/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*mulhuddart.*"
+        }
+      ],
+      "destination": "/seo/mulhuddart/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*mulhuddart.*"
+        }
+      ],
+      "destination": "/seo/mulhuddart/llms.txt"
     },
     {
       "source": "/",
@@ -953,6 +3773,36 @@
       "destination": "/drumcondra/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*drumcondra.*"
+        }
+      ],
+      "destination": "/seo/drumcondra/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*drumcondra.*"
+        }
+      ],
+      "destination": "/seo/drumcondra/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*drumcondra.*"
+        }
+      ],
+      "destination": "/seo/drumcondra/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -961,6 +3811,36 @@
         }
       ],
       "destination": "/churchtown/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*churchtown.*"
+        }
+      ],
+      "destination": "/seo/churchtown/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*churchtown.*"
+        }
+      ],
+      "destination": "/seo/churchtown/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*churchtown.*"
+        }
+      ],
+      "destination": "/seo/churchtown/llms.txt"
     },
     {
       "source": "/",
@@ -973,6 +3853,36 @@
       "destination": "/ballinteer/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballinteer.*"
+        }
+      ],
+      "destination": "/seo/ballinteer/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballinteer.*"
+        }
+      ],
+      "destination": "/seo/ballinteer/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballinteer.*"
+        }
+      ],
+      "destination": "/seo/ballinteer/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -981,6 +3891,36 @@
         }
       ],
       "destination": "/balbriggan/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*balbriggan.*"
+        }
+      ],
+      "destination": "/seo/balbriggan/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*balbriggan.*"
+        }
+      ],
+      "destination": "/seo/balbriggan/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*balbriggan.*"
+        }
+      ],
+      "destination": "/seo/balbriggan/llms.txt"
     },
     {
       "source": "/",
@@ -993,6 +3933,36 @@
       "destination": "/adamstown/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*adamstown.*"
+        }
+      ],
+      "destination": "/seo/adamstown/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*adamstown.*"
+        }
+      ],
+      "destination": "/seo/adamstown/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*adamstown.*"
+        }
+      ],
+      "destination": "/seo/adamstown/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1001,6 +3971,36 @@
         }
       ],
       "destination": "/sandyford/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*sandyford.*"
+        }
+      ],
+      "destination": "/seo/sandyford/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*sandyford.*"
+        }
+      ],
+      "destination": "/seo/sandyford/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*sandyford.*"
+        }
+      ],
+      "destination": "/seo/sandyford/llms.txt"
     },
     {
       "source": "/",
@@ -1013,6 +4013,36 @@
       "destination": "/knocklyon/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*knocklyon.*"
+        }
+      ],
+      "destination": "/seo/knocklyon/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*knocklyon.*"
+        }
+      ],
+      "destination": "/seo/knocklyon/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*knocklyon.*"
+        }
+      ],
+      "destination": "/seo/knocklyon/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1021,6 +4051,36 @@
         }
       ],
       "destination": "/glasnevin/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*glasnevin.*"
+        }
+      ],
+      "destination": "/seo/glasnevin/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*glasnevin.*"
+        }
+      ],
+      "destination": "/seo/glasnevin/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*glasnevin.*"
+        }
+      ],
+      "destination": "/seo/glasnevin/llms.txt"
     },
     {
       "source": "/",
@@ -1033,6 +4093,36 @@
       "destination": "/clonsilla/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clonsilla.*"
+        }
+      ],
+      "destination": "/seo/clonsilla/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clonsilla.*"
+        }
+      ],
+      "destination": "/seo/clonsilla/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clonsilla.*"
+        }
+      ],
+      "destination": "/seo/clonsilla/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1041,6 +4131,36 @@
         }
       ],
       "destination": "/blackrock/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*blackrock.*"
+        }
+      ],
+      "destination": "/seo/blackrock/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*blackrock.*"
+        }
+      ],
+      "destination": "/seo/blackrock/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*blackrock.*"
+        }
+      ],
+      "destination": "/seo/blackrock/llms.txt"
     },
     {
       "source": "/",
@@ -1053,6 +4173,36 @@
       "destination": "/cork-city/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cork-?city.*"
+        }
+      ],
+      "destination": "/seo/cork-city/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cork-?city.*"
+        }
+      ],
+      "destination": "/seo/cork-city/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cork-?city.*"
+        }
+      ],
+      "destination": "/seo/cork-city/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1061,6 +4211,36 @@
         }
       ],
       "destination": "/dublin-6w/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?6w.*"
+        }
+      ],
+      "destination": "/seo/dublin-6w/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?6w.*"
+        }
+      ],
+      "destination": "/seo/dublin-6w/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?6w.*"
+        }
+      ],
+      "destination": "/seo/dublin-6w/llms.txt"
     },
     {
       "source": "/",
@@ -1073,6 +4253,36 @@
       "destination": "/dublin-10/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?10.*"
+        }
+      ],
+      "destination": "/seo/dublin-10/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?10.*"
+        }
+      ],
+      "destination": "/seo/dublin-10/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?10.*"
+        }
+      ],
+      "destination": "/seo/dublin-10/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1081,6 +4291,36 @@
         }
       ],
       "destination": "/dublin-11/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?11.*"
+        }
+      ],
+      "destination": "/seo/dublin-11/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?11.*"
+        }
+      ],
+      "destination": "/seo/dublin-11/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?11.*"
+        }
+      ],
+      "destination": "/seo/dublin-11/llms.txt"
     },
     {
       "source": "/",
@@ -1093,6 +4333,36 @@
       "destination": "/dublin-12/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?12.*"
+        }
+      ],
+      "destination": "/seo/dublin-12/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?12.*"
+        }
+      ],
+      "destination": "/seo/dublin-12/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?12.*"
+        }
+      ],
+      "destination": "/seo/dublin-12/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1101,6 +4371,36 @@
         }
       ],
       "destination": "/dublin-13/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?13.*"
+        }
+      ],
+      "destination": "/seo/dublin-13/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?13.*"
+        }
+      ],
+      "destination": "/seo/dublin-13/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?13.*"
+        }
+      ],
+      "destination": "/seo/dublin-13/llms.txt"
     },
     {
       "source": "/",
@@ -1113,6 +4413,36 @@
       "destination": "/dublin-14/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?14.*"
+        }
+      ],
+      "destination": "/seo/dublin-14/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?14.*"
+        }
+      ],
+      "destination": "/seo/dublin-14/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?14.*"
+        }
+      ],
+      "destination": "/seo/dublin-14/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1121,6 +4451,36 @@
         }
       ],
       "destination": "/dublin-15/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?15.*"
+        }
+      ],
+      "destination": "/seo/dublin-15/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?15.*"
+        }
+      ],
+      "destination": "/seo/dublin-15/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?15.*"
+        }
+      ],
+      "destination": "/seo/dublin-15/llms.txt"
     },
     {
       "source": "/",
@@ -1133,6 +4493,36 @@
       "destination": "/dublin-16/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?16.*"
+        }
+      ],
+      "destination": "/seo/dublin-16/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?16.*"
+        }
+      ],
+      "destination": "/seo/dublin-16/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?16.*"
+        }
+      ],
+      "destination": "/seo/dublin-16/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1141,6 +4531,36 @@
         }
       ],
       "destination": "/dublin-17/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?17.*"
+        }
+      ],
+      "destination": "/seo/dublin-17/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?17.*"
+        }
+      ],
+      "destination": "/seo/dublin-17/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?17.*"
+        }
+      ],
+      "destination": "/seo/dublin-17/llms.txt"
     },
     {
       "source": "/",
@@ -1153,6 +4573,36 @@
       "destination": "/dublin-18/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?18.*"
+        }
+      ],
+      "destination": "/seo/dublin-18/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?18.*"
+        }
+      ],
+      "destination": "/seo/dublin-18/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?18.*"
+        }
+      ],
+      "destination": "/seo/dublin-18/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1161,6 +4611,36 @@
         }
       ],
       "destination": "/dublin-20/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?20.*"
+        }
+      ],
+      "destination": "/seo/dublin-20/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?20.*"
+        }
+      ],
+      "destination": "/seo/dublin-20/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?20.*"
+        }
+      ],
+      "destination": "/seo/dublin-20/llms.txt"
     },
     {
       "source": "/",
@@ -1173,6 +4653,36 @@
       "destination": "/dublin-22/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?22.*"
+        }
+      ],
+      "destination": "/seo/dublin-22/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?22.*"
+        }
+      ],
+      "destination": "/seo/dublin-22/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?22.*"
+        }
+      ],
+      "destination": "/seo/dublin-22/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1181,6 +4691,36 @@
         }
       ],
       "destination": "/dublin-24/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?24.*"
+        }
+      ],
+      "destination": "/seo/dublin-24/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?24.*"
+        }
+      ],
+      "destination": "/seo/dublin-24/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?24.*"
+        }
+      ],
+      "destination": "/seo/dublin-24/llms.txt"
     },
     {
       "source": "/",
@@ -1193,6 +4733,36 @@
       "destination": "/terenure/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*terenure.*"
+        }
+      ],
+      "destination": "/seo/terenure/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*terenure.*"
+        }
+      ],
+      "destination": "/seo/terenure/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*terenure.*"
+        }
+      ],
+      "destination": "/seo/terenure/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1201,6 +4771,36 @@
         }
       ],
       "destination": "/skerries/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*skerries.*"
+        }
+      ],
+      "destination": "/seo/skerries/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*skerries.*"
+        }
+      ],
+      "destination": "/seo/skerries/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*skerries.*"
+        }
+      ],
+      "destination": "/seo/skerries/llms.txt"
     },
     {
       "source": "/",
@@ -1213,6 +4813,36 @@
       "destination": "/shankill/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*shankill.*"
+        }
+      ],
+      "destination": "/seo/shankill/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*shankill.*"
+        }
+      ],
+      "destination": "/seo/shankill/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*shankill.*"
+        }
+      ],
+      "destination": "/seo/shankill/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1221,6 +4851,36 @@
         }
       ],
       "destination": "/ranelagh/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ranelagh.*"
+        }
+      ],
+      "destination": "/seo/ranelagh/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ranelagh.*"
+        }
+      ],
+      "destination": "/seo/ranelagh/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ranelagh.*"
+        }
+      ],
+      "destination": "/seo/ranelagh/llms.txt"
     },
     {
       "source": "/",
@@ -1233,6 +4893,36 @@
       "destination": "/malahide/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*malahide.*"
+        }
+      ],
+      "destination": "/seo/malahide/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*malahide.*"
+        }
+      ],
+      "destination": "/seo/malahide/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*malahide.*"
+        }
+      ],
+      "destination": "/seo/malahide/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1241,6 +4931,36 @@
         }
       ],
       "destination": "/firhouse/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*firhouse.*"
+        }
+      ],
+      "destination": "/seo/firhouse/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*firhouse.*"
+        }
+      ],
+      "destination": "/seo/firhouse/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*firhouse.*"
+        }
+      ],
+      "destination": "/seo/firhouse/llms.txt"
     },
     {
       "source": "/",
@@ -1253,6 +4973,36 @@
       "destination": "/clontarf/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clontarf.*"
+        }
+      ],
+      "destination": "/seo/clontarf/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clontarf.*"
+        }
+      ],
+      "destination": "/seo/clontarf/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clontarf.*"
+        }
+      ],
+      "destination": "/seo/clontarf/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1261,6 +5011,36 @@
         }
       ],
       "destination": "/citywest/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*citywest.*"
+        }
+      ],
+      "destination": "/seo/citywest/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*citywest.*"
+        }
+      ],
+      "destination": "/seo/citywest/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*citywest.*"
+        }
+      ],
+      "destination": "/seo/citywest/llms.txt"
     },
     {
       "source": "/",
@@ -1273,6 +5053,36 @@
       "destination": "/baldoyle/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*baldoyle.*"
+        }
+      ],
+      "destination": "/seo/baldoyle/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*baldoyle.*"
+        }
+      ],
+      "destination": "/seo/baldoyle/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*baldoyle.*"
+        }
+      ],
+      "destination": "/seo/baldoyle/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1281,6 +5091,36 @@
         }
       ],
       "destination": "/dublin-1/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?1.*"
+        }
+      ],
+      "destination": "/seo/dublin-1/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?1.*"
+        }
+      ],
+      "destination": "/seo/dublin-1/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?1.*"
+        }
+      ],
+      "destination": "/seo/dublin-1/llms.txt"
     },
     {
       "source": "/",
@@ -1293,6 +5133,36 @@
       "destination": "/dublin-2/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?2.*"
+        }
+      ],
+      "destination": "/seo/dublin-2/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?2.*"
+        }
+      ],
+      "destination": "/seo/dublin-2/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?2.*"
+        }
+      ],
+      "destination": "/seo/dublin-2/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1301,6 +5171,36 @@
         }
       ],
       "destination": "/dublin-3/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?3.*"
+        }
+      ],
+      "destination": "/seo/dublin-3/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?3.*"
+        }
+      ],
+      "destination": "/seo/dublin-3/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?3.*"
+        }
+      ],
+      "destination": "/seo/dublin-3/llms.txt"
     },
     {
       "source": "/",
@@ -1313,6 +5213,36 @@
       "destination": "/dublin-4/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?4.*"
+        }
+      ],
+      "destination": "/seo/dublin-4/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?4.*"
+        }
+      ],
+      "destination": "/seo/dublin-4/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?4.*"
+        }
+      ],
+      "destination": "/seo/dublin-4/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1321,6 +5251,36 @@
         }
       ],
       "destination": "/dublin-5/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?5.*"
+        }
+      ],
+      "destination": "/seo/dublin-5/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?5.*"
+        }
+      ],
+      "destination": "/seo/dublin-5/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?5.*"
+        }
+      ],
+      "destination": "/seo/dublin-5/llms.txt"
     },
     {
       "source": "/",
@@ -1333,6 +5293,36 @@
       "destination": "/dublin-6/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?6.*"
+        }
+      ],
+      "destination": "/seo/dublin-6/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?6.*"
+        }
+      ],
+      "destination": "/seo/dublin-6/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?6.*"
+        }
+      ],
+      "destination": "/seo/dublin-6/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1341,6 +5331,36 @@
         }
       ],
       "destination": "/dublin-7/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?7.*"
+        }
+      ],
+      "destination": "/seo/dublin-7/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?7.*"
+        }
+      ],
+      "destination": "/seo/dublin-7/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?7.*"
+        }
+      ],
+      "destination": "/seo/dublin-7/llms.txt"
     },
     {
       "source": "/",
@@ -1353,6 +5373,36 @@
       "destination": "/dublin-8/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?8.*"
+        }
+      ],
+      "destination": "/seo/dublin-8/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?8.*"
+        }
+      ],
+      "destination": "/seo/dublin-8/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?8.*"
+        }
+      ],
+      "destination": "/seo/dublin-8/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1361,6 +5411,36 @@
         }
       ],
       "destination": "/dublin-9/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?9.*"
+        }
+      ],
+      "destination": "/seo/dublin-9/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?9.*"
+        }
+      ],
+      "destination": "/seo/dublin-9/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin-?9.*"
+        }
+      ],
+      "destination": "/seo/dublin-9/llms.txt"
     },
     {
       "source": "/",
@@ -1373,6 +5453,36 @@
       "destination": "/rathgar/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*rathgar.*"
+        }
+      ],
+      "destination": "/seo/rathgar/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*rathgar.*"
+        }
+      ],
+      "destination": "/seo/rathgar/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*rathgar.*"
+        }
+      ],
+      "destination": "/seo/rathgar/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1381,6 +5491,36 @@
         }
       ],
       "destination": "/dundrum/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dundrum.*"
+        }
+      ],
+      "destination": "/seo/dundrum/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dundrum.*"
+        }
+      ],
+      "destination": "/seo/dundrum/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dundrum.*"
+        }
+      ],
+      "destination": "/seo/dundrum/llms.txt"
     },
     {
       "source": "/",
@@ -1393,6 +5533,36 @@
       "destination": "/dublin/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin.*"
+        }
+      ],
+      "destination": "/seo/dublin/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin.*"
+        }
+      ],
+      "destination": "/seo/dublin/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dublin.*"
+        }
+      ],
+      "destination": "/seo/dublin/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1401,6 +5571,36 @@
         }
       ],
       "destination": "/artane/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*artane.*"
+        }
+      ],
+      "destination": "/seo/artane/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*artane.*"
+        }
+      ],
+      "destination": "/seo/artane/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*artane.*"
+        }
+      ],
+      "destination": "/seo/artane/llms.txt"
     },
     {
       "source": "/",
@@ -1413,6 +5613,36 @@
       "destination": "/santry/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*santry.*"
+        }
+      ],
+      "destination": "/seo/santry/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*santry.*"
+        }
+      ],
+      "destination": "/seo/santry/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*santry.*"
+        }
+      ],
+      "destination": "/seo/santry/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1421,6 +5651,36 @@
         }
       ],
       "destination": "/raheny/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*raheny.*"
+        }
+      ],
+      "destination": "/seo/raheny/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*raheny.*"
+        }
+      ],
+      "destination": "/seo/raheny/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*raheny.*"
+        }
+      ],
+      "destination": "/seo/raheny/llms.txt"
     },
     {
       "source": "/",
@@ -1433,6 +5693,36 @@
       "destination": "/cavan/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cavan.*"
+        }
+      ],
+      "destination": "/seo/cavan/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cavan.*"
+        }
+      ],
+      "destination": "/seo/cavan/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cavan.*"
+        }
+      ],
+      "destination": "/seo/cavan/llms.txt"
+    },
+    {
       "source": "/",
       "has": [
         {
@@ -1441,6 +5731,36 @@
         }
       ],
       "destination": "/howth/"
+    },
+    {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*howth.*"
+        }
+      ],
+      "destination": "/seo/howth/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*howth.*"
+        }
+      ],
+      "destination": "/seo/howth/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*howth.*"
+        }
+      ],
+      "destination": "/seo/howth/llms.txt"
     },
     {
       "source": "/",
@@ -1453,8 +5773,50 @@
       "destination": "/rush/"
     },
     {
+      "source": "/robots.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*rush.*"
+        }
+      ],
+      "destination": "/seo/rush/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*rush.*"
+        }
+      ],
+      "destination": "/seo/rush/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*rush.*"
+        }
+      ],
+      "destination": "/seo/rush/llms.txt"
+    },
+    {
       "source": "/",
       "destination": "/home/"
+    },
+    {
+      "source": "/robots.txt",
+      "destination": "/seo/home/robots.txt"
+    },
+    {
+      "source": "/sitemap.xml",
+      "destination": "/seo/home/sitemap.xml"
+    },
+    {
+      "source": "/llms.txt",
+      "destination": "/seo/home/llms.txt"
     }
   ]
 }

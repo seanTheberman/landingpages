@@ -11,7 +11,7 @@
     var b = L.geoJSON(window.COUNTY_BOUNDARY, {style:{color:"#0b8a4a",weight:2.5,fillColor:"#0b8a4a",fillOpacity:.12}}).addTo(map);
     if (!P.fitTowns) map.fitBounds(b.getBounds(), {padding:[20,20]});
   }
-  var icon = L.divIcon({className:"",html:'<div style="width:16px;height:16px;border-radius:50%;background:#0b8a4a;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35)"></div>',iconSize:[16,16],iconAnchor:[8,8]});
+  var icon = L.divIcon({className:"",html:'<div style="width:24px;height:24px;display:grid;place-items:center"><div style="width:16px;height:16px;border-radius:50%;background:#0a7a41;border:3px solid #fff;box-shadow:0 2px 6px rgba(0,0,0,.35)"></div></div>',iconSize:[24,24],iconAnchor:[12,12]});
   var list = document.getElementById("townList");
   (P.mapTowns || []).forEach(function(t){
     var name=t[0], lat=t[1], lng=t[2];

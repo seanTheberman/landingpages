@@ -1,0 +1,3 @@
+# BER Cert Ireland
+
+> Local BER landing pages by area. Each domain serves one zone.

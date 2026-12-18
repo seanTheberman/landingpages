@@ -29,13 +29,13 @@ ICONS = {
 }
 
 BANDS = [
-    ("A0", "#1e88e5", "Zero fossil fuels, new top rating", False),
+    ("A0", "#1565c0", "Zero fossil fuels, new top rating", False),
     ("A", "#00843d", "Highly efficient", False),
-    ("B", "#4caf48", "Very good", False),
+    ("B", "#2e7d32", "Very good", False),
     ("C", "#b5d334", "Good, typical 2000s home", True),
     ("D", "#fdd20a", "Average, typical older home", True),
-    ("E", "#f7941d", "Below average", False),
-    ("F", "#ef4a23", "Poor", False),
+    ("E", "#c25700", "Below average", False),
+    ("F", "#c43712", "Poor", False),
     ("G", "#b3191f", "Least efficient", False),
 ]
 
@@ -214,8 +214,12 @@ def main():
             "center": c["center"], "zoom": c["zoom"], "focusZoom": c["focus_zoom"], "fitTowns": c.get("fit_towns", False),
             "countyName": c["name"], "leadEndpoint": LEAD_ENDPOINT, "mapTowns": c["map_towns"],
         }, ensure_ascii=False)
+        og_image = f"{canonical}og/{slug}.jpg" if canonical.startswith("https") else None
+        absolute_canonical = canonical.startswith("https")
+        inline_css = (ROOT / "assets" / "styles.css").read_text()
         html = tpl.render(c=c, canonical=canonical, brand=brand, year=year, faqs=faqs,
                           schema=schema_for(c, canonical, faqs, brand), page_js=page_js, whatsapp=WHATSAPP,
+                          og_image=og_image, inline_css=inline_css, absolute_canonical=absolute_canonical,
                           ICONS=ICONS, BANDS=BANDS, PROVINCES=PROVINCES, county_url=county_url)
         if c.get("landmarks"):
             html = "\n".join(line.rstrip() for line in html.splitlines())
@@ -224,9 +228,64 @@ def main():
         out.write_text(html)
         print("built", out.relative_to(ROOT), "->", canonical)
 
+        seo = ROOT / "seo" / slug
+        seo.mkdir(parents=True, exist_ok=True)
+        sitemap_line = "\nSitemap: " + canonical + "sitemap.xml\n" if canonical.startswith("https") else "\n"
+        (seo / "robots.txt").write_text("User-agent: *\nAllow: /\n" + sitemap_line)
+        if canonical.startswith("https"):
+            lastmod = datetime.date.today().isoformat()
+            (seo / "sitemap.xml").write_text(
+                '<?xml version="1.0" encoding="UTF-8"?>\n'
+                '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+                f"  <url><loc>{canonical}</loc><lastmod>{lastmod}</lastmod>"
+                "<changefreq>monthly</changefreq><priority>1.0</priority></url>\n</urlset>\n")
+            areas = ", ".join(c["all_towns"][:8])
+            eircodes = " and ".join(e[0] for e in c["eircodes"])
+            (seo / "llms.txt").write_text(f"""# BER Cert {c['name']}
+
+> SEAI-registered BER (Building Energy Rating) assessments in {c['name']}, Ireland. Certificates published on the SEAI national register, usually within 48 hours. Open Monday to Sunday.
+
+## Contact
+- Phone: {c['phone_display']} ({c['phone_tel']})
+- Email: {c['email']}
+- Book online: {canonical}
+
+## Coverage
+- Eircode areas: {eircodes}
+- Areas served include: {areas}
+
+## Prices (incl. VAT)
+- Apartment BER Cert: from €{c['prices']['apartment']}
+- House BER Cert (up to 3 bed): from €{c['prices']['house']}
+- Large house BER Cert (4+ bed): from €{c['prices']['large']}
+
+## Key facts
+- A BER is legally required when selling or renting a property in Ireland.
+- BER certificates are valid for up to 10 years.
+- Since 24 May 2026, new BERs use the simplified A0-G 8-band scale.
+- Assessments are carried out by fully qualified, SEAI-registered assessors.
+
+## Links
+- [BER Cert {c['name']}]({canonical}): book a local BER assessment online
+""")
+
+    # Fallback robots/sitemap/llms for unmapped hosts and preview URLs.
+    (ROOT / "seo" / "home").mkdir(parents=True, exist_ok=True)
+    (ROOT / "seo" / "home" / "robots.txt").write_text("User-agent: *\nDisallow: /\n")
+    (ROOT / "seo" / "home" / "sitemap.xml").write_text(
+        '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n</urlset>\n')
+    (ROOT / "seo" / "home" / "llms.txt").write_text("# BER Cert Ireland\n\n> Local BER landing pages by area. Each domain serves one zone.\n")
+
     # Vercel: each domain serves its page folder at "/".
     rewrites = []
     host_map = {}
+
+    def host_routes(slug, host):
+        rewrites.append({"source": "/", "has": [{"type": "host", "value": host}], "destination": f"/{slug}/"})
+        if (ROOT / "seo" / slug).exists():
+            for f in ("robots.txt", "sitemap.xml", "llms.txt"):
+                rewrites.append({"source": f"/{f}", "has": [{"type": "host", "value": host}], "destination": f"/seo/{slug}/{f}"})
+
     for slug, hosts in domains_cfg.items():
         if slug not in pages:
             raise SystemExit(f"domains.json maps to '{slug}' but no such page exists")
@@ -234,14 +293,16 @@ def main():
             if host in host_map:
                 raise SystemExit(f"{host} already maps to {host_map[host]}")
             host_map[host] = slug
-            rewrites.append({"source": "/", "has": [{"type": "host", "value": host}], "destination": f"/{slug}/"})
+            host_routes(slug, host)
     # Any other domain containing the page name opens it, e.g. bercertdublin10.ie -> /dublin-10/.
     # Longest keys first so "dublin10" wins over "dublin1" and "dublin".
     keys = sorted(((slug.replace("-", ""), slug) for slug in pages), key=lambda k: -len(k[0]))
     for _key, slug in keys:
         pattern = ".*" + slug.replace("-", "-?") + ".*"
-        rewrites.append({"source": "/", "has": [{"type": "host", "value": pattern}], "destination": f"/{slug}/"})
+        host_routes(slug, pattern)
     rewrites.append({"source": "/", "destination": "/home/"})
+    for f in ("robots.txt", "sitemap.xml", "llms.txt"):
+        rewrites.append({"source": f"/{f}", "destination": f"/seo/home/{f}"})
     vercel = {"cleanUrls": True, "trailingSlash": True, "rewrites": rewrites}
     (ROOT / "vercel.json").write_text(json.dumps(vercel, indent=2) + "\n")
     print("wrote vercel.json with", len(rewrites) - 1, "host rewrites")
