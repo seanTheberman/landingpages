@@ -1,6 +1,6 @@
 # BER Cert Drumcondra
 
-> SEAI-registered BER (Building Energy Rating) assessments in Drumcondra, Ireland. Certificates published on the SEAI national register, usually within 48 hours. Open Monday to Sunday.
+> SEAI-registered BER (Building Energy Rating) assessments in Drumcondra, Ireland. Certificates published on the SEAI national register, usually within an estimated 48 hours. Open Monday to Sunday.
 
 ## Contact
 - Phone: 01 946 2180 (+35319462180)

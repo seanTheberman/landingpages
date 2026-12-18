@@ -29,7 +29,7 @@ def make(slug, name, out):
         f_title = ImageFont.truetype(FONT_B, f_title.size - 6)
     d.text((72, 220), title, font=f_title, fill="white")
     d.text((72, 360), "SEAI-registered BER assessors", font=f_sub, fill="#e6f4ec")
-    d.text((72, 420), "Certs in 48 hours  ·  From €150  ·  Open Monday to Sunday", font=ImageFont.truetype(FONT_R, 34), fill="#9be7c4")
+    d.text((72, 420), "Certs in est. 48 hours  ·  From est. €150  ·  Open Monday to Sunday", font=ImageFont.truetype(FONT_R, 34), fill="#9be7c4")
     img.save(out, "JPEG", quality=84)
 
 

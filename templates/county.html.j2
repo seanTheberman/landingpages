@@ -23,7 +23,7 @@
 <meta property="og:type" content="website">
 <meta property="og:locale" content="en_IE">
 <meta property="og:site_name" content="{{ brand }}">
-<meta property="og:title" content="BER Cert {{ c.name }} | Local SEAI BER Assessors from €{{ c.prices.apartment }}">
+<meta property="og:title" content="BER Cert {{ c.name }} | Local SEAI BER Assessors from est. €{{ c.prices.apartment }}">
 <meta property="og:description" content="{{ c.og_description }}">
 {% if absolute_canonical %}<meta property="og:url" content="{{ canonical }}">{% endif %}
 {% if og_image %}<meta property="og:image" content="{{ og_image }}">
@@ -31,7 +31,7 @@
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="BER Cert {{ c.name }} | SEAI-registered BER assessors">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="BER Cert {{ c.name }} | Local SEAI BER Assessors from €{{ c.prices.apartment }}">
+<meta name="twitter:title" content="BER Cert {{ c.name }} | Local SEAI BER Assessors from est. €{{ c.prices.apartment }}">
 <meta name="twitter:description" content="{{ c.og_description }}">
 <meta name="twitter:image" content="{{ og_image }}">{% endif %}
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
@@ -75,7 +75,7 @@
         <p class="lead">{{ c.hero_lead }}</p>
         <ul class="hero-ticks">
           <li><span class="tick">✓</span>SEAI-registered assessors</li>
-          <li><span class="tick">✓</span>Certs in 48 hours</li>
+          <li><span class="tick">✓</span>Certs in est. 48 hours</li>
           <li><span class="tick">✓</span>{{ c.travel_tick }}</li>
           <li><span class="tick">✓</span>Open Monday to Sunday</li>
         </ul>
@@ -91,7 +91,7 @@
       </div>
 
       <div class="quote-card" id="quote">
-        <div class="price-tag">From <b>€{{ c.prices.apartment }}</b></div>
+        <div class="price-tag">From est. <b>€{{ c.prices.apartment }}</b></div>
         <form id="quoteForm" novalidate>
           <h2 class="form-h">Get your {{ c.name }} BER quote</h2>
           <p class="sub">Compare quotes from local SEAI assessors · Free, no obligation</p>
@@ -143,7 +143,7 @@
     {% if c.landmarks %}<div><b>{{ c.eircodes|map(attribute=0)|join(' / ') }}</b><span>{{ c.name }} Eircode area{% if c.eircodes|length > 1 %}s{% endif %}</span></div>
     <div><b>7 days</b><span>Monday to Sunday</span></div>
     <div><b>48 hrs</b><span>Typical cert turnaround</span></div>
-    <div><b>€{{ c.prices.apartment }}</b><span>Starting price for apartments</span></div>
+    <div><b>est. €{{ c.prices.apartment }}</b><span>Estimated starting price for apartments</span></div>
     {%- else %}<div><b>{{ c.stats.completed }}</b><span>BERs completed in {{ c.stats_scope }}</span></div>
     <div><b>48 hrs</b><span>Average cert turnaround</span></div>
     <div><b>{{ c.stats.areas }}</b><span>{{ c.name }} {{ c.area_plural }} covered</span></div>
@@ -204,10 +204,10 @@
       <h2>Your {{ c.name }} BER Cert in 4 Simple Steps</h2>
     </div>
     <div class="steps">
-      <div class="step"><h3>Request a quote</h3><p>Tell us your property type and location in {{ c.name }}. Get a fixed price instantly, with no hidden fees.</p></div>
+      <div class="step"><h3>Request a quote</h3><p>Tell us your property type and location in {{ c.name }}. Get an estimated price instantly, with no hidden fees. Final price is confirmed before booking.</p></div>
       <div class="step"><h3>Pick a time</h3><p>Choose any day from Monday to Sunday, at a time that suits you. Usually within 2-3 days.</p></div>
       <div class="step"><h3>Home survey</h3><p>Your SEAI-registered assessor visits for 1-2 hours to inspect insulation, windows, heating and ventilation.</p></div>
-      <div class="step"><h3>Get your BER</h3><p>Your BER Certificate and Advisory Report are published on the SEAI register, typically within 48 hours.</p></div>
+      <div class="step"><h3>Get your BER</h3><p>Your BER Certificate and Advisory Report are published on the SEAI register, typically within an estimated 48 hours.</p></div>
     </div>
   </div>
 </section>
@@ -239,20 +239,20 @@
     <div class="section-head">
       <span class="eyebrow">Transparent pricing</span>
       <h2>BER Cert Prices in {{ c.name }}</h2>
-      <p>Fixed prices including VAT and SEAI publication. {{ c.pricing_note }}</p>
+      <p>Estimated prices including VAT and SEAI publication. {{ c.pricing_note }} Final price is confirmed before booking.</p>
     </div>
     <div class="pricing">
       <div class="plan">
         <h3>Apartment</h3>
         <div class="amt">€{{ c.prices.apartment }} <small>incl. VAT</small></div>
-        <ul><li>Apartments &amp; duplexes</li><li>BER Cert + Advisory Report</li><li>Published on SEAI register</li><li>48-hour turnaround</li></ul>
+        <ul><li>Apartments &amp; duplexes</li><li>BER Cert + Advisory Report</li><li>Published on SEAI register</li><li>Est. 48-hour turnaround</li></ul>
         <a href="#quote" class="btn btn-ghost">Book Now</a>
       </div>
       <div class="plan featured">
         <span class="badge">MOST POPULAR</span>
         <h3>House (up to 3 bed)</h3>
         <div class="amt">€{{ c.prices.house }} <small>incl. VAT</small></div>
-        <ul><li>Terraced, semi-d &amp; bungalows</li><li>BER Cert + Advisory Report</li><li>Published on SEAI register</li><li>48-hour turnaround</li></ul>
+        <ul><li>Terraced, semi-d &amp; bungalows</li><li>BER Cert + Advisory Report</li><li>Published on SEAI register</li><li>Est. 48-hour turnaround</li></ul>
         <a href="#quote" class="btn btn-primary">Book Now</a>
       </div>
       <div class="plan">
@@ -274,8 +274,8 @@
     <div class="why">
       <div class="why-card"><div class="ic">{{ icon("pin", 24, "#0b8a4a") }}</div><h3>Truly local</h3><p>{{ c.why_local }}</p></div>
       <div class="why-card"><div class="ic">{{ icon("check", 24, "#0b8a4a") }}</div><h3>SEAI registered</h3><p>Every assessor is registered with the Sustainable Energy Authority of Ireland and fully insured.</p></div>
-      <div class="why-card"><div class="ic">{{ icon("bolt", 24, "#0b8a4a") }}</div><h3>Fast turnaround</h3><p>Most {{ c.name }} BER Certs are published within 48 hours, ideal when your sale or letting is on a deadline.</p></div>
-      <div class="why-card"><div class="ic">{{ icon("euro", 24, "#0b8a4a") }}</div><h3>Fixed, fair prices</h3><p>Clear pricing with no surprise travel or admin fees, wherever you are in {{ c.short }}.</p></div>
+      <div class="why-card"><div class="ic">{{ icon("bolt", 24, "#0b8a4a") }}</div><h3>Fast turnaround</h3><p>Most {{ c.name }} BER Certs are published within an estimated 48 hours, ideal when your sale or letting is on a deadline.</p></div>
+      <div class="why-card"><div class="ic">{{ icon("euro", 24, "#0b8a4a") }}</div><h3>Estimated, fair prices</h3><p>Clear estimated pricing with no surprise travel or admin fees, wherever you are in {{ c.short }}.</p></div>
       <div class="why-card"><div class="ic">{{ icon("home", 24, "#0b8a4a") }}</div><h3>Grant support</h3><p>Pre- and post-works BERs for SEAI Better Energy Homes and One Stop Shop grants.</p></div>
       <div class="why-card"><div class="ic">{{ icon("clock", 24, "#0b8a4a") }}</div><h3>Flexible times</h3><p>Open Monday to Sunday, with early morning and evening appointments to fit around work and viewings.</p></div>
     </div>
@@ -359,7 +359,7 @@
   <div class="cta-band">
     <div>
       <h2>Need a BER Cert in {{ c.name }}?</h2>
-      <p>Get a fixed-price quote in under 60 seconds.</p>
+      <p>Get an estimated quote in under 60 seconds.</p>
     </div>
     <a href="#quote" class="btn">Get My Free Quote →</a>
   </div>

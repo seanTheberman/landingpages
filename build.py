@@ -12,7 +12,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = pathlib.Path(__file__).parent
 BRAND = "BER Ireland"
-WHATSAPP = "35319462180"
+WHATSAPP = "352818213131"
 LEAD_ENDPOINT = "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead"
 
 ICONS = {
@@ -51,7 +51,7 @@ def faqs_for(c):
     n, label = c["name"], c["county_label"]
     return [
         (f"How much does a BER Cert cost in {n}?", c["cost_answer"]),
-        ("How long does a BER assessment take?", "The on-site survey takes 1-2 hours for most homes. Your BER Certificate and Advisory Report are published on the SEAI register, usually within 48 hours."),
+        ("How long does a BER assessment take?", "The on-site survey takes 1-2 hours for most homes. Your BER Certificate and Advisory Report are published on the SEAI register, usually within an estimated 48 hours."),
         (f"Do I need a BER Cert to sell or rent my home in {n}?", "Yes. Under Irish law a BER is required when a property is advertised for sale or rent, and the rating must be shown in all advertisements."),
         ("How long is a BER Cert valid?", "A BER Certificate is valid for up to 10 years, provided there are no material changes to the property that would affect its energy performance."),
         ("Do I need a BER for an SEAI grant?", f"Many SEAI home energy grants require a BER assessment before and/or after works. Our {n} assessors can carry out pre- and post-works BERs."),
@@ -134,9 +134,9 @@ def district_pages(county, districts, zones):
             "zoom": 13, "focus_zoom": 15, "fit_towns": True, "boundary_slug": county["slug"],
             "stats_scope": county["name"],
             "title": f"BER Cert {name} ({', '.join(names[:2])}) | SEAI BER Assessors from €{county['prices']['apartment']}",
-            "meta_description": f"Need a BER Cert in {name}? Book a local SEAI-registered BER assessor in {listed}. Fast 48-hour BER certs from €{county['prices']['apartment']}, open Monday to Sunday.",
-            "og_description": f"Book a BER assessment anywhere in {name} ({listed}). SEAI-registered assessors, certs in 48 hours.",
-            "hero_lead": f"Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in {name}, including {listed}, and get your BER Certificate within 48 hours.",
+            "meta_description": f"Need a BER Cert in {name}? Book a local SEAI-registered BER assessor in {listed}. Fast BER certs from est. €{county['prices']['apartment']}, open Monday to Sunday.",
+            "og_description": f"Book a BER assessment anywhere in {name} ({listed}). SEAI-registered assessors, certs in an estimated 48 hours.",
+            "hero_lead": f"Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in {name}, including {listed}, and get your BER Certificate within an estimated 48 hours.",
             "travel_tick": f"No travel charges in {name}",
             "areas_intro": f"Our assessors cover every street in {name}, including {listed}, with appointments usually available within 2-3 working days.",
             "eircodes": [[key, name] for key in codes],
@@ -243,7 +243,7 @@ def main():
             eircodes = " and ".join(e[0] for e in c["eircodes"])
             (seo / "llms.txt").write_text(f"""# BER Cert {c['name']}
 
-> SEAI-registered BER (Building Energy Rating) assessments in {c['name']}, Ireland. Certificates published on the SEAI national register, usually within 48 hours. Open Monday to Sunday.
+> SEAI-registered BER (Building Energy Rating) assessments in {c['name']}, Ireland. Certificates published on the SEAI national register, usually within an estimated 48 hours. Open Monday to Sunday.
 
 ## Contact
 - Phone: {c['phone_display']} ({c['phone_tel']})
