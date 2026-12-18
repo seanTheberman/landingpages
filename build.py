@@ -133,7 +133,7 @@ def district_pages(county, districts, zones):
             "province": county["county_label"], "geo_placename": name, "center": [lat, lng],
             "zoom": 13, "focus_zoom": 15, "fit_towns": True, "boundary_slug": county["slug"],
             "stats_scope": county["name"],
-            "title": f"BER Cert {name} ({', '.join(names[:2])}) | SEAI BER Assessors from €{county['prices']['apartment']}",
+            "title": f"BER Cert {name} ({', '.join(names[:2])}) | SEAI BER Assessors from est. €{county['prices']['apartment']}",
             "meta_description": f"Need a BER Cert in {name}? Book a local SEAI-registered BER assessor in {listed}. Fast BER certs from est. €{county['prices']['apartment']}, open Monday to Sunday.",
             "og_description": f"Book a BER assessment anywhere in {name} ({listed}). SEAI-registered assessors, certs in an estimated 48 hours.",
             "hero_lead": f"Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in {name}, including {listed}, and get your BER Certificate within an estimated 48 hours.",
@@ -141,7 +141,7 @@ def district_pages(county, districts, zones):
             "areas_intro": f"Our assessors cover every street in {name}, including {listed}, with appointments usually available within 2-3 working days.",
             "eircodes": [[key, name] for key in codes],
             "pricing_note": f"No travel or parking charges anywhere in {name}.",
-            "cost_answer": f"A BER Cert in {name} typically costs from €{county['prices']['apartment']} for an apartment and €{county['prices']['house']}-€{county['prices']['large']} for a house, depending on size and type. There are no travel or parking charges in {name}.",
+            "cost_answer": f"A BER Cert in {name} typically costs from est. €{county['prices']['apartment']} for an apartment and est. €{county['prices']['house']}-€{county['prices']['large']} for a house, depending on size and type. Prices are estimates - the final price is confirmed before booking. There are no travel or parking charges in {name}.",
             "towns_heading": f"{name} Areas We Cover",
             "towns_intro": f"SEAI-registered BER assessors serving all of {name}: {listed}.",
             "map_towns": areas, "all_towns": names, "footer_areas": names[:6],
@@ -255,9 +255,9 @@ def main():
 - Areas served include: {areas}
 
 ## Prices (incl. VAT)
-- Apartment BER Cert: from €{c['prices']['apartment']}
-- House BER Cert (up to 3 bed): from €{c['prices']['house']}
-- Large house BER Cert (4+ bed): from €{c['prices']['large']}
+- Apartment BER Cert: from est. €{c['prices']['apartment']}
+- House BER Cert (up to 3 bed): from est. €{c['prices']['house']}
+- Large house BER Cert (4+ bed): from est. €{c['prices']['large']}
 
 ## Key facts
 - A BER is legally required when selling or renting a property in Ireland.
