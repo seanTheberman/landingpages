@@ -7,6 +7,26 @@
       "has": [
         {
           "type": "host",
+          "value": "www.bercertadamstown.ie"
+        }
+      ],
+      "destination": "/adamstown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertadamstown.ie"
+        }
+      ],
+      "destination": "/adamstown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": "www.bercertartane.ie"
         }
       ],
@@ -27,20 +47,220 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertadamstown.ie"
+          "value": "www.bercertbalbriggan.ie"
         }
       ],
-      "destination": "/adamstown/"
+      "destination": "/balbriggan/"
     },
     {
       "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "bercertadamstown.ie"
+          "value": "bercertbalbriggan.ie"
         }
       ],
-      "destination": "/adamstown/"
+      "destination": "/balbriggan/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/baldoyle/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "/baldoyle/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballinteer.ie"
+        }
+      ],
+      "destination": "/ballinteer/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballinteer.ie"
+        }
+      ],
+      "destination": "/ballinteer/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/ballsbridge/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertballsbridge.ie"
+        }
+      ],
+      "destination": "/ballsbridge/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertblackrock.ie"
+        }
+      ],
+      "destination": "/blackrock/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertblackrock.ie"
+        }
+      ],
+      "destination": "/blackrock/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/churchtown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertchurchtown.ie"
+        }
+      ],
+      "destination": "/churchtown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcitywest.ie"
+        }
+      ],
+      "destination": "/citywest/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcitywest.ie"
+        }
+      ],
+      "destination": "/citywest/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/clonsilla/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclonsilla.ie"
+        }
+      ],
+      "destination": "/clonsilla/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclontarf.ie"
+        }
+      ],
+      "destination": "/clontarf/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertclontarf.ie"
+        }
+      ],
+      "destination": "/clontarf/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/cork-city/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertcorkcity.ie"
+        }
+      ],
+      "destination": "/cork-city/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/drumcondra/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "/drumcondra/"
     },
     {
       "source": "/",
@@ -167,10 +387,670 @@
       "has": [
         {
           "type": "host",
+          "value": "www.bercertdublin17.ie"
+        }
+      ],
+      "destination": "/dublin-17/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin17.ie"
+        }
+      ],
+      "destination": "/dublin-17/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin18.ie"
+        }
+      ],
+      "destination": "/dublin-18/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin18.ie"
+        }
+      ],
+      "destination": "/dublin-18/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin20.ie"
+        }
+      ],
+      "destination": "/dublin-20/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin20.ie"
+        }
+      ],
+      "destination": "/dublin-20/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin22.ie"
+        }
+      ],
+      "destination": "/dublin-22/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin22.ie"
+        }
+      ],
+      "destination": "/dublin-22/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin24.ie"
+        }
+      ],
+      "destination": "/dublin-24/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin24.ie"
+        }
+      ],
+      "destination": "/dublin-24/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdundrum.ie"
+        }
+      ],
+      "destination": "/dundrum/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdundrum.ie"
+        }
+      ],
+      "destination": "/dundrum/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/firhouse/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertfirhouse.ie"
+        }
+      ],
+      "destination": "/firhouse/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/glasnevin/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertglasnevin.ie"
+        }
+      ],
+      "destination": "/glasnevin/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerthowth.ie"
+        }
+      ],
+      "destination": "/howth/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerthowth.ie"
+        }
+      ],
+      "destination": "/howth/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/knocklyon/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertknocklyon.ie"
+        }
+      ],
+      "destination": "/knocklyon/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmalahide.ie"
+        }
+      ],
+      "destination": "/malahide/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmalahide.ie"
+        }
+      ],
+      "destination": "/malahide/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/mulhuddart/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "/mulhuddart/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/phibsborough/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertphibsborough.ie"
+        }
+      ],
+      "destination": "/phibsborough/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/portmarnock/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertportmarnock.ie"
+        }
+      ],
+      "destination": "/portmarnock/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertraheny.ie"
+        }
+      ],
+      "destination": "/raheny/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertraheny.ie"
+        }
+      ],
+      "destination": "/raheny/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertranelagh.ie"
+        }
+      ],
+      "destination": "/ranelagh/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertranelagh.ie"
+        }
+      ],
+      "destination": "/ranelagh/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrathgar.ie"
+        }
+      ],
+      "destination": "/rathgar/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrathgar.ie"
+        }
+      ],
+      "destination": "/rathgar/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrush.ie"
+        }
+      ],
+      "destination": "/rush/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertrush.ie"
+        }
+      ],
+      "destination": "/rush/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsandyford.ie"
+        }
+      ],
+      "destination": "/sandyford/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsandyford.ie"
+        }
+      ],
+      "destination": "/sandyford/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsantry.ie"
+        }
+      ],
+      "destination": "/santry/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertsantry.ie"
+        }
+      ],
+      "destination": "/santry/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertshankill.ie"
+        }
+      ],
+      "destination": "/shankill/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertshankill.ie"
+        }
+      ],
+      "destination": "/shankill/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertskerries.ie"
+        }
+      ],
+      "destination": "/skerries/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertskerries.ie"
+        }
+      ],
+      "destination": "/skerries/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/stillorgan/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertstillorgan.ie"
+        }
+      ],
+      "destination": "/stillorgan/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/templeogue/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercerttempleogue.ie"
+        }
+      ],
+      "destination": "/templeogue/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertterenure.ie"
+        }
+      ],
+      "destination": "/terenure/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertterenure.ie"
+        }
+      ],
+      "destination": "/terenure/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*phibsborough.*"
+        }
+      ],
+      "destination": "/phibsborough/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*portmarnock.*"
+        }
+      ],
+      "destination": "/portmarnock/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballsbridge.*"
+        }
+      ],
+      "destination": "/ballsbridge/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*templeogue.*"
+        }
+      ],
+      "destination": "/templeogue/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*stillorgan.*"
+        }
+      ],
+      "destination": "/stillorgan/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*mulhuddart.*"
+        }
+      ],
+      "destination": "/mulhuddart/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*drumcondra.*"
+        }
+      ],
+      "destination": "/drumcondra/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*churchtown.*"
+        }
+      ],
+      "destination": "/churchtown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ballinteer.*"
+        }
+      ],
+      "destination": "/ballinteer/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*balbriggan.*"
+        }
+      ],
+      "destination": "/balbriggan/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": ".*adamstown.*"
         }
       ],
       "destination": "/adamstown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*sandyford.*"
+        }
+      ],
+      "destination": "/sandyford/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*knocklyon.*"
+        }
+      ],
+      "destination": "/knocklyon/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*glasnevin.*"
+        }
+      ],
+      "destination": "/glasnevin/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clonsilla.*"
+        }
+      ],
+      "destination": "/clonsilla/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*blackrock.*"
+        }
+      ],
+      "destination": "/blackrock/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*cork-?city.*"
+        }
+      ],
+      "destination": "/cork-city/"
     },
     {
       "source": "/",
@@ -307,6 +1187,96 @@
       "has": [
         {
           "type": "host",
+          "value": ".*terenure.*"
+        }
+      ],
+      "destination": "/terenure/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*skerries.*"
+        }
+      ],
+      "destination": "/skerries/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*shankill.*"
+        }
+      ],
+      "destination": "/shankill/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*ranelagh.*"
+        }
+      ],
+      "destination": "/ranelagh/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*malahide.*"
+        }
+      ],
+      "destination": "/malahide/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*firhouse.*"
+        }
+      ],
+      "destination": "/firhouse/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*clontarf.*"
+        }
+      ],
+      "destination": "/clontarf/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*citywest.*"
+        }
+      ],
+      "destination": "/citywest/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*baldoyle.*"
+        }
+      ],
+      "destination": "/baldoyle/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": ".*dublin-?1.*"
         }
       ],
@@ -397,6 +1367,26 @@
       "has": [
         {
           "type": "host",
+          "value": ".*rathgar.*"
+        }
+      ],
+      "destination": "/rathgar/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*dundrum.*"
+        }
+      ],
+      "destination": "/dundrum/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": ".*dublin.*"
         }
       ],
@@ -417,10 +1407,50 @@
       "has": [
         {
           "type": "host",
+          "value": ".*santry.*"
+        }
+      ],
+      "destination": "/santry/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*raheny.*"
+        }
+      ],
+      "destination": "/raheny/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": ".*cavan.*"
         }
       ],
       "destination": "/cavan/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*howth.*"
+        }
+      ],
+      "destination": "/howth/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*rush.*"
+        }
+      ],
+      "destination": "/rush/"
     },
     {
       "source": "/",

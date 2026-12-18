@@ -1,0 +1,62 @@
+{
+  "cork-city": {
+    "name": "Cork City",
+    "eircode": "T12",
+    "additional_eircodes": [
+      "T23"
+    ],
+    "areas": [
+      [
+        "Shandon",
+        51.9023,
+        -8.4759
+      ],
+      [
+        "Victorian Quarter",
+        51.901,
+        -8.4651
+      ],
+      [
+        "Bishop Street",
+        51.89439,
+        -8.48064
+      ],
+      [
+        "Grand Parade",
+        51.89766,
+        -8.47507
+      ],
+      [
+        "The Lough",
+        51.8883,
+        -8.4899
+      ]
+    ],
+    "hero_lead": "Book a Cork City BER for a Shandon terrace, a city centre apartment or a home south of the River Lee. Get a quote before selling, letting or applying for an SEAI grant.",
+    "why_local": "We cover both sides of the Lee, from Shandon and the Victorian Quarter to the streets around Saint Fin Barre’s Cathedral and The Lough.",
+    "local_copy": [
+      {
+        "h": "A hillside terrace in Shandon",
+        "p": "A lower room can sit against the slope on one side and face a yard on the other. Show the assessor any lower-ground accommodation and the steps between levels."
+      },
+      {
+        "h": "Apartments above city shops",
+        "p": "For a unit over a commercial premises, confirm which entrance leads to the flat and how to reach the electricity meter. Check whether the heating serves the dwelling alone."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Saint Fin Barre’s Cathedral",
+        "place": "Bishop Street",
+        "caption": "The Gothic Revival cathedral stands on the south side of the Lee near the site of the early settlement.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602915344!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQzQ0LWlFcUFF!2m2!1d51.89420883887954!2d-8.480560168755476!3f0!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "The English Market",
+        "place": "Grand Parade",
+        "caption": "Covered passages connect the food stalls between Grand Parade and Princes Street.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602930084!6m8!1m7!1s-kaHeVIBmvKnPVDurmo8Zw!2m2!1d51.89766455978631!2d-8.475160327943394!3f91!4f5!5f0.6020959604348411"
+      }
+    ]
+  }
+}

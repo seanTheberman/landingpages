@@ -132,7 +132,7 @@
 
 <section class="stats" aria-label="Key figures">
   <div class="container">
-    {% if c.landmarks %}<div><b>{{ c.eircodes[0][0] }}</b><span>{{ c.name }} Eircode area</span></div>
+    {% if c.landmarks %}<div><b>{{ c.eircodes|map(attribute=0)|join(' / ') }}</b><span>{{ c.name }} Eircode area{% if c.eircodes|length > 1 %}s{% endif %}</span></div>
     <div><b>7 days</b><span>Monday to Sunday</span></div>
     <div><b>48 hrs</b><span>Typical cert turnaround</span></div>
     <div><b>€{{ c.prices.apartment }}</b><span>Starting price for apartments</span></div>

@@ -280,5 +280,1887 @@
         "embed": "https://www.google.com/maps/embed?pb=!4v1797601706283!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQzQwdG1IRmc.!2m2!1d53.28306583660765!2d-6.28210428207184!3f322!4f12!5f0.5008010295517269"
       }
     ]
+  },
+  "terenure": {
+    "name": "Terenure",
+    "eircode": "D6W",
+    "additional_eircodes": [
+      "D06"
+    ],
+    "areas": [
+      [
+        "Kimmage Road Lower",
+        53.3122,
+        -6.2887
+      ],
+      [
+        "Bushy Park",
+        53.3017,
+        -6.2898
+      ],
+      [
+        "Terenure Road West",
+        53.30919,
+        -6.28472
+      ],
+      [
+        "Terenure Road East",
+        53.30983,
+        -6.28161
+      ],
+      [
+        "Greenlea Road",
+        53.3077,
+        -6.2969
+      ]
+    ],
+    "hero_lead": "Preparing a terrace near Terenure Village for sale? We also assess family homes on the Bushy Park side of Terenure and apartments along Terenure Road East.",
+    "why_local": "We cover homes around Kimmage Road Lower and Bushy Park, including the streets near Terenure Cross.",
+    "local_copy": [
+      {
+        "h": "Bay windows and original frames",
+        "p": "If you kept the timber frames but changed the glass, look for the glazing specification. It can help the assessor distinguish a retrofitted unit from an original single pane."
+      },
+      {
+        "h": "A room over the side passage",
+        "p": "Some upstairs rooms project over an open entrance. Point this out so the assessor can measure the part of the floor exposed to outdoor air."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Terenure Cross",
+        "place": "Terenure Road West",
+        "caption": "Shops line the village crossroads where the routes from Rathgar and Rathfarnham meet.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603045937!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREUxZXlTN1FF!2m2!1d53.30938796108619!2d-6.28473297209873!3f280!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "St Joseph’s Church",
+        "place": "Terenure Road East",
+        "caption": "The stone church stands just east of the village shops on the road towards Rathgar.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602858879!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRDQ0Y3k1THc.!2m2!1d53.31007482110541!2d-6.281843401624666!3f170!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "templeogue": {
+    "name": "Templeogue",
+    "eircode": "D6W",
+    "areas": [
+      [
+        "Templeogue Bridge",
+        53.2956,
+        -6.3027
+      ],
+      [
+        "Wellington Lane",
+        53.303,
+        -6.321
+      ],
+      [
+        "Templeogue Road",
+        53.29802,
+        -6.30398
+      ],
+      [
+        "Templeville Road",
+        53.3042,
+        -6.312
+      ]
+    ],
+    "hero_lead": "Book a Templeogue BER for a house near the village, a semi off Wellington Lane or a home along Templeogue Road.",
+    "why_local": "We cover homes around Templeogue Bridge and Wellington Lane, including the streets near Templeogue Tennis Club.",
+    "local_copy": [
+      {
+        "h": "Garage conversions",
+        "p": "A converted garage can look just like the rest of the house once the plaster is in place. Keep the specification for the replacement wall, insulated floor and new roof."
+      },
+      {
+        "h": "Separate controls upstairs",
+        "p": "If your heating is split into zones, show the assessor each thermostat and timer. A second controller may be in the landing cupboard rather than beside the boiler."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Templeogue Tennis Club",
+        "place": "Templeogue Road",
+        "caption": "The courts sit behind the village frontage, close to the old route along the Dodder.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602762690!6m8!1m7!1s-nwf6lLefyHPLkX3iqC0bQ!2m2!1d53.29820458669602!2d-6.304293968603783!3f135!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Templeogue College",
+        "place": "Templeville Road",
+        "caption": "The college grounds run along the residential stretch of Templeville Road north of the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602776860!6m8!1m7!1sN1uSlqaNzK_14F8Pngbb-A!2m2!1d53.30368517888636!2d-6.312375327657215!3f24!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "stillorgan": {
+    "name": "Stillorgan",
+    "eircode": "A94",
+    "areas": [
+      [
+        "Lower Kilmacud Road",
+        53.2883,
+        -6.205
+      ],
+      [
+        "South Avenue",
+        53.2854,
+        -6.1953
+      ],
+      [
+        "Stillorgan Village Shopping Centre",
+        53.289,
+        -6.19949
+      ],
+      [
+        "Carysfort Avenue",
+        53.28664,
+        -6.1813
+      ],
+      [
+        "Stillorgan Park",
+        53.289,
+        -6.1879
+      ]
+    ],
+    "hero_lead": "Request a BER in Stillorgan for a village apartment or a family home on the residential streets off Lower Kilmacud Road.",
+    "why_local": "We cover homes around Lower Kilmacud Road and South Avenue, including the streets near Stillorgan Village Shopping Centre.",
+    "local_copy": [
+      {
+        "h": "Apartments over shops",
+        "p": "An apartment above a shop has a different floor boundary from one above another flat. Tell the assessor what is beneath the unit and whether the entrance is shared."
+      },
+      {
+        "h": "Updating a bungalow",
+        "p": "If you have topped up the insulation in stages, leave the hatch accessible. Keep the original paperwork as well as the receipt for the most recent layer."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Stillorgan Village Shopping Centre",
+        "place": "Lower Kilmacud Road",
+        "caption": "One of Ireland’s earliest shopping centres, the open-air complex anchors the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602888028!6m8!1m7!1s_fB6XiBmGfE-h_afi3y_aw!2m2!1d53.28956459761289!2d-6.199497040209847!3f164!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Stillorgan Obelisk",
+        "place": "Carysfort Avenue",
+        "caption": "The stone monument stands in a pocket of green at Stillorgan Park.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602796146!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRFJxSlhpNUFF!2m2!1d53.28664229988492!2d-6.181213209780223!3f263!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "skerries": {
+    "name": "Skerries",
+    "eircode": "K34",
+    "areas": [
+      [
+        "South Strand",
+        53.5763,
+        -6.1046
+      ],
+      [
+        "Strand Street",
+        53.5807,
+        -6.1086
+      ],
+      [
+        "Townparks",
+        53.57433,
+        -6.11015
+      ],
+      [
+        "Harbour Road",
+        53.58366,
+        -6.10461
+      ]
+    ],
+    "hero_lead": "From the harbour to South Strand, arrange a Skerries BER survey before you put a coastal cottage, townhouse or apartment on the market.",
+    "why_local": "We cover homes around South Strand and Strand Street, including the streets near Skerries Mills.",
+    "local_copy": [
+      {
+        "h": "Glazed rooms facing the sea",
+        "p": "The survey records which way each window faces. If you added a sunroom overlooking the coast, show how it connects to the heated rooms in the house."
+      },
+      {
+        "h": "An older cottage with a new wing",
+        "p": "Find the dates of both the original build and the extension. Differences in wall thickness and roof construction can matter even if the exterior finish now looks uniform."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Skerries Mills",
+        "place": "Townparks",
+        "caption": "Two windmills and a watermill tell the story of milling on the edge of town.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602952100!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQzRfSlNYMGdF!2m2!1d53.57412766160469!2d-6.110271268494486!3f6!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Skerries Sailing Club",
+        "place": "Harbour Road",
+        "caption": "The clubhouse faces the harbour, a short walk from the end of Strand Street.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602825394!6m8!1m7!1sS_WV0BRcJTXfNWswGWzpEQ!2m2!1d53.58372950087202!2d-6.104884041655505!3f113!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "shankill": {
+    "name": "Shankill",
+    "eircode": "D18",
+    "areas": [
+      [
+        "Shankill Village",
+        53.2319,
+        -6.1241
+      ],
+      [
+        "Corbawn Lane",
+        53.2379,
+        -6.1164
+      ],
+      [
+        "Dublin Road",
+        53.22622,
+        -6.11618
+      ],
+      [
+        "Rathsallagh Drive",
+        53.23653,
+        -6.11716
+      ]
+    ],
+    "hero_lead": "Selling near Shankill village or arranging a new tenancy off Corbawn Lane? Get a local BER for your property between the village and the coast.",
+    "why_local": "We cover homes around Shankill Village and Corbawn Lane, including the streets near Shanganagh Park.",
+    "local_copy": [
+      {
+        "h": "Survey access in a bungalow",
+        "p": "A low roof can make part of the attic difficult to see. Keep access points clear and have any photographs taken during insulation work ready to share."
+      },
+      {
+        "h": "A converted loft near the coast",
+        "p": "Show the assessor the doors into the eaves. A drawing of the roof build-up can also help establish what is behind the sloping bedroom ceilings."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Shanganagh Park",
+        "place": "Dublin Road",
+        "caption": "Playing fields and paths stretch towards the coast on the southern side of Shankill.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602836353!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRGV5UEh4Z0FF!2m2!1d53.22621958577247!2d-6.116182184823851!3f0!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Shankill DART Station",
+        "place": "Rathsallagh Drive",
+        "caption": "The station serves the residential streets between the village and the seafront.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602850563!6m8!1m7!1s-m7srrifsxJ7KnWETIDnWQ!2m2!1d53.23646382608119!2d-6.11739776419142!3f64!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "santry": {
+    "name": "Santry",
+    "eircode": "D09",
+    "areas": [
+      [
+        "Santry Demesne",
+        53.403,
+        -6.2458
+      ],
+      [
+        "Shanowen Road",
+        53.3911,
+        -6.2536
+      ],
+      [
+        "Morton Stadium",
+        53.40085,
+        -6.24615
+      ],
+      [
+        "Swords Road",
+        53.39242,
+        -6.24827
+      ]
+    ],
+    "hero_lead": "Get a Santry BER quote for an apartment beside the demesne, a house off Shanowen Road or a rental near the Swords Road shops.",
+    "why_local": "We cover homes around Santry Demesne and Shanowen Road, including the streets near Morton Stadium.",
+    "local_copy": [
+      {
+        "h": "Finding the right apartment entrance",
+        "p": "Several blocks may share a courtyard. Give the block name and arrange access to the meter room with the building manager before the visit."
+      },
+      {
+        "h": "Electric heating in a rental",
+        "p": "Storage heaters and panel heaters may look similar. Leave their model labels visible and show the assessor how you set the hot water timer."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Morton Stadium",
+        "place": "Santry Demesne",
+        "caption": "The athletics venue sits beside the park on the old Swords Road.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602865248!6m8!1m7!1snbWPV5O4dYGV0IX-FUzTSQ!2m2!1d53.40090085555708!2d-6.246062253474704!3f228!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Omni Shopping Centre",
+        "place": "Swords Road",
+        "caption": "The shopping centre and cinema mark the southern approach to Santry village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602880009!6m8!1m7!1sdPH0VOD8aXlEO3BFFPUZxA!2m2!1d53.39256696592997!2d-6.24846782438537!3f142!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "sandyford": {
+    "name": "Sandyford",
+    "eircode": "D18",
+    "areas": [
+      [
+        "Sandyford Village",
+        53.2702,
+        -6.2248
+      ],
+      [
+        "Central Park",
+        53.2704,
+        -6.2047
+      ],
+      [
+        "Beacon Court",
+        53.27677,
+        -6.21889
+      ],
+      [
+        "Blackthorn Avenue",
+        53.2775,
+        -6.205
+      ]
+    ],
+    "hero_lead": "Arrange a Sandyford BER for a village house or an apartment in the business district, from the Beacon area to Central Park.",
+    "why_local": "We cover homes around Sandyford Village and Central Park, including the streets near Beacon Hospital.",
+    "local_copy": [
+      {
+        "h": "Shared plant rooms",
+        "p": "Ask the building manager whether the heating is communal. Details of the central equipment and the heat interface unit can be useful even when the flat has its own thermostat."
+      },
+      {
+        "h": "Corner apartments",
+        "p": "Mention if your living space wraps around two sides of the block. The assessor needs to measure both external elevations and the glazing on each one."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Beacon Hospital",
+        "place": "Beacon Court",
+        "caption": "The hospital entrance is tucked into the mixed residential and business district off Bracken Road.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602894718!6m8!1m7!1sfYLb0LVyXWWXj68PvWWUtQ!2m2!1d53.27687512399586!2d-6.218765988867553!3f216!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Sandyford Luas Stop",
+        "place": "Blackthorn Avenue",
+        "caption": "Green Line trams stop between the offices and apartments along Blackthorn Avenue.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603018370!6m8!1m7!1sItyfxgRltxP1sO9SaMlTiw!2m2!1d53.2775666167131!2d-6.205252766076946!3f49!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "rush": {
+    "name": "Rush",
+    "eircode": "K56",
+    "areas": [
+      [
+        "Main Street",
+        53.5228,
+        -6.0929
+      ],
+      [
+        "South Beach",
+        53.5145,
+        -6.094
+      ],
+      [
+        "Chapel Green",
+        53.52192,
+        -6.1028
+      ],
+      [
+        "Rush Library",
+        53.52181,
+        -6.1022
+      ],
+      [
+        "Rush Harbour",
+        53.5218,
+        -6.0824
+      ]
+    ],
+    "hero_lead": "Book a Rush BER survey for a cottage off Main Street, a home towards South Beach or a house on the harbour side of town.",
+    "why_local": "We cover homes around Main Street and South Beach, including the streets near Millbank Theatre.",
+    "local_copy": [
+      {
+        "h": "Replacing a coastal cottage roof",
+        "p": "If the roof was stripped and rebuilt, the contractor’s specification may show the insulation type and depth. Bring it along even if the work predates your ownership."
+      },
+      {
+        "h": "Oil heating and hot water",
+        "p": "Make sure the assessor can reach an external boiler house. Note whether the boiler heats the cylinder all year or you switch to an immersion in summer."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Millbank Theatre",
+        "place": "Chapel Green",
+        "caption": "The home of Rush Dramatic Society stands beside the library at the western end of town.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602913444!6m8!1m7!1szCSzpXhUJXIfIdLXsCXQHw!2m2!1d53.52182120707646!2d-6.102736084920226!3f339!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Rush Library",
+        "place": "Chapel Green",
+        "caption": "Look for the tall arched windows of the former church now used as the town library.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602927730!6m8!1m7!1srROykEtsXR8YxRSdPan1LA!2m2!1d53.52199600316087!2d-6.102361199733813!3f153!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "rathgar": {
+    "name": "Rathgar",
+    "eircode": "D06",
+    "areas": [
+      [
+        "Rathgar Village",
+        53.3125,
+        -6.2746
+      ],
+      [
+        "Highfield Road",
+        53.3118,
+        -6.267
+      ],
+      [
+        "Rathgar Avenue",
+        53.3143,
+        -6.2801
+      ],
+      [
+        "Church of the Three Patrons",
+        53.31712,
+        -6.27082
+      ],
+      [
+        "Orwell Road",
+        53.3096,
+        -6.2724
+      ]
+    ],
+    "hero_lead": "Arrange a Rathgar BER before listing a period house near the village or letting an apartment off Highfield Road.",
+    "why_local": "We cover homes around Rathgar Village and Highfield Road, including the streets near Christ Church Rathgar.",
+    "local_copy": [
+      {
+        "h": "A house divided into flats",
+        "p": "When requesting your quote, explain which self-contained unit is being sold or let. Include its entrance and floor so the visit covers the correct dwelling."
+      },
+      {
+        "h": "Secondary glazing on sash windows",
+        "p": "Show the assessor which rooms have a second internal pane. The appearance of the street-facing sash alone may not tell the whole story."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Christ Church Rathgar",
+        "place": "Rathgar Road",
+        "caption": "The stone church marks the junction at the heart of Rathgar village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602942858!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRHF4Wi10WEE.!2m2!1d53.31259724331413!2d-6.272959358266755!3f239!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Church of the Three Patrons",
+        "place": "Rathgar Road",
+        "caption": "The parish church stands along the road connecting the village with Rathmines.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602958593!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQzRqOWZ2UHc.!2m2!1d53.31708982109137!2d-6.270858739566795!3f44!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "ranelagh": {
+    "name": "Ranelagh",
+    "eircode": "D06",
+    "areas": [
+      [
+        "Ranelagh Village",
+        53.3249,
+        -6.252
+      ],
+      [
+        "Mount Pleasant Square",
+        53.3255,
+        -6.261
+      ],
+      [
+        "Park View",
+        53.32675,
+        -6.2543
+      ],
+      [
+        "Ranelagh Road",
+        53.3256,
+        -6.25579
+      ]
+    ],
+    "hero_lead": "Get a BER in Ranelagh for a townhouse on Mount Pleasant Square, an apartment near the Luas or a rental in the village.",
+    "why_local": "We cover homes around Ranelagh Village and Mount Pleasant Square, including the streets near Ranelagh Gardens.",
+    "local_copy": [
+      {
+        "h": "A return at the back of a terrace",
+        "p": "A narrow rear wing can add several external walls to an otherwise compact home. Provide access to the back rooms and any courtyard so the survey captures the full shape."
+      },
+      {
+        "h": "Access to a rented flat",
+        "p": "Agree a time with the tenant and check who holds the key to the meter cupboard. This is especially useful for units reached through a common hall."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Ranelagh Gardens",
+        "place": "Park View",
+        "caption": "A small park with a pond sits behind the busy streets near the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602739758!6m8!1m7!1sHNuJ3n0T5axpdHX_eV8Lbw!2m2!1d53.32690756450834!2d-6.254206567051379!3f199!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Ranelagh Luas Stop",
+        "place": "Ranelagh Road",
+        "caption": "The elevated Green Line crosses the shops and cafés on the way into the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602873181!6m8!1m7!1sSEdqwiTplIlQgzKatk3onQ!2m2!1d53.32554948822756!2d-6.255175844802331!3f290!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "raheny": {
+    "name": "Raheny",
+    "eircode": "D05",
+    "areas": [
+      [
+        "Raheny Village",
+        53.3805,
+        -6.1759
+      ],
+      [
+        "Station Road",
+        53.3824,
+        -6.1774
+      ],
+      [
+        "St Anne’s Park",
+        53.36931,
+        -6.17543
+      ],
+      [
+        "Howth Road",
+        53.37885,
+        -6.17984
+      ]
+    ],
+    "hero_lead": "Book a Raheny BER for a home by St Anne’s Park or a property between the village and the railway station.",
+    "why_local": "We cover homes around Raheny Village and Station Road, including the streets near The Red Stables.",
+    "local_copy": [
+      {
+        "h": "Checking a side extension",
+        "p": "If you extended towards the driveway, gather the plans showing where the old wall ended. The roof and floor of the extension may differ from the original house."
+      },
+      {
+        "h": "Solar panels on a pitched roof",
+        "p": "Have the installation record showing capacity and panel layout ready. The assessor can use it alongside observations of roof direction and shading."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "The Red Stables",
+        "place": "St Anne’s Park",
+        "caption": "These former estate buildings now house arts and community spaces near the park entrance.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602901745!6m8!1m7!1sFV2rC45Hlu5bGuXd2dZdaA!2m2!1d53.36920325103978!2d-6.175142456290887!3f260!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "All Saints’ Church",
+        "place": "Howth Road",
+        "caption": "Trees surround the stone church beside the route through Raheny village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602769960!6m8!1m7!1sVrqslMfaoNwnGPPFyL9NlA!2m2!1d53.37913605338857!2d-6.180058737838277!3f156!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "portmarnock": {
+    "name": "Portmarnock",
+    "eircode": "D13",
+    "areas": [
+      [
+        "Portmarnock Village",
+        53.424,
+        -6.1375
+      ],
+      [
+        "Station Road",
+        53.4178,
+        -6.1444
+      ],
+      [
+        "Portmarnock Beach",
+        53.43073,
+        -6.12287
+      ],
+      [
+        "Strand Road",
+        53.42956,
+        -6.12612
+      ]
+    ],
+    "hero_lead": "Arrange an assessment in Portmarnock for a home along the coast, a village property or an apartment towards the train station.",
+    "why_local": "We cover homes around Portmarnock Village and Station Road, including the streets near Velvet Strand.",
+    "local_copy": [
+      {
+        "h": "A conservatory facing the dunes",
+        "p": "The survey needs to establish how a glazed room is separated from the house. Show the assessor any internal doors and whether the room has its own radiator."
+      },
+      {
+        "h": "Evidence for replacement doors",
+        "p": "For large sliding doors, keep the supplier’s whole-unit performance specification. A figure for the centre of the glass is not the same as one for the complete door."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Velvet Strand",
+        "place": "Portmarnock Beach",
+        "caption": "A long sweep of sand runs south along the peninsula, backed by dunes.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603010847!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VnLXlkMVFF!2m2!1d53.43073363359814!2d-6.122871660742367!3f110!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Portmarnock Resort and Jameson Golf Links",
+        "place": "Strand Road",
+        "caption": "The former Jameson estate sits between Strand Road and the coastal links.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603193374!6m8!1m7!1s5bAzE849NJSqMkcqO1BNOg!2m2!1d53.42978530744313!2d-6.127123201276211!3f105!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "phibsborough": {
+    "name": "Phibsborough",
+    "eircode": "D07",
+    "areas": [
+      [
+        "Phibsborough Cross",
+        53.3604,
+        -6.2727
+      ],
+      [
+        "Blessington Street Basin",
+        53.3577,
+        -6.27
+      ],
+      [
+        "Dalymount",
+        53.36187,
+        -6.27496
+      ],
+      [
+        "Blacquiere Bridge",
+        53.36113,
+        -6.27105
+      ]
+    ],
+    "hero_lead": "Request a Phibsborough BER for a red-brick terrace around Dalymount, a converted flat or a house near Blessington Street Basin.",
+    "why_local": "We cover homes around Phibsborough Cross and Blessington Street Basin, including the streets near Dalymount Park.",
+    "local_copy": [
+      {
+        "h": "Solid walls and internal insulation",
+        "p": "If the street facade was retained and the walls were dry-lined inside, look for specifications or dated photographs. A finished plaster surface does not reveal the depth of insulation."
+      },
+      {
+        "h": "A shared hall and private return",
+        "p": "Show where the private apartment begins and where the common staircase ends. This helps define the area that belongs to your certificate."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Dalymount Park",
+        "place": "Dalymount",
+        "caption": "The home ground of Bohemian FC sits among the terraces west of the crossroads.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602967450!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ2s3SnVHbFFF!2m2!1d53.361447362867!2d-6.27504206803119!3f180!4f-23!5f0.6020959604348411"
+      },
+      {
+        "name": "Phibsborough Library",
+        "place": "Blacquiere Bridge",
+        "caption": "The red-brick library faces the North Circular Road near the old canal crossing.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603003032!6m8!1m7!1sOhi_Lk8alrX5S8IsxIIo3w!2m2!1d53.36123443793976!2d-6.271195274235532!3f125!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "mulhuddart": {
+    "name": "Mulhuddart",
+    "eircode": "D15",
+    "areas": [
+      [
+        "Mulhuddart Village",
+        53.4024,
+        -6.3968
+      ],
+      [
+        "Ladyswell Road",
+        53.4081,
+        -6.3976
+      ],
+      [
+        "Church Road",
+        53.4062,
+        -6.39281
+      ],
+      [
+        "Mulhuddart Community Centre",
+        53.40532,
+        -6.39404
+      ],
+      [
+        "Church Road North",
+        53.409,
+        -6.39
+      ]
+    ],
+    "hero_lead": "Book a Mulhuddart assessment for a family home near Ladyswell Road or an apartment close to the village and the River Tolka.",
+    "why_local": "We cover homes around Mulhuddart Village and Ladyswell Road, including the streets near St Luke the Evangelist Church.",
+    "local_copy": [
+      {
+        "h": "End houses on a terrace",
+        "p": "Tell us if your home is the last house in a row. The gable wall facing the side passage is part of the heat loss calculation."
+      },
+      {
+        "h": "After a cavity wall upgrade",
+        "p": "Locate the contractor’s completion certificate. It should identify the property and describe the product and the walls treated, especially where an extension was excluded."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "St Luke the Evangelist Church",
+        "place": "Church Road",
+        "caption": "The parish church stands uphill from the village on the road towards Ladyswell.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602834691!6m8!1m7!1syAcAGjjkly0-_aZmL-rrAQ!2m2!1d53.40636837312437!2d-6.393442559011286!3f113!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Mulhuddart Community Centre",
+        "place": "Church Road",
+        "caption": "Local groups use the centre for classes and events a short walk from the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602849293!6m8!1m7!1sBN0m5p6NZK-HK7JxRDp6aA!2m2!1d53.40543525026088!2d-6.394122678787292!3f157!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "malahide": {
+    "name": "Malahide",
+    "eircode": "K36",
+    "areas": [
+      [
+        "Malahide Village",
+        53.4505,
+        -6.1533
+      ],
+      [
+        "The Green",
+        53.4512,
+        -6.1493
+      ],
+      [
+        "Malahide Demesne",
+        53.44458,
+        -6.16552
+      ],
+      [
+        "Malahide Estuary",
+        53.45548,
+        -6.1544
+      ]
+    ],
+    "hero_lead": "Get a Malahide BER for a marina apartment, a village rental or a family home near the castle grounds.",
+    "why_local": "We cover homes around Malahide Village and The Green, including the streets near Malahide Castle.",
+    "local_copy": [
+      {
+        "h": "Balconies and exposed floors",
+        "p": "If part of the flat sits above an open walkway or parking bay, let the assessor know. A floor exposed to outside air is treated differently from one over a heated dwelling."
+      },
+      {
+        "h": "Heating a larger detached home",
+        "p": "Show the controls for each wing and any separate hot water system. If two heat sources are in use, have the make and model of both to hand."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Malahide Castle",
+        "place": "Malahide Demesne",
+        "caption": "The former Talbot family home stands among gardens and woodland south of the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602861353!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJREVpcjZ6cUFF!2m2!1d53.44384061583412!2d-6.165775553598318!3f0!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Malahide Marina",
+        "place": "Malahide Estuary",
+        "caption": "The marina opens onto the estuary beside the waterfront apartments north of the railway station.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602944518!6m8!1m7!1shlPATTCYm7U7114cFGpNJw!2m2!1d53.45546931586422!2d-6.154475414747569!3f77!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "knocklyon": {
+    "name": "Knocklyon",
+    "eircode": "D16",
+    "areas": [
+      [
+        "Knocklyon Road",
+        53.2842,
+        -6.3246
+      ],
+      [
+        "Ballycullen Road",
+        53.2778,
+        -6.3338
+      ],
+      [
+        "Idrone Avenue",
+        53.283,
+        -6.31781
+      ],
+      [
+        "Knocklyon Park",
+        53.2815,
+        -6.321
+      ],
+      [
+        "Templeroan Road",
+        53.2856,
+        -6.3114
+      ]
+    ],
+    "hero_lead": "Selling or upgrading in Knocklyon? Arrange a survey for your home on either side of Knocklyon Road or towards Ballycullen Road.",
+    "why_local": "We cover homes around Knocklyon Road and Ballycullen Road, including the streets near Knocklyon Shopping Centre.",
+    "local_copy": [
+      {
+        "h": "A bedroom above the garage",
+        "p": "Tell the assessor if the garage below is unheated. Drawings or receipts for insulation in the garage ceiling can help document the floor above it."
+      },
+      {
+        "h": "Zoned heating after an extension",
+        "p": "Show how the kitchen extension is controlled, particularly if it uses underfloor heating while the rest of the house still has radiators."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Knocklyon Shopping Centre",
+        "place": "Idrone Avenue",
+        "caption": "The local shops sit just off Knocklyon Road beside the parish grounds.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602879241!6m8!1m7!1sTqQQbCA7qn0C0IYSX4vb2A!2m2!1d53.28285311243907!2d-6.317902908282751!3f20!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "St Colmcille’s Church",
+        "place": "Idrone Avenue",
+        "caption": "The church and neighbouring community buildings form a hub for the surrounding estates.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602893910!6m8!1m7!1sB5oxPjsCW_6fuoLHzI7wgQ!2m2!1d53.28379323392109!2d-6.318146782613484!3f161!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "howth": {
+    "name": "Howth",
+    "eircode": "D13",
+    "areas": [
+      [
+        "Howth Village",
+        53.3863,
+        -6.065
+      ],
+      [
+        "Balscadden Road",
+        53.3854,
+        -6.0579
+      ],
+      [
+        "Howth Demesne",
+        53.38651,
+        -6.07919
+      ],
+      [
+        "Middle Pier",
+        53.38912,
+        -6.06598
+      ]
+    ],
+    "hero_lead": "Arrange a Howth BER for a village terrace, a home above Balscadden Bay or a house on the slopes of the peninsula.",
+    "why_local": "We cover homes around Howth Village and Balscadden Road, including the streets near Howth Castle.",
+    "local_copy": [
+      {
+        "h": "Split levels on Howth Hill",
+        "p": "A lower floor may be partly below ground on one side but open to the garden on the other. A section drawing is useful for tracing the changes in level."
+      },
+      {
+        "h": "Different generations of glazing",
+        "p": "If you replaced only the windows facing the sea, identify those rooms and keep the specifications. Different window types can be recorded in the same house."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Howth Castle",
+        "place": "Howth Demesne",
+        "caption": "The castle stands on the approach to the peninsula, close to the National Transport Museum.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602992402!6m8!1m7!1scM9PCw4Hbmtco97DJtwvXg!2m2!1d53.3868418962953!2d-6.079278744461205!3f200!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Howth Yacht Club",
+        "place": "Middle Pier",
+        "caption": "The marina pontoons sit between the working harbour and the long walk along the East Pier.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603005146!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRGMxYXpFV3c.!2m2!1d53.38866952292634!2d-6.065408987431162!3f24!4f3!5f1.0504756025805146"
+      }
+    ]
+  },
+  "glasnevin": {
+    "name": "Glasnevin",
+    "eircode": "D09",
+    "additional_eircodes": [
+      "D11"
+    ],
+    "areas": [
+      [
+        "Old Finglas Road",
+        53.3781,
+        -6.276
+      ],
+      [
+        "Botanic Road",
+        53.3706,
+        -6.2705
+      ],
+      [
+        "National Botanic Gardens",
+        53.37255,
+        -6.27191
+      ],
+      [
+        "Met Éireann",
+        53.37589,
+        -6.26962
+      ]
+    ],
+    "hero_lead": "Arrange a Glasnevin BER for a home by the Botanic Gardens, a rental on Botanic Road or a property further north towards Glasnevin Hill.",
+    "why_local": "We cover homes around Old Finglas Road and Botanic Road, including the streets near National Botanic Gardens.",
+    "local_copy": [
+      {
+        "h": "Original brickwork and insulated returns",
+        "p": "Older front rooms and a more recent kitchen return can have different wall construction. Let the assessor know which walls were upgraded and when."
+      },
+      {
+        "h": "A second heating appliance",
+        "p": "If a stove has replaced an open fire, keep the model details and any installer paperwork. Make clear which fireplaces remain open and which have been permanently sealed."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "National Botanic Gardens",
+        "place": "Botanic Road",
+        "caption": "The historic glasshouses overlook lawns and planted borders beside the River Tolka.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602919406!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJRDRnYkwxZnc.!2m2!1d53.37254933607474!2d-6.271907038993453!3f0!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Met Éireann",
+        "place": "Glasnevin Hill",
+        "caption": "The sloping facade of the national weather service headquarters is a distinctive feature of the hill.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602933801!6m8!1m7!1sKf7AsFbs8G0HtbcfROs52w!2m2!1d53.37579694818888!2d-6.269305060165965!3f295!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "firhouse": {
+    "name": "Firhouse",
+    "eircode": "D24",
+    "areas": [
+      [
+        "Firhouse Road",
+        53.2857,
+        -6.3429
+      ],
+      [
+        "Ballycullen Avenue",
+        53.28016,
+        -6.34043
+      ],
+      [
+        "Killakee Avenue",
+        53.2811,
+        -6.3409
+      ],
+      [
+        "Firhouse Village Park",
+        53.28097,
+        -6.34036
+      ]
+    ],
+    "hero_lead": "Get a Firhouse BER quote for a home near the Dodder or on the residential streets between Firhouse Road and Ballycullen Avenue.",
+    "why_local": "We cover homes around Firhouse Road and Ballycullen Avenue, including the streets near Firhouse Shopping Centre.",
+    "local_copy": [
+      {
+        "h": "A porch added to the entrance",
+        "p": "The assessor needs to see whether the original front door still separates the porch from the hallway. Show any radiator or other heat source in this space."
+      },
+      {
+        "h": "Attic storage boards",
+        "p": "If you have boarded the loft, find photographs or installer records from before the boards went down. They can help establish how much insulation lies underneath."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Firhouse Shopping Centre",
+        "place": "Killakee Avenue",
+        "caption": "The local shops face the village green near the junction with Ballycullen Avenue.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603066444!6m8!1m7!1sHaJDEEX_gEohr9rLSGBr6w!2m2!1d53.28158531289773!2d-6.341100945606502!3f220!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Our Lady of Mount Carmel Church",
+        "place": "Ballycullen Avenue",
+        "caption": "The low church building is set back from the avenue near the village shops.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602742033!6m8!1m7!1s2iwtMaHLipMv8NpKW2iqtQ!2m2!1d53.28011204948672!2d-6.3402974209946!3f302!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "dundrum": {
+    "name": "Dundrum",
+    "eircode": "D14",
+    "additional_eircodes": [
+      "D16"
+    ],
+    "areas": [
+      [
+        "Dundrum Village",
+        53.2912,
+        -6.2451
+      ],
+      [
+        "Taney Road",
+        53.2922,
+        -6.2382
+      ],
+      [
+        "Sandyford Road",
+        53.28698,
+        -6.24225
+      ],
+      [
+        "Upper Churchtown Road",
+        53.29261,
+        -6.24683
+      ]
+    ],
+    "hero_lead": "Request a Dundrum BER for a home around Main Street or an apartment between the Luas stop and the town centre.",
+    "why_local": "We cover homes around Dundrum Village and Taney Road, including the streets near Dundrum Town Centre.",
+    "local_copy": [
+      {
+        "h": "A mixed-use development",
+        "p": "Confirm the residential block and entrance rather than just giving the retail address. Ask the managing agent for information about shared services before the appointment."
+      },
+      {
+        "h": "Ventilation in newer apartments",
+        "p": "Keep the documentation for any ventilation unit and leave access to its controls. A commissioning record may help identify the system fitted in your apartment."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Dundrum Town Centre",
+        "place": "Sandyford Road",
+        "caption": "The shops and restaurants around the outdoor square link the centre to the old village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602755518!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQzRfSUtFeGdF!2m2!1d53.2862429744541!2d-6.24201504070653!3f0!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Dundrum Library",
+        "place": "Upper Churchtown Road",
+        "caption": "The Carnegie library stands close to the crossing of the old village road and the Luas line.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602770374!6m8!1m7!1sELTQzRCkPh08aWa0VhvOHw!2m2!1d53.29247027503212!2d-6.24675249742562!3f341!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "dublin-24": {
+    "areas": [
+      [
+        "Tallaght",
+        53.288,
+        -6.373
+      ],
+      [
+        "Oldbawn",
+        53.276,
+        -6.365
+      ],
+      [
+        "Whitestown Way",
+        53.28354,
+        -6.37367
+      ],
+      [
+        "Belgard Square",
+        53.28663,
+        -6.37158
+      ],
+      [
+        "Jobstown",
+        53.28,
+        -6.41
+      ],
+      [
+        "Kilnamanagh",
+        53.3,
+        -6.36
+      ]
+    ],
+    "hero_lead": "Book a Dublin 24 assessment for a flat in Tallaght town centre or a family home in Oldbawn, Jobstown or Kilnamanagh.",
+    "why_local": "We cover homes around Tallaght and Oldbawn, including the streets near Tallaght Stadium.",
+    "local_copy": [
+      {
+        "h": "Town centre apartments",
+        "p": "For a flat near The Square, include the block name as well as the apartment number. Find out whether the heating comes from a shared plant room or equipment inside the dwelling."
+      },
+      {
+        "h": "Upgrades in an Oldbawn house",
+        "p": "If insulation was fitted in phases, gather the records for each part of the house. A cavity fill at the front and dry lining in a rear extension need different evidence."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Tallaght Stadium",
+        "place": "Whitestown Way",
+        "caption": "The home of Shamrock Rovers lies just south of the town centre and the N81.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602783261!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ1p2TXpiWmc.!2m2!1d53.28353530873479!2d-6.37367261350621!3f0!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "The Square",
+        "place": "Belgard Square",
+        "caption": "The shopping centre is a familiar meeting point beside the Tallaght Luas terminus.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602797747!6m8!1m7!1sjUbf6r9CUC2pgx74P30Ptg!2m2!1d53.286633122238!2d-6.371620362668519!3f93!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "dublin-22": {
+    "areas": [
+      [
+        "Clondalkin Village",
+        53.3208,
+        -6.3935
+      ],
+      [
+        "Bawnogue",
+        53.32,
+        -6.415
+      ],
+      [
+        "Tower Road",
+        53.32216,
+        -6.39481
+      ],
+      [
+        "Corkagh Park",
+        53.31605,
+        -6.4086
+      ],
+      [
+        "Neilstown",
+        53.333,
+        -6.402
+      ]
+    ],
+    "hero_lead": "Need a BER in Dublin 22? Arrange a visit in Clondalkin village, Bawnogue or Neilstown before selling, renting or finishing a home upgrade.",
+    "why_local": "We cover homes around Clondalkin Village and Bawnogue, including the streets near St John’s Church.",
+    "local_copy": [
+      {
+        "h": "A new porch in Clondalkin",
+        "p": "Show whether a separate external-grade door remains between the hallway and the porch. This can affect where the assessor draws the boundary of the heated home."
+      },
+      {
+        "h": "A replacement boiler in Bawnogue",
+        "p": "If you removed an old back boiler, explain what now heats the radiators and cylinder. Keep the commissioning record for the new appliance."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "St John’s Church",
+        "place": "Tower Road",
+        "caption": "The stone church overlooks Tower Road opposite the village’s monastic site.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603170373!6m8!1m7!1sKY9EVgJJxIhg2C_Gfh8p6g!2m2!1d53.32215094167335!2d-6.395284672262064!3f87!4f12!5f1.0504756025805146"
+      },
+      {
+        "name": "Corkagh Park",
+        "place": "Clondalkin",
+        "caption": "Lakes and paths wind through the former estate between the village and the Naas Road.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602816128!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VuSVg2LUFF!2m2!1d53.31605258994945!2d-6.408603527722915!3f239!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "dublin-20": {
+    "areas": [
+      [
+        "Chapelizod Road",
+        53.349,
+        -6.337
+      ],
+      [
+        "Palmerstown Village",
+        53.354,
+        -6.3745
+      ],
+      [
+        "Church Lane",
+        53.35006,
+        -6.34439
+      ],
+      [
+        "Old Lucan Road",
+        53.35643,
+        -6.37083
+      ]
+    ],
+    "hero_lead": "From riverside apartments in Chapelizod to family homes in Palmerstown, get a Dublin 20 BER before a sale or change of tenancy.",
+    "why_local": "We cover homes around Chapelizod Road and Palmerstown Village, including the streets near St Laurence’s Church.",
+    "local_copy": [
+      {
+        "h": "Riverside blocks in Chapelizod",
+        "p": "Let the assessor know if the entrance is on a different level from the apartment. Floors over parking, service rooms or another home have different surroundings."
+      },
+      {
+        "h": "Palmerstown houses with attic rooms",
+        "p": "Bring any drawings that show the insulation line around the converted space. Leave eaves storage doors accessible so the assessor can inspect the sloping roof."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "St Laurence’s Church",
+        "place": "Church Lane",
+        "caption": "The stone tower stands behind the narrow streets of Chapelizod near the Liffey.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602830150!6m8!1m7!1s9aIKREvU6sXpP5igkV7ZeQ!2m2!1d53.35000341674053!2d-6.344758006198351!3f76!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Palmerstown House",
+        "place": "Old Lucan Road",
+        "caption": "The pub frontage marks the old village route through Palmerstown.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602844376!6m8!1m7!1sXjeGMRIpyVn_8cYQHQk8Rw!2m2!1d53.35630339936901!2d-6.371035201069018!3f43!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "dublin-18": {
+    "areas": [
+      [
+        "Foxrock",
+        53.267,
+        -6.174
+      ],
+      [
+        "Stepaside",
+        53.253,
+        -6.214
+      ],
+      [
+        "Bray Road",
+        53.26127,
+        -6.15115
+      ],
+      [
+        "Leopardstown",
+        53.26554,
+        -6.19545
+      ],
+      [
+        "Carrickmines",
+        53.255,
+        -6.18
+      ]
+    ],
+    "hero_lead": "Get a Dublin 18 BER for a home in Foxrock, Cabinteely or Stepaside, or an apartment near Leopardstown and Carrickmines.",
+    "why_local": "We cover homes around Foxrock and Stepaside, including the streets near Cabinteely Village.",
+    "local_copy": [
+      {
+        "h": "Detached homes around Foxrock",
+        "p": "If the house has a separate boiler room or a second heating system for an extension, make both accessible. A floor plan helps identify which rooms each system serves."
+      },
+      {
+        "h": "Newer homes in Stepaside",
+        "p": "Check your handover folder for a heat pump data sheet and ventilation commissioning report. A model number is more useful than a general sales brochure."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Cabinteely Village",
+        "place": "Bray Road",
+        "caption": "Shops and cafés cluster along the old road near the entrance to Cabinteely Park.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603059077!6m8!1m7!1s_udIA0NCG62h3eoXEKMFqQ!2m2!1d53.26141439724748!2d-6.15157751703013!3f132!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Leopardstown Racecourse",
+        "place": "Leopardstown",
+        "caption": "The racecourse and grandstand sit at the foot of the Dublin Mountains.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602870693!6m8!1m7!1skXFSnWkyGR_FJjmnUyuUzg!2m2!1d53.265521818567!2d-6.196307982632952!3f88!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "dublin-17": {
+    "areas": [
+      [
+        "Darndale",
+        53.397,
+        -6.19
+      ],
+      [
+        "Priorswood",
+        53.4,
+        -6.203
+      ],
+      [
+        "Malahide Road",
+        53.40162,
+        -6.17919
+      ],
+      [
+        "Darndale Belcamp Village Centre",
+        53.40145,
+        -6.19455
+      ],
+      [
+        "Clonshaugh",
+        53.404,
+        -6.212
+      ]
+    ],
+    "hero_lead": "Arrange a Dublin 17 BER assessment for a house in Darndale or Priorswood, a rental near Clarehall or a home in Clonshaugh.",
+    "why_local": "We cover homes around Darndale and Priorswood, including the streets near Clarehall Shopping Centre.",
+    "local_copy": [
+      {
+        "h": "A terrace in Darndale",
+        "p": "Let us know if a passage runs beneath one of the bedrooms. The assessor needs to identify exposed sections of floor as well as the external walls."
+      },
+      {
+        "h": "After insulation work in Priorswood",
+        "p": "Have the grant paperwork and installer declaration ready. Ask the contractor for a separate note on any wall that could not be treated during the works."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Clarehall Shopping Centre",
+        "place": "Malahide Road",
+        "caption": "The shopping centre stands beside the junction of Malahide Road and the Northern Cross route.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603018257!6m8!1m7!1swNqRLTElQhmE2F4yQiVH8g!2m2!1d53.40159135287951!2d-6.178220192214267!3f255!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Darndale Belcamp Village Centre",
+        "place": "Darndale",
+        "caption": "Community services share this group of buildings near the residential heart of Darndale.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602888990!6m8!1m7!1sK5TU35NmA-mgcv19RllMhg!2m2!1d53.4013059745884!2d-6.195117352801186!3f67!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "drumcondra": {
+    "name": "Drumcondra",
+    "eircode": "D09",
+    "additional_eircodes": [
+      "D03"
+    ],
+    "areas": [
+      [
+        "Clonliffe Road",
+        53.3642,
+        -6.251
+      ],
+      [
+        "Griffith Park",
+        53.3716,
+        -6.2613
+      ],
+      [
+        "Jones’s Road",
+        53.36075,
+        -6.25113
+      ],
+      [
+        "Drumcondra Road Lower",
+        53.3631,
+        -6.2585
+      ]
+    ],
+    "hero_lead": "Selling a terrace near Griffith Park or letting a flat off Drumcondra Road? Arrange a local BER visit for the property you plan to advertise.",
+    "why_local": "We cover homes around Clonliffe Road and Griffith Park, including the streets near Croke Park.",
+    "local_copy": [
+      {
+        "h": "A rental in a converted house",
+        "p": "Give the flat number and floor when you book. For a rear flat accessed through a shared hall, make sure the assessor can reach both the entrance and the meters."
+      },
+      {
+        "h": "Bay windows in a red-brick home",
+        "p": "The survey includes the side panes and exposed surfaces of a bay. If you retained the original frames, gather the specification for any upgraded glazing."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Croke Park",
+        "place": "Jones’s Road",
+        "caption": "The GAA stadium sits between the Royal Canal and the residential streets off Clonliffe Road.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602901017!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0V1ZGVycGdF!2m2!1d53.36072173447825!2d-6.251129958125092!3f0!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Drumcondra Station",
+        "place": "Drumcondra Road Lower",
+        "caption": "The station entrance is built into the railway bridge just north of the canal.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602962929!6m8!1m7!1s9IZ0BeN3dqz9NM7HDCdniw!2m2!1d53.36313497493074!2d-6.258371187169113!3f246!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "clontarf": {
+    "name": "Clontarf",
+    "eircode": "D03",
+    "areas": [
+      [
+        "Vernon Avenue",
+        53.365,
+        -6.1951
+      ],
+      [
+        "Seafield Road",
+        53.3654,
+        -6.2031
+      ],
+      [
+        "Clontarf Castle",
+        53.3647,
+        -6.20694
+      ],
+      [
+        "Clontarf Road",
+        53.35987,
+        -6.20534
+      ]
+    ],
+    "hero_lead": "Get a Clontarf BER for an apartment facing the promenade, a terrace off Vernon Avenue or a family home near Castle Avenue.",
+    "why_local": "We cover homes around Vernon Avenue and Seafield Road, including the streets near Clontarf Castle.",
+    "local_copy": [
+      {
+        "h": "Windows facing Dublin Bay",
+        "p": "If the front windows and sheltered rear windows were replaced at different times, collect both sets of specifications. Show which rooms have retained the original glazing."
+      },
+      {
+        "h": "An insulated garden room",
+        "p": "Tell us whether the room is attached to the house and how it is heated. The assessor can then establish what belongs in the dwelling survey."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Clontarf Castle",
+        "place": "Castle Avenue",
+        "caption": "The castle hotel stands back from the promenade amid the residential streets of Clontarf.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797603003098!6m8!1m7!1s-HfM_342lYKYgVoGZKcOdg!2m2!1d53.36447248752194!2d-6.206969448310575!3f355!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Clontarf Promenade",
+        "place": "Clontarf Road",
+        "caption": "The seafront path and cycle route follow the north shore of Dublin Bay past the outdoor baths.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602974929!6m8!1m7!1smXYyptMgdrekT2uRuc3CLg!2m2!1d53.36026943531582!2d-6.205734571540233!3f190!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "clonsilla": {
+    "name": "Clonsilla",
+    "eircode": "D15",
+    "areas": [
+      [
+        "Clonsilla Village",
+        53.3842,
+        -6.4116
+      ],
+      [
+        "Porterstown Road",
+        53.3798,
+        -6.4087
+      ],
+      [
+        "Royal Canal",
+        53.38302,
+        -6.42305
+      ],
+      [
+        "Clonsilla Road",
+        53.38428,
+        -6.42305
+      ]
+    ],
+    "hero_lead": "Arrange a Clonsilla BER for a home around the village, an apartment near the railway station or a house towards Porterstown Road.",
+    "why_local": "We cover homes around Clonsilla Village and Porterstown Road, including the streets near Clonsilla Station.",
+    "local_copy": [
+      {
+        "h": "Homes beside the Royal Canal",
+        "p": "If a room extends over a shared entrance or a carport, flag it during the visit. It may have a section of exposed floor that is hard to identify from inside."
+      },
+      {
+        "h": "A new hot water cylinder",
+        "p": "Keep the cylinder label and insulation jacket visible. If the tank is now heated by solar panels or a heat pump, have the system specifications ready."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Clonsilla Station",
+        "place": "Royal Canal",
+        "caption": "The railway and canal run side by side at the crossing west of the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602762210!6m8!1m7!1sVGTsxb51ssCJfUnEP6LrTw!2m2!1d53.38312485920794!2d-6.423018786927436!3f190!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "St Mary’s Church",
+        "place": "Clonsilla Road",
+        "caption": "The churchyard is set behind a stone wall on the approach to the station.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602772909!6m8!1m7!1sMTItlfvanqZTzp5Zj9D8Pw!2m2!1d53.38381078979859!2d-6.422881875809231!3f0!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "citywest": {
+    "name": "Citywest",
+    "eircode": "D24",
+    "areas": [
+      [
+        "Citywest Business Campus",
+        53.2904,
+        -6.4223
+      ],
+      [
+        "Fortunestown Way",
+        53.2848,
+        -6.4157
+      ],
+      [
+        "Citywest Shopping Centre",
+        53.28307,
+        -6.42347
+      ],
+      [
+        "Fortunestown Luas Stop",
+        53.28421,
+        -6.42461
+      ]
+    ],
+    "hero_lead": "Book a Citywest BER before advertising an apartment near the Luas or a home between Citywest Road and Fortunestown Lane.",
+    "why_local": "We cover homes around Citywest Business Campus and Fortunestown Way, including the streets near Citywest Shopping Centre.",
+    "local_copy": [
+      {
+        "h": "A duplex beside the Luas",
+        "p": "Include the unit number and let us know whether you occupy the lower or upper floors. For an upper duplex, arrange access to the private roof space if there is one."
+      },
+      {
+        "h": "Buying a recently completed home",
+        "p": "Ask the builder or agent for the published certificate number. Check whether the document is a final BER for the finished dwelling before ordering a new assessment."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Citywest Shopping Centre",
+        "place": "Citywest Road",
+        "caption": "The local shopping centre sits beside the apartment blocks near Fortunestown Lane.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602787138!6m8!1m7!1sBrTeIFCn6pO8sX5rW-zdXg!2m2!1d53.2831045695202!2d-6.423674794346165!3f107!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Fortunestown Luas Stop",
+        "place": "Fortunestown Lane",
+        "caption": "Red Line trams serve the neighbourhood on the branch towards Saggart.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602798020!6m8!1m7!1snbARGpOunqpBo1UuRdVFSg!2m2!1d53.28410998377899!2d-6.424565375473319!3f0!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "churchtown": {
+    "name": "Churchtown",
+    "eircode": "D14",
+    "areas": [
+      [
+        "Braemor Road",
+        53.3001,
+        -6.2641
+      ],
+      [
+        "Nutgrove Avenue",
+        53.2905,
+        -6.2618
+      ],
+      [
+        "Beaumont Avenue",
+        53.29501,
+        -6.25683
+      ],
+      [
+        "Upper Churchtown Road",
+        53.29314,
+        -6.24766
+      ]
+    ],
+    "hero_lead": "Request a Churchtown BER for a home between Braemor Road and Nutgrove Avenue, including the streets around the Bottle Tower.",
+    "why_local": "We cover homes around Braemor Road and Nutgrove Avenue, including the streets near The Bottle Tower.",
+    "local_copy": [
+      {
+        "h": "Extending a semi off Braemor Road",
+        "p": "For a two-storey side addition, drawings can help distinguish the newer wall and roof from the original structure. Check whether the former external wall was removed."
+      },
+      {
+        "h": "A new heating layout",
+        "p": "If a downstairs extension has its own heating circuit, show how it is timed and controlled. Have the thermostat handbook to hand if the controls are app-based."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "The Bottle Tower",
+        "place": "Beaumont Avenue",
+        "caption": "The pub gives its name to a familiar meeting point in the centre of Churchtown.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602812722!6m8!1m7!1sVR13gQQdiq9Hd_DXna_kdA!2m2!1d53.29498638900065!2d-6.257058815059067!3f80!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "St Nahi’s Church",
+        "place": "Upper Churchtown Road",
+        "caption": "The small church and graveyard sit behind a stone wall near the eastern end of the road.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602826953!6m8!1m7!1sBBZcOyrgZqr_FegPWhZ5Yg!2m2!1d53.2931417100321!2d-6.248176293586088!3f90!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "blackrock": {
+    "name": "Blackrock",
+    "eircode": "A94",
+    "areas": [
+      [
+        "Newtown Avenue",
+        53.2991,
+        -6.1747
+      ],
+      [
+        "Blackrock Park",
+        53.305,
+        -6.184
+      ],
+      [
+        "Main Street",
+        53.30136,
+        -6.17756
+      ],
+      [
+        "Bath Place",
+        53.30277,
+        -6.17885
+      ]
+    ],
+    "hero_lead": "Get a local Blackrock BER for a village apartment, a home near Blackrock Park or a property overlooking the seafront.",
+    "why_local": "We cover homes around Newtown Avenue and Blackrock Park, including the streets near Blackrock Market.",
+    "local_copy": [
+      {
+        "h": "A flat above Main Street",
+        "p": "Arrange entry through the residential door rather than the shop below. Tell the assessor if the unit spans more than one floor or extends over a rear yard."
+      },
+      {
+        "h": "Older homes with sea views",
+        "p": "If a draughty sash was repaired rather than replaced, look for a record of the work. Point out any secondary glazing that is removable or fitted only in selected rooms."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Blackrock Market",
+        "place": "Main Street",
+        "caption": "A narrow entrance on the village street opens into a network of covered market lanes.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602841269!6m8!1m7!1sdS3zYjyL05jtSOqXPXK1Jg!2m2!1d53.30138189664455!2d-6.177607250058776!3f130!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Blackrock Station",
+        "place": "Bath Place",
+        "caption": "The coastal railway stops between the village shops and the shore of Dublin Bay.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602855428!6m8!1m7!1s_OAO2-lhTw5fxTy9WKXqsQ!2m2!1d53.3026911698061!2d-6.178952947984242!3f38!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "ballsbridge": {
+    "name": "Ballsbridge",
+    "eircode": "D04",
+    "areas": [
+      [
+        "Merrion Road",
+        53.3264,
+        -6.2255
+      ],
+      [
+        "Shelbourne Road",
+        53.3324,
+        -6.2323
+      ],
+      [
+        "RDS Arena",
+        53.32572,
+        -6.22969
+      ],
+      [
+        "Herbert Park Road",
+        53.32714,
+        -6.23606
+      ]
+    ],
+    "hero_lead": "Arrange a Ballsbridge BER for a house close to Herbert Park or an apartment between Shelbourne Road and the RDS.",
+    "why_local": "We cover homes around Merrion Road and Shelbourne Road, including the streets near RDS Arena.",
+    "local_copy": [
+      {
+        "h": "A mews behind the main house",
+        "p": "If the mews has a separate entrance, identify which dwelling needs a certificate. Give the correct Eircode and explain how to reach the rear lane."
+      },
+      {
+        "h": "Apartments with a concierge",
+        "p": "Book access to shared service areas ahead of time. Ask the concierge or managing agent who holds the key and whether plant details are available for residents."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "RDS Arena",
+        "place": "Merrion Road",
+        "caption": "The arena hosts the Dublin Horse Show on the grounds of the Royal Dublin Society.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602871032!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJQ0VpTy11elFF!2m2!1d53.32570933269312!2d-6.229498130096693!3f275!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Herbert Park",
+        "place": "Herbert Park Road",
+        "caption": "Tree-lined paths connect the playing fields and pond on either side of the road.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602882183!6m8!1m7!1sWwiLB-E3Cyy6DJxeuLez1A!2m2!1d53.32715835513031!2d-6.236058850040799!3f0!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "ballinteer": {
+    "name": "Ballinteer",
+    "eircode": "D16",
+    "areas": [
+      [
+        "Ballinteer Road",
+        53.2783,
+        -6.2486
+      ],
+      [
+        "Broadford Road",
+        53.2801,
+        -6.2568
+      ],
+      [
+        "Ballinteer Shopping Centre",
+        53.27549,
+        -6.25197
+      ],
+      [
+        "St John the Evangelist Church",
+        53.27474,
+        -6.25691
+      ],
+      [
+        "Ludford Road",
+        53.2778,
+        -6.2523
+      ]
+    ],
+    "hero_lead": "Get a Ballinteer BER quote for a home off Broadford Road or a property near the shops and schools along Ballinteer Avenue.",
+    "why_local": "We cover homes around Ballinteer Road and Broadford Road, including the streets near Ballinteer Shopping Centre.",
+    "local_copy": [
+      {
+        "h": "After converting the attic",
+        "p": "If the new bedroom has dormer windows, look for details of insulation around their side walls and flat roofs. Make sure the assessor can reach the remaining loft space."
+      },
+      {
+        "h": "An open-plan kitchen",
+        "p": "Where a kitchen was opened into an extension, the new roof may include glazed panels. Find the specification for those rooflights as well as the patio doors."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Ballinteer Shopping Centre",
+        "place": "Ballinteer Avenue",
+        "caption": "The shops serve the residential estates along the avenue east of Marlay Park.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602973916!6m8!1m7!1s1IG-vZIY0WgY6O70RujNow!2m2!1d53.27551126864073!2d-6.251914449341959!3f237!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "St John the Evangelist Church",
+        "place": "Ballinteer Avenue",
+        "caption": "The parish church stands back from the avenue beside the local schools.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602901423!6m8!1m7!1sq9g0ojGfuHRgfnMdowiNZg!2m2!1d53.27508925556229!2d-6.256732383726349!3f197!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "baldoyle": {
+    "name": "Baldoyle",
+    "eircode": "D13",
+    "areas": [
+      [
+        "Baldoyle Village",
+        53.398,
+        -6.1283
+      ],
+      [
+        "Moyclare Road",
+        53.4008,
+        -6.14
+      ],
+      [
+        "The Mall",
+        53.39686,
+        -6.12575
+      ],
+      [
+        "Main Street",
+        53.39942,
+        -6.12771
+      ]
+    ],
+    "hero_lead": "Arrange a Baldoyle BER for a home near the village, a coastal apartment or a house on the streets off Grange Road.",
+    "why_local": "We cover homes around Baldoyle Village and Moyclare Road, including the streets near Baldoyle Library.",
+    "local_copy": [
+      {
+        "h": "A home overlooking the estuary",
+        "p": "For an apartment with a large glazed frontage, identify any panels replaced since construction. Keep the supplier’s information on the frames and glass together."
+      },
+      {
+        "h": "Ventilation in a newer home",
+        "p": "Find the model label on the ventilation unit and the commissioning sheet from the builder. Keep vents and controls accessible for inspection."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Baldoyle Library",
+        "place": "The Mall",
+        "caption": "The library occupies the former village hall overlooking the coastal road.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602916378!6m8!1m7!1sjtlkYADZX0C0fovOUIkEXQ!2m2!1d53.39689733222529!2d-6.125625969828211!3f242!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Baldoyle Community Hall",
+        "place": "Main Street",
+        "caption": "The hall hosts local groups near the northern end of Baldoyle village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602930747!6m8!1m7!1sGdzLlL4XkVEYx2b1qz0jXw!2m2!1d53.39938528095191!2d-6.12787963216969!3f71!4f5!5f0.6020959604348411"
+      }
+    ]
+  },
+  "balbriggan": {
+    "name": "Balbriggan",
+    "eircode": "K32",
+    "areas": [
+      [
+        "Bridge Street",
+        53.6081,
+        -6.1822
+      ],
+      [
+        "Dublin Street",
+        53.6061,
+        -6.1819
+      ],
+      [
+        "Balbriggan Harbour",
+        53.61288,
+        -6.17867
+      ],
+      [
+        "Bremore",
+        53.61479,
+        -6.19804
+      ]
+    ],
+    "hero_lead": "Book a Balbriggan BER for a house near Bremore, a rental along Dublin Street or an apartment close to the harbour and railway station.",
+    "why_local": "We cover homes around Bridge Street and Dublin Street, including the streets near Balbriggan Lighthouse.",
+    "local_copy": [
+      {
+        "h": "A townhouse near the harbour",
+        "p": "If the house has a narrow return or a room above a lane, arrange access to the back of the property. The survey covers the shape of the entire dwelling."
+      },
+      {
+        "h": "A newer home in Bremore",
+        "p": "If you installed solar panels after moving in, gather the installer’s handover sheet. The assessor needs the system capacity rather than the amount credited on an electricity bill."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Balbriggan Lighthouse",
+        "place": "Balbriggan Harbour",
+        "caption": "The white lighthouse marks the harbour entrance beside the town beach.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602944937!6m8!1m7!1sOUDcZ94uHX5inUEA7I-W4w!2m2!1d53.61282428186198!2d-6.178245613731692!3f283!4f5!5f0.6020959604348411"
+      },
+      {
+        "name": "Bremore Castle",
+        "place": "Bremore",
+        "caption": "The restored tower house lies north of the town centre near the coastal park.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797602959353!6m8!1m7!1s2ajCkRotX1-7448wHGi3JQ!2m2!1d53.61475931782574!2d-6.198078228589992!3f36!4f5!5f0.6020959604348411"
+      }
+    ]
   }
 }

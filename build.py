@@ -2,7 +2,7 @@
 """Build county landing pages and Vercel domain routing.
 
 Usage: pip install jinja2 && python3 build.py
-Reads data/<county>.json + domains.json, writes <county>/index.html, home/index.html and vercel.json.
+Reads service, county, district and zone profiles plus domains.json.
 """
 import datetime
 import json
@@ -120,6 +120,8 @@ def district_pages(county, districts, zones):
             code = f"D{num.zfill(2)}"
         else:
             name, code = d["name"], d["eircode"]
+        codes = [code, *d.get("additional_eircodes", [])]
+        coverage = " and ".join(codes)
         names = [a[0] for a in areas]
         listed = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]
         lat = sum(a[1] for a in areas) / len(areas)
@@ -137,7 +139,7 @@ def district_pages(county, districts, zones):
             "hero_lead": f"Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in {name}, including {listed}, and get your BER Certificate within 48 hours.",
             "travel_tick": f"No travel charges in {name}",
             "areas_intro": f"Our assessors cover every street in {name}, including {listed}, with appointments usually available within 2-3 working days.",
-            "eircodes": [[code, name]],
+            "eircodes": [[key, name] for key in codes],
             "pricing_note": f"No travel or parking charges anywhere in {name}.",
             "cost_answer": f"A BER Cert in {name} typically costs from €{county['prices']['apartment']} for an apartment and €{county['prices']['house']}-€{county['prices']['large']} for a house, depending on size and type. There are no travel or parking charges in {name}.",
             "towns_heading": f"{name} Areas We Cover",
@@ -147,14 +149,14 @@ def district_pages(county, districts, zones):
         })
         if slug in zones:
             c.update({
-                "title": f"BER Cert {name} | Local SEAI BER Assessors in {code}",
+                "title": f"BER Cert {name} | Local SEAI BER Assessors in {coverage}",
                 "meta_description": d["hero_lead"],
                 "og_description": d["hero_lead"],
                 "hero_lead": d["hero_lead"],
                 "why_local": d["why_local"],
                 "local_copy": d["local_copy"],
                 "landmarks": d["landmarks"],
-                "areas_intro": f"Select a location to explore our {code} coverage. Use your full Eircode when requesting a quote.",
+                "areas_intro": f"Select a location to explore our {coverage} coverage. Use your full Eircode when requesting a quote.",
                 "area_plural": "local areas", "area_article": "an area",
                 "a_or_an": "an" if name[0] in "AEIOU" else "a",
                 "zoom": 16 if "num" not in d else 13,
@@ -167,12 +169,23 @@ def district_pages(county, districts, zones):
 
 def main():
     domains_cfg = json.loads((ROOT / "domains.json").read_text())["counties"]
-    counties = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "data").glob("*.json"))}
-    pages = dict(counties)
-    for p in sorted((ROOT / "data" / "districts").glob("*.json")):
-        profile = ROOT / "data" / "zones" / p.name
-        zones = json.loads(profile.read_text()) if profile.exists() else {}
-        pages.update(district_pages(counties[p.stem], json.loads(p.read_text()), zones))
+    service = json.loads((ROOT / "service.json").read_text())
+    data = ROOT / "data"
+    counties = {p.stem: {**service, **json.loads(p.read_text())}
+                for p in sorted(data.glob("*.json"))}
+    pages = {slug: c for slug, c in counties.items() if not c.get("zones_only")}
+    for slug, county in counties.items():
+        districts = data / "districts" / f"{slug}.json"
+        zones = data / "zones" / f"{slug}.json"
+        local_pages = district_pages(
+            county,
+            json.loads(districts.read_text()) if districts.exists() else [],
+            json.loads(zones.read_text()) if zones.exists() else {},
+        )
+        duplicates = pages.keys() & local_pages.keys()
+        if duplicates:
+            raise SystemExit(f"Duplicate page slugs: {duplicates}")
+        pages.update(local_pages)
 
     def canonical_for(slug):
         # Without a listed domain, "/" = root of whichever domain serves the page.
@@ -213,10 +226,14 @@ def main():
 
     # Vercel: each domain serves its page folder at "/".
     rewrites = []
+    host_map = {}
     for slug, hosts in domains_cfg.items():
         if slug not in pages:
             raise SystemExit(f"domains.json maps to '{slug}' but no such page exists")
         for host in hosts:
+            if host in host_map:
+                raise SystemExit(f"{host} already maps to {host_map[host]}")
+            host_map[host] = slug
             rewrites.append({"source": "/", "has": [{"type": "host", "value": host}], "destination": f"/{slug}/"})
     # Any other domain containing the page name opens it, e.g. bercertdublin10.ie -> /dublin-10/.
     # Longest keys first so "dublin10" wins over "dublin1" and "dublin".
@@ -230,7 +247,6 @@ def main():
     print("wrote vercel.json with", len(rewrites) - 1, "host rewrites")
 
     # Fallback home page (preview URLs / unmapped domains).
-    host_map = {h: s for s, hs in domains_cfg.items() for h in hs}
     links = "\n".join(f'      <li><a href="/{s}/">BER Cert {c["name"]}</a></li>' for s, c in pages.items())
     # Must not live at /index.html: Vercel serves files before rewrites, which would block the host rewrites for "/".
     (ROOT / "home").mkdir(exist_ok=True)
