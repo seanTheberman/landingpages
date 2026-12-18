@@ -315,6 +315,8 @@ def main():
 <html lang="en-IE"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BER Cert Ireland | {BRAND}</title><meta name="robots" content="noindex">
 <script>(function(){{var m={json.dumps(host_map)};var k={json.dumps(keys)};var h=location.hostname.toLowerCase().replace(/-/g,"");var s=m[location.hostname.toLowerCase()];for(var i=0;!s&&i<k.length;i++)if(h.indexOf(k[i][0])>-1)s=k[i][1];if(s)location.replace("/"+s+"/");}})();</script>
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/favicon-32.png">
+<link rel="apple-touch-icon" href="/assets/apple-touch-icon.png">
 <link rel="stylesheet" href="/assets/styles.css"></head>
 <body><main class="section"><div class="container"><div class="section-head"><h1>BER Cert by Area</h1></div>
 <ul class="counties">
