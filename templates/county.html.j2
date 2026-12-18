@@ -93,7 +93,7 @@
       </div>
 
       <div class="quote-card" id="quote">
-        <div class="price-tag">From est. <b>€{{ c.prices.apartment }}</b></div>
+        <div class="price-tag">From <b>~€{{ c.prices.apartment }}</b> est.</div>
         <form id="quoteForm" novalidate>
           <h2 class="form-h">Get your {{ c.name }} BER quote</h2>
           <p class="sub">Compare quotes from local SEAI assessors · Free, no obligation</p>
@@ -145,7 +145,7 @@
     {% if c.landmarks %}<div><b>{{ c.eircodes|map(attribute=0)|join(' / ') }}</b><span>{{ c.name }} Eircode area{% if c.eircodes|length > 1 %}s{% endif %}</span></div>
     <div><b>7 days</b><span>Monday to Sunday</span></div>
     <div><b>est. 48 hrs</b><span>Typical cert turnaround</span></div>
-    <div><b>est. €{{ c.prices.apartment }}</b><span>Estimated starting price for apartments</span></div>
+    <div><b>~€{{ c.prices.apartment }}</b><span>Estimated starting price for apartments</span></div>
     {%- else %}<div><b>{{ c.stats.completed }}</b><span>BERs completed in {{ c.stats_scope }}</span></div>
     <div><b>est. 48 hrs</b><span>Average cert turnaround</span></div>
     <div><b>{{ c.stats.areas }}</b><span>{{ c.name }} {{ c.area_plural }} covered</span></div>
@@ -241,25 +241,28 @@
     <div class="section-head">
       <span class="eyebrow">Transparent pricing</span>
       <h2>BER Cert Prices in {{ c.name }}</h2>
-      <p>Estimated prices including VAT and SEAI publication. {{ c.pricing_note }} Final price is confirmed before booking.</p>
+      <p><strong>All prices are estimates</strong> including VAT and SEAI publication — every home is different, so your exact price is always confirmed with you before booking. No surprises, no hidden fees. {{ c.pricing_note }}</p>
     </div>
     <div class="pricing">
       <div class="plan">
         <h3>Apartment</h3>
-        <div class="amt"><small>est.</small> €{{ c.prices.apartment }} <small>incl. VAT</small></div>
+        <div class="amt">~€{{ c.prices.apartment }} <small>incl. VAT</small></div>
+        <p class="est-note">Estimate only — final price confirmed before booking</p>
         <ul><li>Apartments &amp; duplexes</li><li>BER Cert + Advisory Report</li><li>Published on SEAI register</li><li>Est. 48-hour turnaround</li></ul>
         <a href="#quote" class="btn btn-ghost">Book Now</a>
       </div>
       <div class="plan featured">
         <span class="badge">MOST POPULAR</span>
         <h3>House (up to 3 bed)</h3>
-        <div class="amt"><small>est.</small> €{{ c.prices.house }} <small>incl. VAT</small></div>
+        <div class="amt">~€{{ c.prices.house }} <small>incl. VAT</small></div>
+        <p class="est-note">Estimate only — final price confirmed before booking</p>
         <ul><li>Terraced, semi-d &amp; bungalows</li><li>BER Cert + Advisory Report</li><li>Published on SEAI register</li><li>Est. 48-hour turnaround</li></ul>
         <a href="#quote" class="btn btn-primary">Book Now</a>
       </div>
       <div class="plan">
         <h3>Large House (4+ bed)</h3>
-        <div class="amt"><small>est.</small> €{{ c.prices.large }} <small>incl. VAT</small></div>
+        <div class="amt">~€{{ c.prices.large }} <small>incl. VAT</small></div>
+        <p class="est-note">Estimate only — final price confirmed before booking</p>
         <ul><li>{{ c.large_house_desc }}</li><li>BER Cert + Advisory Report</li><li>Published on SEAI register</li><li>Commercial BER on request</li></ul>
         <a href="#quote" class="btn btn-ghost">Book Now</a>
       </div>

@@ -125,6 +125,7 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 .plan h3{font-size:1.15rem}
 .plan .amt{font-size:2.8rem;font-weight:800;margin:.6rem 0}
 .plan .amt small{font-size:1rem;color:var(--muted);font-weight:600}
+.est-note{display:inline-block;font-size:.78rem;font-weight:700;color:#8a5a00;background:#fdf3d7;border:1px dashed #d9b44a;border-radius:8px;padding:.35rem .7rem;margin:0 0 .6rem}
 .plan ul{list-style:none;margin:1.2rem 0 1.6rem}
 .plan li{padding:.4rem 0;color:var(--muted);font-size:.94rem;border-bottom:1px dashed var(--line)}
 .plan .btn{width:100%;justify-content:center}
