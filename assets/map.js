@@ -3,9 +3,22 @@
   var area = "";
   function pickTown(name){ area = name; }
 
-  var map, mapReady = false;
+  var map, mapReady = false, leafletLoading = false;
   function initMap(){
-    if (mapReady) return; mapReady = true;
+    if (mapReady) return;
+    if (!window.L){
+      if (!leafletLoading){
+        leafletLoading = true;
+        var sc = document.createElement("script");
+        sc.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js";
+        sc.integrity = "sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=";
+        sc.crossOrigin = "";
+        sc.onload = initMap;
+        document.head.appendChild(sc);
+      }
+      return;
+    }
+    mapReady = true;
     map = L.map("map", {scrollWheelZoom:false}).setView(P.center, P.zoom || 9);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom:18

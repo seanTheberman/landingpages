@@ -390,7 +390,6 @@
   <a href="https://wa.me/{{ whatsapp }}?text={{ ('Hi, I need a BER Cert in ' ~ c.name)|urlencode }}" class="btn btn-whatsapp" target="_blank" rel="noopener">{{ icon("whatsapp") }} WhatsApp</a>
 </div>
 
-<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
 {% if c.boundary_slug %}<script src="/{{ c.boundary_slug }}/boundary.js" defer></script>{% endif %}
 <script>window.PAGE = {{ page_js|safe }};</script>
 <script src="/assets/map.js" defer></script>
