@@ -3,10 +3,21 @@
   var area = "";
   function pickTown(name){ area = name; }
 
-  var map = L.map("map", {scrollWheelZoom:false}).setView(P.center, P.zoom || 9);
+  var map, mapReady = false;
+  function initMap(){
+    if (mapReady) return; mapReady = true;
+    map = L.map("map", {scrollWheelZoom:false}).setView(P.center, P.zoom || 9);
   L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
     attribution:'&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors', maxZoom:18
   }).addTo(map);
+    buildMap();
+  }
+  if ("IntersectionObserver" in window){
+    new IntersectionObserver(function(entries, obs){
+      if (entries[0].isIntersecting){ obs.disconnect(); initMap(); }
+    }, {rootMargin: "300px"}).observe(document.getElementById("map"));
+  } else { initMap(); }
+  function buildMap(){
   if (window.COUNTY_BOUNDARY){
     var b = L.geoJSON(window.COUNTY_BOUNDARY, {style:{color:"#0b8a4a",weight:2.5,fillColor:"#0b8a4a",fillOpacity:.12}}).addTo(map);
     if (!P.fitTowns) map.fitBounds(b.getBounds(), {padding:[20,20]});
@@ -21,17 +32,18 @@
     btn.type = "button"; btn.textContent = name;
     btn.onclick = function(){
       document.querySelectorAll(".town-list button").forEach(function(x){ x.classList.remove("active"); });
-      btn.classList.add("active"); map.flyTo([lat,lng], P.focusZoom || 12, {duration:.8}); m.openPopup(); pickTown(name);
+      btn.classList.add("active"); initMap(); map.flyTo([lat,lng], P.focusZoom || 12, {duration:.8}); m.openPopup(); pickTown(name);
     };
     list.appendChild(btn);
   });
   if (P.fitTowns && (P.mapTowns || []).length > 1){
-    map.fitBounds(P.mapTowns.map(function(t){ return [t[1], t[2]]; }), {padding:[40,40], maxZoom:P.zoom});
+    map.fitBounds(P.mapTowns.map(function(t){ return [t[1], t[2]]; }), {padding:[6,6], maxZoom:P.zoom});
   }
 
   document.querySelectorAll("[data-town]").forEach(function(a){
     a.addEventListener("click", function(){ pickTown(a.getAttribute("data-town")); });
   });
+  }
 
   document.getElementById("quoteForm").addEventListener("submit", function(e){
     e.preventDefault();
