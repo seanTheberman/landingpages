@@ -26,8 +26,8 @@
 <meta property="og:title" content="BER Cert {{ c.name }} | Local SEAI BER Assessors from €{{ c.prices.apartment }}">
 <meta property="og:description" content="{{ c.og_description }}">
 <meta property="og:url" content="{{ canonical }}">
-<meta property="og:image" content="{{ canonical }}og-ber-{{ c.slug }}.jpg">
-<meta name="twitter:card" content="summary_large_image">
+{% if not c.landmarks %}<meta property="og:image" content="{{ canonical }}og-ber-{{ c.slug }}.jpg">
+<meta name="twitter:card" content="summary_large_image">{% endif %}
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -76,7 +76,8 @@
           <a href="tel:{{ c.phone_tel }}" class="btn btn-ghost">{{ icon("phone") }} {{ c.phone_display }}</a>
         </div>
         <div class="trust">
-          <span><span class="stars">★★★★★</span> <b>{{ c.stats.rating }}/5</b> from {{ c.stats.reviews }} {{ c.name }} reviews</span>
+          {% if c.reviews %}<span><span class="stars">★★★★★</span> <b>{{ c.stats.rating }}/5</b> from {{ c.stats.reviews }} {{ c.name }} reviews</span>
+          {%- else %}<a href="#landmarks">{{ icon("pin") }} Explore {{ c.name }}</a>{% endif %}
           <span>{{ icon("shield") }} Fully insured</span>
         </div>
       </div>
@@ -131,10 +132,14 @@
 
 <section class="stats" aria-label="Key figures">
   <div class="container">
-    <div><b>{{ c.stats.completed }}</b><span>BERs completed in {{ c.stats_scope }}</span></div>
+    {% if c.landmarks %}<div><b>{{ c.eircodes[0][0] }}</b><span>{{ c.name }} Eircode area</span></div>
+    <div><b>7 days</b><span>Monday to Sunday</span></div>
+    <div><b>48 hrs</b><span>Typical cert turnaround</span></div>
+    <div><b>€{{ c.prices.apartment }}</b><span>Starting price for apartments</span></div>
+    {%- else %}<div><b>{{ c.stats.completed }}</b><span>BERs completed in {{ c.stats_scope }}</span></div>
     <div><b>48 hrs</b><span>Average cert turnaround</span></div>
     <div><b>{{ c.stats.areas }}</b><span>{{ c.name }} {{ c.area_plural }} covered</span></div>
-    <div><b>{{ c.stats.rating }}★</b><span>Average customer rating</span></div>
+    <div><b>{{ c.stats.rating }}★</b><span>Average customer rating</span></div>{% endif %}
   </div>
 </section>
 
@@ -157,6 +162,30 @@
         </div>
       </aside>
     </div>
+    {%- if c.landmarks %}
+    <section id="landmarks" aria-labelledby="landmark-title">
+      <div class="section-head">
+        <span class="eyebrow">Local landmarks</span>
+        <h2 id="landmark-title">Explore {{ c.name }}</h2>
+        <p>Drag a photo to look around in Google Street View.</p>
+      </div>
+      <div class="landmark-grid">
+        {%- for item in c.landmarks %}
+        <article class="landmark">
+          <iframe src="{{ item.embed }}" title="Google Street View of {{ item.name }}, {{ c.name }}"
+                  loading="lazy" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe>
+          <div>
+            <span>{{ icon("pin") }} {{ item.place }}</span>
+            <h3>{{ item.name }}</h3>
+            <p>{{ item.caption }}</p>
+            <a href="https://www.google.com/maps/search/?api=1&amp;query={{ (item.name ~ ', ' ~ item.place ~ ', ' ~ c.name ~ ', Ireland')|urlencode }}"
+               target="_blank" rel="noopener" aria-label="Open {{ item.name }} in Google Maps">Open in Google Maps ↗</a>
+          </div>
+        </article>
+        {%- endfor %}
+      </div>
+    </section>
+    {%- endif %}
   </div>
 </section>
 
@@ -255,6 +284,7 @@
   </div>
 </section>
 
+{% if c.reviews -%}
 <section class="section">
   <div class="container">
     <div class="section-head">
@@ -268,7 +298,8 @@
   </div>
 </section>
 
-<section class="section bg-soft" id="faq">
+{% endif -%}
+<section class="section{% if c.reviews %} bg-soft{% endif %}" id="faq">
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">FAQ</span>
@@ -295,6 +326,7 @@
   </div>
 </section>
 
+{% if not c.landmarks -%}
 <section class="section">
   <div class="container">
     <div class="section-head">
@@ -314,6 +346,7 @@
   </div>
 </section>
 
+{% endif -%}
 <section class="container">
   <div class="cta-band">
     <div>
@@ -330,10 +363,11 @@
     <div class="cols">
       <div>
         <a href="/" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">BER</span>{{ c.name }}</a>
-        <p>SEAI-registered BER assessments for homes and businesses in {{ c.name }} and across Ireland.</p>
+        <p>SEAI-registered BER assessments for homes and businesses in {{ c.name }}{% if not c.landmarks %} and across Ireland{% endif %}.</p>
       </div>
       <div><h4>{{ c.name }} areas</h4>{% for t in c.footer_areas %}<a href="#quote" data-town="{{ t }}">{{ t }}</a>{% endfor %}</div>
-      <div><h4>{{ c.nearby_heading }}</h4>{% for n in c.nearby %}{% if county_url(n) %}<a href="{{ county_url(n) }}">{{ n }}</a>{% else %}<span class="soon">{{ n }}</span>{% endif %}{% endfor %}</div>
+      {% if c.landmarks %}<div><h4>Explore {{ c.name }}</h4><a href="#areas">Coverage map</a><a href="#landmarks">Local landmarks</a><a href="#pricing">BER prices</a><a href="#faq">FAQs</a></div>
+      {%- else %}<div><h4>{{ c.nearby_heading }}</h4>{% for n in c.nearby %}{% if county_url(n) %}<a href="{{ county_url(n) }}">{{ n }}</a>{% else %}<span class="soon">{{ n }}</span>{% endif %}{% endfor %}</div>{% endif %}
       <div><h4>Contact</h4><a href="tel:{{ c.phone_tel }}">{{ c.phone_display }}</a><a href="mailto:{{ c.email }}">{{ c.email }}</a><a href="#quote">Get a quote</a></div>
     </div>
     <div class="copy">© {{ year }} {{ brand }}. All BER assessments carried out by SEAI-registered assessors.</div>
@@ -346,7 +380,7 @@
 </div>
 
 <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
-<script src="/{{ c.boundary_slug }}/boundary.js"></script>
+{% if c.boundary_slug %}<script src="/{{ c.boundary_slug }}/boundary.js"></script>{% endif %}
 <script>window.PAGE = {{ page_js|safe }};</script>
 <script src="/assets/map.js"></script>
 </body>

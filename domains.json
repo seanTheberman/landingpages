@@ -1,6 +1,14 @@
 {
   "_help": "Domains containing a county name (e.g. bercertdublin10.ie) route to that county automatically. List a domain here only if its name does not contain the county, or to set the canonical domain (first entry). Run `python3 build.py` after editing.",
   "counties": {
+    "artane": ["www.bercertartane.ie", "bercertartane.ie"],
+    "adamstown": ["www.bercertadamstown.ie", "bercertadamstown.ie"],
+    "dublin-10": ["www.bercertdublin10.ie", "bercertdublin10.ie"],
+    "dublin-11": ["www.bercertdublin11.ie", "bercertdublin11.ie"],
+    "dublin-12": ["www.bercertdublin12.ie", "bercertdublin12.ie"],
+    "dublin-13": ["www.bercertdublin13.ie", "bercertdublin13.ie"],
+    "dublin-14": ["www.bercertdublin14.ie", "bercertdublin14.ie"],
+    "dublin-16": ["www.bercertdublin16.ie", "bercertdublin16.ie"],
     "dublin": [],
     "cavan": []
   }

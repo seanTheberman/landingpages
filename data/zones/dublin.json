@@ -1,0 +1,284 @@
+{
+  "artane": {
+    "name": "Artane",
+    "eircode": "D05",
+    "areas": [
+      [
+        "Kilmore Road",
+        53.38485,
+        -6.21648
+      ],
+      [
+        "Ardlea Road",
+        53.3865,
+        -6.2104
+      ],
+      [
+        "Artane Castle",
+        53.3836,
+        -6.215
+      ],
+      [
+        "Malahide Road",
+        53.382,
+        -6.2059
+      ],
+      [
+        "St David’s Grove",
+        53.3827,
+        -6.2171
+      ]
+    ],
+    "hero_lead": "Selling a house off the Malahide Road or letting an apartment near Artane Castle? Book an SEAI-registered BER assessor in Artane for your sale, rental or grant application.",
+    "why_local": "We cover the streets around Artane Castle, from Kilmore Road to the houses along Ardlea Road and the avenues off the Malahide Road.",
+    "local_copy": [
+      {
+        "h": "Extensions on Ardlea Road",
+        "p": "If the kitchen extends beyond the original back wall, the assessor will look at the extension separately. Keep the plans and any insulation specifications handy, especially if the new roof is flat and the insulation is hidden."
+      },
+      {
+        "h": "Preparing an Artane semi-detached house",
+        "p": "Clear the space beneath your attic hatch before the visit. If you have upgraded the windows or insulated the walls, find the installer’s paperwork so the assessor can check the materials used."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Artane School of Music",
+        "place": "St David’s Grove",
+        "caption": "The home of the Artane Band, known for its performances on big match days.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601757688!6m8!1m7!1sV9DfpXFPhBeaCVHpV0-pdw!2m2!1d53.3826871265487!2d-6.217142787255871!3f42!4f6!5f0.7043908977330529"
+      },
+      {
+        "name": "Artaine Castle Shopping Centre",
+        "place": "Kilmore Road",
+        "caption": "The shopping centre sits behind the Kilmore Road shops, close to the post office.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601756349!6m8!1m7!1sJqWgV_xiFBLl8y1IgKas6w!2m2!1d53.38357370716561!2d-6.215826677521648!3f119!4f5!5f0.9953462956304107"
+      }
+    ]
+  },
+  "adamstown": {
+    "name": "Adamstown",
+    "eircode": "K78",
+    "areas": [
+      [
+        "The Crossings",
+        53.33676,
+        -6.46846
+      ],
+      [
+        "Adamstown Boulevard",
+        53.3408,
+        -6.4695
+      ],
+      [
+        "Adamstown Station",
+        53.33607,
+        -6.46921
+      ],
+      [
+        "Airlie Park",
+        53.34295,
+        -6.46813
+      ],
+      [
+        "Airlie View",
+        53.34225,
+        -6.4678
+      ]
+    ],
+    "hero_lead": "From apartments beside The Crossings to family homes along Adamstown Boulevard, get a local BER assessment in Adamstown for a sale, a new tenancy or an SEAI grant.",
+    "why_local": "When you book near Adamstown Station, tell us the block name and entrance as well as the Eircode. Several apartment buildings share the same approach from Station Road.",
+    "local_copy": [
+      {
+        "h": "Apartments near Adamstown Station",
+        "p": "Check whether your heating and hot water come from equipment inside the apartment or from a shared plant room. If the plant is shared, ask the managing agent for the system details before the survey."
+      },
+      {
+        "h": "Newer homes around Airlie Park",
+        "p": "Still have the handover pack from your builder? Look for the ventilation commissioning sheet, heating specifications and airtightness test result. Those documents can help the assessor confirm features that are difficult to inspect."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Airlie Park",
+        "place": "Adamstown Boulevard",
+        "caption": "The paths along the boulevard lead into the park and its playing fields.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601787795!6m8!1m7!1s0s23XJEfRlBF06aG9spanQ!2m2!1d53.34316662473377!2d-6.467368934233364!3f280!4f2!5f0.8608808467240854"
+      },
+      {
+        "name": "Adamstown Station",
+        "place": "Station Road",
+        "caption": "The station canopy marks the southern end of the town centre, beside The Crossings.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601627748!6m8!1m7!1sFYY-D1zZunjUke0vYzfB9g!2m2!1d53.33632816934255!2d-6.469108420414996!3f187!4f3!5f0.6530859744825106"
+      }
+    ]
+  },
+  "dublin-10": {
+    "hero_lead": "Need a BER Cert in Ballyfermot or Cherry Orchard? Book a Dublin 10 assessor for a sale, letting or SEAI grant, from the terraces around Le Fanu Road to homes in Drumfinn.",
+    "why_local": "Our Dublin 10 visits cover the roads around Ballyfermot Library, the streets beside Le Fanu Park and homes in Cherry Orchard.",
+    "local_copy": [
+      {
+        "h": "Mid-terrace or end of terrace in Ballyfermot?",
+        "p": "Tell us which one when you request a quote. A house at the end of a row has an extra outside wall. The assessor measures that wall and checks how it is insulated rather than assuming the same layout as the house next door."
+      },
+      {
+        "h": "Window and door upgrades in Cherry Orchard",
+        "p": "Keep the invoice for replacement glazing with any product labels or performance certificates. If you changed only the front windows, point out which rooms still have the original frames."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Le Fanu Park",
+        "place": "Le Fanu Road",
+        "caption": "Beyond the trees along Le Fanu Road are the park’s play areas and skate plaza.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601763537!6m8!1m7!1sZ8BLsF2jEDkEHyVvqWF5vg!2m2!1d53.33996916026556!2d-6.355724811709063!3f260!4f3!5f0.7043908977330529"
+      },
+      {
+        "name": "Ballyfermot Library",
+        "place": "Ballyfermot Road",
+        "caption": "Step inside the library for a look at the reading room beneath its long skylight.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601659103!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJREpuc3lmV1E.!2m2!1d53.34005280736491!2d-6.3522394470485!3f54!4f6!5f0.7301823886297167"
+      }
+    ]
+  },
+  "dublin-11": {
+    "hero_lead": "Selling a home in Finglas, letting a flat in Ballymun or planning insulation work in Glasnevin North? Request a Dublin 11 BER quote from an SEAI-registered assessor.",
+    "why_local": "We assess houses near Finglas Village and apartments along Ballymun’s Main Street. Tell us about shared entrances or access codes when arranging the visit.",
+    "local_copy": [
+      {
+        "h": "Finglas homes with upgraded walls",
+        "p": "For a home near Finglas Village with external insulation, a photograph of the finished render will not tell the assessor how thick the insulation is. Look for the installer’s certificate showing the material and thickness."
+      },
+      {
+        "h": "Apartments in Ballymun",
+        "p": "Let the assessor know which floor your apartment is on and whether it sits over a car park or a shop. Access to the meter cupboard and details of any communal heating system can save a second visit."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Glasnevin Cemetery",
+        "place": "Finglas Road",
+        "caption": "The visitor centre is the starting point for walks through Ireland’s national cemetery.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601749432!6m8!1m7!1ssMUxISiy84yhYA00DM3xOQ!2m2!1d53.37001609398561!2d-6.277596591861332!3f127!4f6!5f0.7043908977330529"
+      },
+      {
+        "name": "St Canice’s Church",
+        "place": "Finglas Village",
+        "caption": "The rounded stone walls and tall arched windows stand just off Main Street.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601670566!6m8!1m7!1sSYRIIFLxu6huxDnCK9flpA!2m2!1d53.38870193782363!2d-6.297488104100703!3f164!4f12!5f0.7043908977330529"
+      }
+    ]
+  },
+  "dublin-12": {
+    "hero_lead": "Book a Dublin 12 BER survey for a terrace in Crumlin, a semi-detached house in Walkinstown or an apartment in Drimnagh. Get your certificate for a sale, rental or grant application.",
+    "why_local": "Our Dublin 12 service covers homes around Crumlin Village, the Long Mile Road side of Drimnagh and the residential streets of Walkinstown and Perrystown.",
+    "local_copy": [
+      {
+        "h": "Kitchen extensions in Crumlin and Drimnagh",
+        "p": "A single-storey kitchen added to a terrace may have a different floor, roof and wall construction from the original rooms. Bring any drawings or dated invoices that show how the extension was built."
+      },
+      {
+        "h": "Converted garages in Walkinstown",
+        "p": "If a former garage is now a heated room, make sure the assessor can see it. Details of insulation under the new floor or behind the original garage opening are particularly useful."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Drimnagh Castle",
+        "place": "Long Mile Road",
+        "caption": "Look around the stone courtyard inside the walls of this moated medieval castle.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601625720!6m8!1m7!1sCAoSHENJQUJJaEJueEVVSUg5UXJVTjNVbXd6RzJnWVU.!2m2!1d53.32490288352799!2d-6.332874448770279!3f0!4f4!5f0.7043908977330529"
+      },
+      {
+        "name": "St Agnes’ Church",
+        "place": "Crumlin Village",
+        "caption": "The rose window above the entrance faces St Agnes Road in the village.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601676229!6m8!1m7!1sTR0H8ljkvcPo1hNyNnHVWg!2m2!1d53.3190419777241!2d-6.314999562297396!3f255!4f12!5f0.7043908977330529"
+      }
+    ]
+  },
+  "dublin-13": {
+    "hero_lead": "From the harbour in Howth to Sutton, Bayside and Baldoyle, book an SEAI-registered assessor for your Dublin 13 home. We also cover apartments in Clongriffin and houses in Donaghmede.",
+    "why_local": "We cover the Howth peninsula as well as the estates around Bayside and Baldoyle. For a Clongriffin apartment, include the block and unit number when arranging access.",
+    "local_copy": [
+      {
+        "h": "Glazing on the Howth peninsula",
+        "p": "If your Howth or Sutton home has a glazed extension or large windows overlooking the coast, have the glazing specifications ready. The assessor records the size and orientation of the windows as well as the type of glass."
+      },
+      {
+        "h": "Duplexes and apartments in Clongriffin",
+        "p": "A duplex with a roof above it can lose heat differently from a mid-floor flat. Arrange access to any private attic and ask the managing agent about insulation in shared parts of the building."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Howth Harbour",
+        "place": "West Pier, Howth",
+        "caption": "Fishing boats line the working pier, with the village rising across the harbour.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601755280!6m8!1m7!1sh8dnUI3t-37hLM73cDa1Vw!2m2!1d53.39086082891738!2d-6.071013368592218!3f110!4f3!5f0.6530859744825106"
+      },
+      {
+        "name": "St Mary’s Abbey",
+        "place": "Abbey Street, Howth",
+        "caption": "The ruins sit above the waterfront, with views across the harbour through the churchyard.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601637100!6m8!1m7!1sCAoSF0NJSE0wb2dLRUlDQWdJRDR2YW1aMVFF!2m2!1d53.38747651153935!2d-6.065902439244914!3f0!4f4!5f0.7043908977330529"
+      }
+    ]
+  },
+  "dublin-14": {
+    "hero_lead": "Arrange a Dublin 14 BER visit for an apartment near Dundrum Luas, a house in Churchtown or a home in the D14 part of Rathfarnham. Get a quote for selling, renting or applying for a grant.",
+    "why_local": "We cover Dundrum village, Churchtown, Windy Arbour and Goatstown. For addresses around Rathfarnham village, your full Eircode identifies the right property.",
+    "local_copy": [
+      {
+        "h": "Apartments around Dundrum Luas",
+        "p": "Ask the managing agent how to access the electricity meters if they are outside your apartment. Have the unit number, entry instructions and details of any central hot water system ready for the visit."
+      },
+      {
+        "h": "Renovating a Churchtown semi-detached house",
+        "p": "If you are planning to insulate the walls or replace the heating, check the timing of your grant assessment before work starts. A pre-works BER can document the original house before the changes are covered up."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "William Dargan Bridge",
+        "place": "Dundrum",
+        "caption": "The cable-stayed bridge carries the Luas Green Line above the road into Dundrum.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601688452!6m8!1m7!1sQz1oNU3x1wjSBUArsMkI2w!2m2!1d53.29353043244351!2d-6.24722449772332!3f82!4f12!5f0.6020959604348411"
+      },
+      {
+        "name": "Rathfarnham Castle",
+        "place": "Rathfarnham Road",
+        "caption": "The steps at the entrance lead into a former fortified house set in parkland.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601694342!6m8!1m7!1sO8BAn9ZLXnkJOdHpbkm-Mg!2m2!1d53.29821039263989!2d-6.283470026704786!3f224!4f12!5f0.4503697871800548"
+      }
+    ]
+  },
+  "dublin-16": {
+    "hero_lead": "Get a Dublin 16 BER Cert for a house near Marlay Park, a bungalow in Knocklyon or a home in Ballinteer or Ballyboden. Book a local survey before selling, letting or completing grant works.",
+    "why_local": "We cover Ballinteer, Knocklyon, Ballyboden and the roads around Marlay Park. Use the property’s full Eircode for homes close to the postal district boundary.",
+    "local_copy": [
+      {
+        "h": "Attic conversions in Ballinteer",
+        "p": "An attic room may have several small access doors into the eaves. Clear a path to them so the assessor can check the roof insulation, and keep any drawings showing insulation behind sloping ceilings."
+      },
+      {
+        "h": "Heating upgrades in Knocklyon and Ballyboden",
+        "p": "For a new boiler or heat pump, gather the model number and commissioning documents. Show the assessor the hot water cylinder, heating controls and any separate thermostats for upstairs and downstairs."
+      }
+    ],
+    "landmarks": [
+      {
+        "name": "Marlay Park",
+        "place": "Grange Road",
+        "caption": "Woodland paths follow the water through the park, a short walk from the open lawns.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601652000!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQ1QxS1czWUE.!2m2!1d53.2752925685933!2d-6.270088746113236!3f0!4f4!5f0.7043908977330529"
+      },
+      {
+        "name": "Pearse Museum",
+        "place": "St Enda’s Park",
+        "caption": "The museum occupies the former school building among the gardens of St Enda’s Park.",
+        "embed": "https://www.google.com/maps/embed?pb=!4v1797601706283!6m8!1m7!1sCAoSFkNJSE0wb2dLRUlDQWdJQzQwdG1IRmc.!2m2!1d53.28306583660765!2d-6.28210428207184!3f322!4f12!5f0.5008010295517269"
+      }
+    ]
+  }
+}

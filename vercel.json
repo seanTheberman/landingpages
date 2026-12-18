@@ -7,6 +7,176 @@
       "has": [
         {
           "type": "host",
+          "value": "www.bercertartane.ie"
+        }
+      ],
+      "destination": "/artane/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertartane.ie"
+        }
+      ],
+      "destination": "/artane/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertadamstown.ie"
+        }
+      ],
+      "destination": "/adamstown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertadamstown.ie"
+        }
+      ],
+      "destination": "/adamstown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin10.ie"
+        }
+      ],
+      "destination": "/dublin-10/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin10.ie"
+        }
+      ],
+      "destination": "/dublin-10/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin11.ie"
+        }
+      ],
+      "destination": "/dublin-11/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin11.ie"
+        }
+      ],
+      "destination": "/dublin-11/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin12.ie"
+        }
+      ],
+      "destination": "/dublin-12/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin12.ie"
+        }
+      ],
+      "destination": "/dublin-12/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin13.ie"
+        }
+      ],
+      "destination": "/dublin-13/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin13.ie"
+        }
+      ],
+      "destination": "/dublin-13/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin14.ie"
+        }
+      ],
+      "destination": "/dublin-14/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin14.ie"
+        }
+      ],
+      "destination": "/dublin-14/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin16.ie"
+        }
+      ],
+      "destination": "/dublin-16/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": "bercertdublin16.ie"
+        }
+      ],
+      "destination": "/dublin-16/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*adamstown.*"
+        }
+      ],
+      "destination": "/adamstown/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
           "value": ".*dublin-?6w.*"
         }
       ],
@@ -231,6 +401,16 @@
         }
       ],
       "destination": "/dublin/"
+    },
+    {
+      "source": "/",
+      "has": [
+        {
+          "type": "host",
+          "value": ".*artane.*"
+        }
+      ],
+      "destination": "/artane/"
     },
     {
       "source": "/",

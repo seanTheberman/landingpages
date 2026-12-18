@@ -105,13 +105,21 @@ def schema_for(c, canonical, faqs, brand):
     return json.dumps({"@context": "https://schema.org", "@graph": graph}, ensure_ascii=False, indent=2)
 
 
-def district_pages(county, districts):
-    """Derive one page per postal district (e.g. Dublin 10) from the county page data."""
+def district_pages(county, districts, zones):
+    """Build both numbered districts and named neighbourhoods within the county."""
     pages = {}
     nums = [d["num"] for d in districts]
-    for i, d in enumerate(districts):
-        num, areas = d["num"], d["areas"]
-        name = f"{county['name']} {num}"
+    locations = {f"{county['slug']}-{d['num'].lower()}": d.copy() for d in districts}
+    for slug, zone in zones.items():
+        locations.setdefault(slug, {}).update(zone)
+    for i, (slug, d) in enumerate(locations.items()):
+        areas = d["areas"]
+        if "num" in d:
+            num = d["num"]
+            name = f"{county['name']} {num}"
+            code = f"D{num.zfill(2)}"
+        else:
+            name, code = d["name"], d["eircode"]
         names = [a[0] for a in areas]
         listed = ", ".join(names[:-1]) + " and " + names[-1] if len(names) > 1 else names[0]
         lat = sum(a[1] for a in areas) / len(areas)
@@ -119,7 +127,7 @@ def district_pages(county, districts):
         others = [f"{county['name']} {n}" for n in (nums[max(0, i - 3):i] + nums[i + 1:i + 4])]
         c = dict(county)
         c.update({
-            "slug": f"{county['slug']}-{num.lower()}", "name": name, "short": name, "county_label": name,
+            "slug": slug, "name": name, "short": name, "county_label": name,
             "province": county["county_label"], "geo_placename": name, "center": [lat, lng],
             "zoom": 13, "focus_zoom": 15, "fit_towns": True, "boundary_slug": county["slug"],
             "stats_scope": county["name"],
@@ -129,7 +137,7 @@ def district_pages(county, districts):
             "hero_lead": f"Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in {name}, including {listed}, and get your BER Certificate within 48 hours.",
             "travel_tick": f"No travel charges in {name}",
             "areas_intro": f"Our assessors cover every street in {name}, including {listed}, with appointments usually available within 2-3 working days.",
-            "eircodes": [[f"D{num.zfill(2) if num.isdigit() else num}", name]],
+            "eircodes": [[code, name]],
             "pricing_note": f"No travel or parking charges anywhere in {name}.",
             "cost_answer": f"A BER Cert in {name} typically costs from €{county['prices']['apartment']} for an apartment and €{county['prices']['house']}-€{county['prices']['large']} for a house, depending on size and type. There are no travel or parking charges in {name}.",
             "towns_heading": f"{name} Areas We Cover",
@@ -137,6 +145,22 @@ def district_pages(county, districts):
             "map_towns": areas, "all_towns": names, "footer_areas": names[:6],
             "nearby": others, "nearby_heading": f"Other {county['name']} areas",
         })
+        if slug in zones:
+            c.update({
+                "title": f"BER Cert {name} | Local SEAI BER Assessors in {code}",
+                "meta_description": d["hero_lead"],
+                "og_description": d["hero_lead"],
+                "hero_lead": d["hero_lead"],
+                "why_local": d["why_local"],
+                "local_copy": d["local_copy"],
+                "landmarks": d["landmarks"],
+                "areas_intro": f"Select a location to explore our {code} coverage. Use your full Eircode when requesting a quote.",
+                "area_plural": "local areas", "area_article": "an area",
+                "a_or_an": "an" if name[0] in "AEIOU" else "a",
+                "zoom": 16 if "num" not in d else 13,
+                "focus_zoom": 17 if "num" not in d else 15,
+                "nearby": [], "reviews": [], "boundary_slug": None,
+            })
         pages[c["slug"]] = c
     return pages
 
@@ -146,7 +170,9 @@ def main():
     counties = {p.stem: json.loads(p.read_text()) for p in sorted((ROOT / "data").glob("*.json"))}
     pages = dict(counties)
     for p in sorted((ROOT / "data" / "districts").glob("*.json")):
-        pages.update(district_pages(counties[p.stem], json.loads(p.read_text())))
+        profile = ROOT / "data" / "zones" / p.name
+        zones = json.loads(profile.read_text()) if profile.exists() else {}
+        pages.update(district_pages(counties[p.stem], json.loads(p.read_text()), zones))
 
     def canonical_for(slug):
         # Without a listed domain, "/" = root of whichever domain serves the page.
@@ -178,6 +204,8 @@ def main():
         html = tpl.render(c=c, canonical=canonical, brand=brand, year=year, faqs=faqs,
                           schema=schema_for(c, canonical, faqs, brand), page_js=page_js, whatsapp=WHATSAPP,
                           ICONS=ICONS, BANDS=BANDS, PROVINCES=PROVINCES, county_url=county_url)
+        if c.get("landmarks"):
+            html = "\n".join(line.rstrip() for line in html.splitlines())
         out = ROOT / slug / "index.html"
         out.parent.mkdir(exist_ok=True)
         out.write_text(html)
