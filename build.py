@@ -12,7 +12,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 ROOT = pathlib.Path(__file__).parent
 BRAND = "BER Ireland"
-WHATSAPP = "352818213131"
+WHATSAPP = "353818213131"
 LEAD_ENDPOINT = "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead"
 
 ICONS = {
