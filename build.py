@@ -54,11 +54,11 @@ def faqs_for(c):
         ("How long does a BER assessment take?", "The on-site survey takes 1-2 hours for most homes. Your BER Certificate and Advisory Report are published on the SEAI register, usually within an estimated 48 hours."),
         (f"Do I need a BER Cert to sell or rent my home in {n}?", "Yes. Under Irish law a BER is required when a property is advertised for sale or rent, and the rating must be shown in all advertisements."),
         ("How long is a BER Cert valid?", "A BER Certificate is valid for up to 10 years, provided there are no material changes to the property that would affect its energy performance."),
-        ("Do I need a BER for an SEAI grant?", f"Many SEAI home energy grants require a BER assessment before and/or after works. I can carry out pre- and post-works BERs anywhere in {n}."),
+        ("Do I need a BER for an SEAI grant?", f"Many SEAI home energy grants require a BER assessment before and/or after works. We can carry out pre- and post-works BERs anywhere in {n}."),
         (f"Who needs a BER Certificate in {n}?", f"Anyone selling or renting a home or commercial property in {label} needs a BER, as do owners of new builds before occupation, homeowners applying for many SEAI grants, and buyers securing a green mortgage."),
         ("What is the new A0-G BER scale?", "Since 24 May 2026, new BERs use a simplified 8-band scale from A0 to G instead of the previous 15 bands (A1-G). A0 is reserved for homes that use no fossil fuels. Existing A1-G certificates remain valid for up to 10 years."),
         (f"How can I improve my BER rating in {n}?", "The biggest gains usually come from attic and wall insulation, upgrading windows and doors, and replacing oil, gas or solid-fuel boilers with a heat pump. Your Advisory Report lists the most effective upgrades for your home."),
-        ("Can I book a BER assessment online?", f"Yes. Send your details through the quote form with your location in {n}, choose a date and time, and I will confirm your booking personally."),
+        ("Can I book a BER assessment online?", f"Yes. Send your details through the quote form with your location in {n}, choose a date and time, and we will confirm your booking."),
     ]
 
 
@@ -69,7 +69,7 @@ def schema_for(c, canonical, faqs, brand):
             "@type": "ProfessionalService",
             "@id": biz_id,
             "name": brand,
-            "description": f"SEAI-registered BER assessments for homes and businesses across {c['county_label']}, carried out personally by Sean O'Kane.",
+            "description": f"SEAI-registered BER assessments for homes and businesses across {c['county_label']}, carried out by Sean & the team of SEAI-registered assessors.",
             "url": canonical,
             "telephone": c["phone_tel"],
             "priceRange": c["price_range"],
@@ -133,30 +133,30 @@ def district_pages(county, districts, zones):
             "province": county["county_label"], "geo_placename": name, "center": [lat, lng],
             "zoom": 13, "focus_zoom": 15, "fit_towns": True, "boundary_slug": county["slug"],
             "stats_scope": county["name"],
-            "title": f"BER Cert {name} ({', '.join(names[:2])}) | SEAI BER Assessor from est. €{county['prices']['apartment']}",
-            "meta_description": f"Need a BER Cert in {name}? Book Sean O'Kane, your local SEAI-registered BER assessor in {listed}. Fast BER certs from est. €{county['prices']['apartment']}, open Monday to Sunday.",
-            "og_description": f"Book your BER assessment anywhere in {name} ({listed}) with Sean O'Kane, your local SEAI-registered assessor. Certs in an estimated 48 hours.",
-            "hero_lead": f"Selling, renting, applying for an SEAI grant or securing a green mortgage? I'm Sean O'Kane, a fully qualified, SEAI-registered BER assessor covering all of {name}, including {listed} - and I'll have your BER Certificate within an estimated 48 hours.",
+            "title": f"BER Cert {name} ({', '.join(names[:2])}) | SEAI BER Assessors from est. €{county['prices']['apartment']}",
+            "meta_description": f"Need a BER Cert in {name}? Book your local SEAI-registered BER assessor in {listed}. Fast BER certs from est. €{county['prices']['apartment']}, open Monday to Sunday.",
+            "og_description": f"Book your BER assessment anywhere in {name} ({listed}) with a local SEAI-registered assessor. Certs in an estimated 48 hours.",
+            "hero_lead": f"We carry out BER assessments for homes across {name}, including {listed}, with certificates typically published within an estimated 48 hours.",
             "travel_tick": f"No travel charges in {name}",
-            "areas_intro": f"I cover every street in {name}, including {listed}, with appointments usually available within 2-3 working days.",
+            "areas_intro": f"We cover every street in {name}, including {listed}, with appointments usually available within 2-3 working days.",
             "eircodes": [[key, name] for key in codes],
             "pricing_note": f"No travel or parking charges anywhere in {name}.",
             "cost_answer": f"A BER Cert in {name} typically costs from est. €{county['prices']['apartment']} for an apartment and est. €{county['prices']['house']}-€{county['prices']['large']} for a house, depending on size and type. Prices are estimates - the final price is confirmed before booking. There are no travel or parking charges in {name}.",
-            "towns_heading": f"{name} Areas I Cover",
+            "towns_heading": f"{name} Areas We Cover",
             "towns_intro": f"SEAI-registered BER assessments across all of {name}: {listed}.",
             "map_towns": areas, "all_towns": names, "footer_areas": names[:6],
             "nearby": others, "nearby_heading": f"Other {county['name']} areas",
         })
         if slug in zones:
             c.update({
-                "title": f"BER Cert {name} | Local SEAI BER Assessor in {coverage}",
+                "title": f"BER Cert {name} | Local SEAI BER Assessors in {coverage}",
                 "meta_description": d["hero_lead"],
                 "og_description": d["hero_lead"],
                 "hero_lead": d["hero_lead"],
                 "why_local": d["why_local"],
                 "local_copy": d["local_copy"],
                 "landmarks": d["landmarks"],
-                "areas_intro": f"Select a location to explore my {coverage} coverage. Use your full Eircode when sending me your details.",
+                "areas_intro": f"Select a location to explore our {coverage} coverage. Use your full Eircode when sending your details.",
                 "area_plural": "local areas", "area_article": "an area",
                 "a_or_an": "an" if name[0] in "AEIOU" else "a",
                 "zoom": 16 if "num" not in d else 13,
@@ -243,7 +243,7 @@ def main():
             eircodes = " and ".join(e[0] for e in c["eircodes"])
             (seo / "llms.txt").write_text(f"""# BER Cert {c['name']}
 
-> SEAI-registered BER (Building Energy Rating) assessments in {c['name']}, Ireland, carried out personally by Sean O'Kane. Certificates published on the SEAI national register, usually within an estimated 48 hours. Open Monday to Sunday.
+> SEAI-registered BER (Building Energy Rating) assessments in {c['name']}, Ireland, carried out by Sean & the team of SEAI-registered assessors. Certificates published on the SEAI national register, usually within an estimated 48 hours. Open Monday to Sunday.
 
 ## Contact
 - Phone: {c['phone_display']} ({c['phone_tel']})
@@ -263,7 +263,7 @@ def main():
 - A BER is legally required when selling or renting a property in Ireland.
 - BER certificates are valid for up to 10 years.
 - Since 24 May 2026, new BERs use the simplified A0-G 8-band scale.
-- Assessments are carried out personally by Sean O'Kane, a fully qualified, SEAI-registered BER assessor.
+- Assessments are carried out by Sean & the team of fully qualified, SEAI-registered BER assessors.
 
 ## Links
 - [BER Cert {c['name']}]({canonical}): book a local BER assessment online
