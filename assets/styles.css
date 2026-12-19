@@ -210,3 +210,23 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
 .btn-whatsapp{background:#25d366;color:#062e1f}
 .btn-whatsapp:hover{background:#1ebe5b}
 #eircode::placeholder{text-transform:none}
+
+/* Callback popup */
+.callback-popup{position:fixed;inset:0;z-index:9999;display:flex;align-items:flex-end;justify-content:center;padding:1rem;background:rgba(0,0,0,.45);animation:popupFade .3s ease}
+@media(min-width:640px){.callback-popup{align-items:center}}
+.callback-popup[hidden]{display:none}
+.popup-card{background:#fff;border-radius:16px;max-width:420px;width:100%;padding:1.75rem;position:relative;box-shadow:0 20px 60px rgba(0,0,0,.25);animation:popupUp .35s ease}
+@keyframes popupFade{from{opacity:0}to{opacity:1}}
+@keyframes popupUp{from{transform:translateY(24px);opacity:0}to{transform:translateY(0);opacity:1}}
+.popup-close{position:absolute;top:.6rem;right:.85rem;background:none;border:0;font-size:1.6rem;line-height:1;color:#888;cursor:pointer;padding:.25rem}
+.popup-close:hover{color:#222}
+.popup-head{display:flex;gap:.9rem;align-items:flex-start;margin-bottom:1.1rem}
+.popup-avatar{flex:none;width:46px;height:46px;border-radius:50%;background:#0b8a4a;color:#fff;display:grid;place-items:center;font-weight:800;font-size:1.25rem}
+.popup-head h2{font-size:1.15rem;margin:0 0 .3rem}
+.popup-head p{margin:0;font-size:.9rem;color:#555;line-height:1.45}
+.popup-error{display:none;color:#c00;font-size:.85rem;margin:.6rem 0 0}
+.popup-note{display:flex;align-items:center;gap:.35rem;font-size:.78rem;color:#777;margin:.75rem 0 0}
+.popup-note a{color:#0b8a4a}
+.popup-success{text-align:center;padding:1rem 0}
+.popup-success .big{margin-bottom:.5rem}
+.popup-success h3{margin:.25rem 0}

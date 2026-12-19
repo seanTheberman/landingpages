@@ -12,10 +12,10 @@
   ],
   "zoom": 10,
   "focus_zoom": 14,
-  "title": "BER Cert Dublin | SEAI-Registered BER Assessors from est. €150 | County Dublin",
+  "title": "BER Cert Dublin | SEAI-Registered BER Assessor from est. €150 | County Dublin",
   "meta_description": "Need a BER Cert in Dublin? Book a local SEAI-registered BER assessor in Dublin City, Rathmines, Clontarf, Swords, Lucan, Tallaght, Dún Laoghaire & all of Co. Dublin. Fast estimated 48-hour certs from est. €150.",
-  "og_description": "Book a BER assessment anywhere in County Dublin. SEAI-registered assessors, certs in an estimated 48 hours.",
-  "hero_lead": "Selling, renting or applying for an SEAI grant? Book a fully qualified, SEAI-registered BER assessor anywhere in Co. Dublin, from the city centre to Balbriggan and from Howth to Tallaght, and get your BER Certificate within an estimated 48 hours.",
+  "og_description": "Book a BER assessment anywhere in County Dublin. your local SEAI-registered assessor, certs in an estimated 48 hours.",
+  "hero_lead": "Selling, renting, applying for an SEAI grant or securing a green mortgage? I'm Sean O'Kane, a fully qualified, SEAI-registered BER assessor covering all of Co. Dublin, from the city centre to Balbriggan and from Howth to Tallaght - I'll have your BER Certificate within an estimated 48 hours.",
   "travel_tick": "No travel charges in Dublin",
   "stats": {
     "completed": "9,800+",
@@ -27,7 +27,7 @@
   "area_plural": "areas & suburbs",
   "area_article": "an area",
   "a_or_an": "a",
-  "areas_intro": "Our assessors cover every Dublin postcode and suburb across Dublin City, Fingal, South Dublin and Dún Laoghaire-Rathdown, with appointments usually available within 2-3 working days.",
+  "areas_intro": "I cover every Dublin postcode and suburb across Dublin City, Fingal, South Dublin and Dún Laoghaire-Rathdown, with appointments usually available within 2-3 working days.",
   "eircodes": [
     [
       "D01-D24",
@@ -76,7 +76,7 @@
   ],
   "pricing_note": "No travel or parking charges anywhere in County Dublin.",
   "large_house_desc": "Detached & period homes",
-  "why_local": "Dublin-based assessors who know the city's housing stock, from Georgian and Victorian red-bricks to modern apartments and new estates.",
+  "why_local": "I'm based in Dublin and know the city's housing stock, from Georgian and Victorian red-bricks to modern apartments and new estates.",
   "cost_answer": "A BER Cert in County Dublin typically costs from est. €150 for an apartment and est. €180-€220 for a house, depending on size and type. There are no travel or parking charges anywhere in Co. Dublin.",
   "local_copy": [
     {
@@ -85,11 +85,11 @@
     },
     {
       "h": "Selling or renting in Dublin",
-      "p": "Dublin has Ireland's busiest property and rental market, and every home listed on Daft.ie or MyHome.ie must display a valid BER. Landlords letting apartments in the IFSC, Smithfield or Sandyford, and homeowners selling in Clontarf, Castleknock or Dún Laoghaire, all need a BER before advertising. We can usually turn one around within an estimated 48 hours to keep your sale or letting on schedule."
+      "p": "Dublin has Ireland's busiest property and rental market, and every home listed on Daft.ie or MyHome.ie must display a valid BER. Landlords letting apartments in the IFSC, Smithfield or Sandyford, and homeowners selling in Clontarf, Castleknock or Dún Laoghaire, all need a BER before advertising. I can usually turn one around within an estimated 48 hours to keep your sale or letting on schedule."
     },
     {
       "h": "SEAI grants for Dublin homeowners",
-      "p": "Dublin homeowners can claim SEAI grants for attic, cavity and external wall insulation, heat pumps and solar PV, and the One Stop Shop scheme for deep retrofits. Many of these require a BER before and after the works. Our assessors carry out grant-compliant BERs and can advise on the upgrades most likely to move your home up the new A0-G scale."
+      "p": "Dublin homeowners can claim SEAI grants for attic, cavity and external wall insulation, heat pumps and solar PV, and the One Stop Shop scheme for deep retrofits. Many of these require a BER before and after the works. I carry out grant-compliant BERs and can advise on the upgrades most likely to move your home up the new A0-G scale."
     }
   ],
   "reviews": [
@@ -109,8 +109,8 @@
       "area": "Swords, Co. Dublin"
     }
   ],
-  "towns_heading": "Dublin Areas & Suburbs We Cover",
-  "towns_intro": "SEAI-registered BER assessors serving every Dublin postcode, suburb and town across north, south, east and west Dublin.",
+  "towns_heading": "Dublin Areas & Suburbs I Cover",
+  "towns_intro": "SEAI-registered BER assessments in every Dublin postcode, suburb and town across north, south, east and west Dublin.",
   "map_towns": [
     [
       "Dublin City Centre",

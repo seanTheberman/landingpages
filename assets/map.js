@@ -40,7 +40,7 @@
   (P.mapTowns || []).forEach(function(t){
     var name=t[0], lat=t[1], lng=t[2];
     var m = L.marker([lat,lng], {icon:icon, title:"BER Cert " + name}).addTo(map)
-      .bindPopup("<b>BER Cert " + name + "</b><br>SEAI-registered assessors available<br><a href=\"#quote\">Get a quote →</a>");
+      .bindPopup("<b>BER Cert " + name + "</b><br>Sean covers this area<br><a href=\"#quote\">Send your details →</a>");
     var btn = document.createElement("button");
     btn.type = "button"; btn.textContent = name;
     btn.onclick = function(){
@@ -78,6 +78,53 @@
     fetch(P.leadEndpoint, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(lead)})
       .then(function(r){ if(!r.ok) throw new Error(r.status); })
       .then(function(){ f.style.display = "none"; document.getElementById("formSuccess").style.display = "block"; })
+      .catch(function(){ err.style.display = "block"; btn.disabled = false; btn.innerHTML = label; });
+  });
+})();
+
+/* Callback popup: shows once after ~35s, re-shows at most every 7 days */
+(function(){
+  var P = window.PAGE || {};
+  var popup = document.getElementById("callbackPopup");
+  if (!popup) return;
+  var KEY = "seanCallbackPopupAt";
+  var last = +(localStorage.getItem(KEY) || 0);
+  if (Date.now() - last < 7 * 24 * 3600 * 1000) return;
+  var form = document.getElementById("popupForm");
+  var done = false;
+
+  function close(){ popup.hidden = true; localStorage.setItem(KEY, String(Date.now())); }
+  document.getElementById("popupClose").addEventListener("click", close);
+  popup.addEventListener("click", function(e){ if (e.target === popup) close(); });
+
+  setTimeout(function(){
+    if (done || popup.hidden === false) return;
+    if (document.getElementById("formSuccess") && document.getElementById("formSuccess").style.display === "block") return;
+    popup.hidden = false;
+  }, 35000);
+
+  form.addEventListener("submit", function(e){
+    e.preventDefault();
+    var phone = form.phone.value.trim();
+    var phoneOk = /^(\+353|0)\s?\d[\d\s-]{6,12}$/.test(phone);
+    form.phone.style.borderColor = phoneOk ? "" : "#ec1c24";
+    if (!phoneOk) return;
+    var btn = form.querySelector("button[type=submit]"), err = document.getElementById("popupError");
+    var label = btn.innerHTML;
+    btn.disabled = true; btn.textContent = "Sending..."; err.style.display = "none";
+    var lead = {
+      popup: true, page: P.countyName, phone: phone,
+      website: form.website.value, url: location.href
+    };
+    fetch(P.leadEndpoint, {method:"POST", headers:{"Content-Type":"application/json"}, body:JSON.stringify(lead)})
+      .then(function(r){ if(!r.ok) throw new Error(r.status); })
+      .then(function(){
+        done = true;
+        localStorage.setItem(KEY, String(Date.now()));
+        form.style.display = "none";
+        document.getElementById("popupSuccess").hidden = false;
+        setTimeout(close, 4000);
+      })
       .catch(function(){ err.style.display = "block"; btn.disabled = false; btn.innerHTML = label; });
   });
 })();

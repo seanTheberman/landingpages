@@ -1,6 +1,6 @@
 # BER Cert Dublin 18
 
-> SEAI-registered BER (Building Energy Rating) assessments in Dublin 18, Ireland. Certificates published on the SEAI national register, usually within an estimated 48 hours. Open Monday to Sunday.
+> SEAI-registered BER (Building Energy Rating) assessments in Dublin 18, Ireland, carried out personally by Sean O'Kane. Certificates published on the SEAI national register, usually within an estimated 48 hours. Open Monday to Sunday.
 
 ## Contact
 - Phone: 01 946 2180 (+35319462180)
@@ -20,7 +20,7 @@
 - A BER is legally required when selling or renting a property in Ireland.
 - BER certificates are valid for up to 10 years.
 - Since 24 May 2026, new BERs use the simplified A0-G 8-band scale.
-- Assessments are carried out by fully qualified, SEAI-registered assessors.
+- Assessments are carried out personally by Sean O'Kane, a fully qualified, SEAI-registered BER assessor.
 
 ## Links
 - [BER Cert Dublin 18](https://www.bercertdublin18.ie/): book a local BER assessment online

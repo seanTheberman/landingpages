@@ -34,18 +34,23 @@ Deno.serve(async (req) => {
   try { b = await req.json(); } catch { return json({ error: "invalid json" }, 400); }
   if (b.website) return json({ ok: true }); // honeypot: bots fill the hidden field
 
+  const isPopup = b.popup === true;
   const lead: Record<string, string> = {
     Name: clean(b.name), Phone: clean(b.phone, 40), Eircode: clean(b.eircode, 10),
     "Property type": clean(b.propertyType), Bedrooms: clean(b.bedrooms), Reason: clean(b.reason),
     "Area clicked": clean(b.area), Page: clean(b.page), URL: clean(b.url, 300),
   };
-  if (!lead.Name || !lead.Phone || !lead.Eircode) return json({ error: "missing fields" }, 400);
+  if (isPopup) {
+    lead.Name = lead.Name || "Callback request (popup)";
+    lead.Reason = lead.Reason || "Callback request";
+  }
+  if (!lead.Phone || (!isPopup && (!lead.Name || !lead.Eircode))) return json({ error: "missing fields" }, 400);
 
   const rows = Object.entries(lead).map(([k, v]) =>
     `<tr><td style="padding:6px 12px;color:#555">${k}</td><td style="padding:6px 12px"><b>${esc(v || "-")}</b></td></tr>`).join("");
-  const html = `<div style="font-family:Arial,sans-serif"><h2>New BER quote request: ${esc(lead.Page)}</h2>` +
+  const html = `<div style="font-family:Arial,sans-serif"><h2>${isPopup ? "Callback request (popup)" : "New BER quote request"}: ${esc(lead.Page)}</h2>` +
     `<table style="border-collapse:collapse">${rows}</table>` +
-    `<p><a href="tel:${esc(lead.Phone.replace(/[^+\d]/g, ""))}">Call ${esc(lead.Name)}</a></p></div>`;
+    `<p><a href="tel:${esc(lead.Phone.replace(/[^+\d]/g, ""))}">Call ${esc(isPopup ? lead.Phone : lead.Name)}</a></p></div>`;
 
   const client = new CustomSmtpClient(TENANT_DOMAIN);
   try {
@@ -53,7 +58,7 @@ Deno.serve(async (req) => {
     await client.connect(c.smtp_hostname, c.smtp_port || 587);
     await client.authenticate(c.smtp_username, c.smtp_password);
     await client.send(c.smtp_from || `The Berman <${c.smtp_username}>`, LEAD_TO,
-      `New BER lead: ${lead.Page} (${lead.Eircode}) ${lead.Name}`, html);
+      `${isPopup ? "Callback request" : "New BER lead"}: ${lead.Page}${lead.Eircode ? ` (${lead.Eircode})` : ""} ${isPopup ? lead.Phone : lead.Name}`, html);
   } catch (e) {
     console.error("[ber-lead] send failed", e);
     return json({ error: "email failed" }, 502);

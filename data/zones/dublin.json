@@ -30,7 +30,7 @@
       ]
     ],
     "hero_lead": "Selling a house off the Malahide Road or letting an apartment near Artane Castle? Book an SEAI-registered BER assessor in Artane for your sale, rental or grant application.",
-    "why_local": "We cover the streets around Artane Castle, from Kilmore Road to the houses along Ardlea Road and the avenues off the Malahide Road.",
+    "why_local": "I cover the streets around Artane Castle, from Kilmore Road to the houses along Ardlea Road and the avenues off the Malahide Road.",
     "local_copy": [
       {
         "h": "Extensions on Ardlea Road",
@@ -115,11 +115,11 @@
   },
   "dublin-10": {
     "hero_lead": "Need a BER Cert in Ballyfermot or Cherry Orchard? Book a Dublin 10 assessor for a sale, letting or SEAI grant, from the terraces around Le Fanu Road to homes in Drumfinn.",
-    "why_local": "Our Dublin 10 visits cover the roads around Ballyfermot Library, the streets beside Le Fanu Park and homes in Cherry Orchard.",
+    "why_local": "My Dublin 10 visits cover the roads around Ballyfermot Library, the streets beside Le Fanu Park and homes in Cherry Orchard.",
     "local_copy": [
       {
         "h": "Mid-terrace or end of terrace in Ballyfermot?",
-        "p": "Tell us which one when you request a quote. A house at the end of a row has an extra outside wall. The assessor measures that wall and checks how it is insulated rather than assuming the same layout as the house next door."
+        "p": "Tell me which one when you request a quote. A house at the end of a row has an extra outside wall. The assessor measures that wall and checks how it is insulated rather than assuming the same layout as the house next door."
       },
       {
         "h": "Window and door upgrades in Cherry Orchard",
@@ -143,7 +143,7 @@
   },
   "dublin-11": {
     "hero_lead": "Selling a home in Finglas, letting a flat in Ballymun or planning insulation work in Glasnevin North? Request a Dublin 11 BER quote from an SEAI-registered assessor.",
-    "why_local": "We assess houses near Finglas Village and apartments along Ballymun’s Main Street. Tell us about shared entrances or access codes when arranging the visit.",
+    "why_local": "I assess houses near Finglas Village and apartments along Ballymun’s Main Street. Let me know about shared entrances or access codes when arranging the visit.",
     "local_copy": [
       {
         "h": "Finglas homes with upgraded walls",
@@ -171,7 +171,7 @@
   },
   "dublin-12": {
     "hero_lead": "Book a Dublin 12 BER survey for a terrace in Crumlin, a semi-detached house in Walkinstown or an apartment in Drimnagh. Get your certificate for a sale, rental or grant application.",
-    "why_local": "Our Dublin 12 service covers homes around Crumlin Village, the Long Mile Road side of Drimnagh and the residential streets of Walkinstown and Perrystown.",
+    "why_local": "My Dublin 12 service covers homes around Crumlin Village, the Long Mile Road side of Drimnagh and the residential streets of Walkinstown and Perrystown.",
     "local_copy": [
       {
         "h": "Kitchen extensions in Crumlin and Drimnagh",
@@ -198,8 +198,8 @@
     ]
   },
   "dublin-13": {
-    "hero_lead": "From the harbour in Howth to Sutton, Bayside and Baldoyle, book an SEAI-registered assessor for your Dublin 13 home. We also cover apartments in Clongriffin and houses in Donaghmede.",
-    "why_local": "We cover the Howth peninsula as well as the estates around Bayside and Baldoyle. For a Clongriffin apartment, include the block and unit number when arranging access.",
+    "hero_lead": "From the harbour in Howth to Sutton, Bayside and Baldoyle, book an SEAI-registered assessor for your Dublin 13 home. I also cover apartments in Clongriffin and houses in Donaghmede.",
+    "why_local": "I cover the Howth peninsula as well as the estates around Bayside and Baldoyle. For a Clongriffin apartment, include the block and unit number when arranging access.",
     "local_copy": [
       {
         "h": "Glazing on the Howth peninsula",
@@ -227,7 +227,7 @@
   },
   "dublin-14": {
     "hero_lead": "Arrange a Dublin 14 BER visit for an apartment near Dundrum Luas, a house in Churchtown or a home in the D14 part of Rathfarnham. Get a quote for selling, renting or applying for a grant.",
-    "why_local": "We cover Dundrum village, Churchtown, Windy Arbour and Goatstown. For addresses around Rathfarnham village, your full Eircode identifies the right property.",
+    "why_local": "I cover Dundrum village, Churchtown, Windy Arbour and Goatstown. For addresses around Rathfarnham village, your full Eircode identifies the right property.",
     "local_copy": [
       {
         "h": "Apartments around Dundrum Luas",
@@ -255,7 +255,7 @@
   },
   "dublin-16": {
     "hero_lead": "Get a Dublin 16 BER Cert for a house near Marlay Park, a bungalow in Knocklyon or a home in Ballinteer or Ballyboden. Book a local survey before selling, letting or completing grant works.",
-    "why_local": "We cover Ballinteer, Knocklyon, Ballyboden and the roads around Marlay Park. Use the property’s full Eircode for homes close to the postal district boundary.",
+    "why_local": "I cover Ballinteer, Knocklyon, Ballyboden and the roads around Marlay Park. Use the property’s full Eircode for homes close to the postal district boundary.",
     "local_copy": [
       {
         "h": "Attic conversions in Ballinteer",
@@ -314,8 +314,8 @@
         -6.2969
       ]
     ],
-    "hero_lead": "Preparing a terrace near Terenure Village for sale? We also assess family homes on the Bushy Park side of Terenure and apartments along Terenure Road East.",
-    "why_local": "We cover homes around Kimmage Road Lower and Bushy Park, including the streets near Terenure Cross.",
+    "hero_lead": "Preparing a terrace near Terenure Village for sale? I also assess family homes on the Bushy Park side of Terenure and apartments along Terenure Road East.",
+    "why_local": "I cover homes around Kimmage Road Lower and Bushy Park, including the streets near Terenure Cross.",
     "local_copy": [
       {
         "h": "Bay windows and original frames",
@@ -367,7 +367,7 @@
       ]
     ],
     "hero_lead": "Book a Templeogue BER for a house near the village, a semi off Wellington Lane or a home along Templeogue Road.",
-    "why_local": "We cover homes around Templeogue Bridge and Wellington Lane, including the streets near Templeogue Tennis Club.",
+    "why_local": "I cover homes around Templeogue Bridge and Wellington Lane, including the streets near Templeogue Tennis Club.",
     "local_copy": [
       {
         "h": "Garage conversions",
@@ -424,7 +424,7 @@
       ]
     ],
     "hero_lead": "Request a BER in Stillorgan for a village apartment or a family home on the residential streets off Lower Kilmacud Road.",
-    "why_local": "We cover homes around Lower Kilmacud Road and South Avenue, including the streets near Stillorgan Village Shopping Centre.",
+    "why_local": "I cover homes around Lower Kilmacud Road and South Avenue, including the streets near Stillorgan Village Shopping Centre.",
     "local_copy": [
       {
         "h": "Apartments over shops",
@@ -476,7 +476,7 @@
       ]
     ],
     "hero_lead": "From the harbour to South Strand, arrange a Skerries BER survey before you put a coastal cottage, townhouse or apartment on the market.",
-    "why_local": "We cover homes around South Strand and Strand Street, including the streets near Skerries Mills.",
+    "why_local": "I cover homes around South Strand and Strand Street, including the streets near Skerries Mills.",
     "local_copy": [
       {
         "h": "Glazed rooms facing the sea",
@@ -528,7 +528,7 @@
       ]
     ],
     "hero_lead": "Selling near Shankill village or arranging a new tenancy off Corbawn Lane? Get a local BER for your property between the village and the coast.",
-    "why_local": "We cover homes around Shankill Village and Corbawn Lane, including the streets near Shanganagh Park.",
+    "why_local": "I cover homes around Shankill Village and Corbawn Lane, including the streets near Shanganagh Park.",
     "local_copy": [
       {
         "h": "Survey access in a bungalow",
@@ -580,7 +580,7 @@
       ]
     ],
     "hero_lead": "Get a Santry BER quote for an apartment beside the demesne, a house off Shanowen Road or a rental near the Swords Road shops.",
-    "why_local": "We cover homes around Santry Demesne and Shanowen Road, including the streets near Morton Stadium.",
+    "why_local": "I cover homes around Santry Demesne and Shanowen Road, including the streets near Morton Stadium.",
     "local_copy": [
       {
         "h": "Finding the right apartment entrance",
@@ -632,7 +632,7 @@
       ]
     ],
     "hero_lead": "Arrange a Sandyford BER for a village house or an apartment in the business district, from the Beacon area to Central Park.",
-    "why_local": "We cover homes around Sandyford Village and Central Park, including the streets near Beacon Hospital.",
+    "why_local": "I cover homes around Sandyford Village and Central Park, including the streets near Beacon Hospital.",
     "local_copy": [
       {
         "h": "Shared plant rooms",
@@ -689,7 +689,7 @@
       ]
     ],
     "hero_lead": "Book a Rush BER survey for a cottage off Main Street, a home towards South Beach or a house on the harbour side of town.",
-    "why_local": "We cover homes around Main Street and South Beach, including the streets near Millbank Theatre.",
+    "why_local": "I cover homes around Main Street and South Beach, including the streets near Millbank Theatre.",
     "local_copy": [
       {
         "h": "Replacing a coastal cottage roof",
@@ -746,7 +746,7 @@
       ]
     ],
     "hero_lead": "Arrange a Rathgar BER before listing a period house near the village or letting an apartment off Highfield Road.",
-    "why_local": "We cover homes around Rathgar Village and Highfield Road, including the streets near Christ Church Rathgar.",
+    "why_local": "I cover homes around Rathgar Village and Highfield Road, including the streets near Christ Church Rathgar.",
     "local_copy": [
       {
         "h": "A house divided into flats",
@@ -798,7 +798,7 @@
       ]
     ],
     "hero_lead": "Get a BER in Ranelagh for a townhouse on Mount Pleasant Square, an apartment near the Luas or a rental in the village.",
-    "why_local": "We cover homes around Ranelagh Village and Mount Pleasant Square, including the streets near Ranelagh Gardens.",
+    "why_local": "I cover homes around Ranelagh Village and Mount Pleasant Square, including the streets near Ranelagh Gardens.",
     "local_copy": [
       {
         "h": "A return at the back of a terrace",
@@ -850,7 +850,7 @@
       ]
     ],
     "hero_lead": "Book a Raheny BER for a home by St Anne’s Park or a property between the village and the railway station.",
-    "why_local": "We cover homes around Raheny Village and Station Road, including the streets near The Red Stables.",
+    "why_local": "I cover homes around Raheny Village and Station Road, including the streets near The Red Stables.",
     "local_copy": [
       {
         "h": "Checking a side extension",
@@ -902,7 +902,7 @@
       ]
     ],
     "hero_lead": "Arrange an assessment in Portmarnock for a home along the coast, a village property or an apartment towards the train station.",
-    "why_local": "We cover homes around Portmarnock Village and Station Road, including the streets near Velvet Strand.",
+    "why_local": "I cover homes around Portmarnock Village and Station Road, including the streets near Velvet Strand.",
     "local_copy": [
       {
         "h": "A conservatory facing the dunes",
@@ -954,7 +954,7 @@
       ]
     ],
     "hero_lead": "Request a Phibsborough BER for a red-brick terrace around Dalymount, a converted flat or a house near Blessington Street Basin.",
-    "why_local": "We cover homes around Phibsborough Cross and Blessington Street Basin, including the streets near Dalymount Park.",
+    "why_local": "I cover homes around Phibsborough Cross and Blessington Street Basin, including the streets near Dalymount Park.",
     "local_copy": [
       {
         "h": "Solid walls and internal insulation",
@@ -1011,11 +1011,11 @@
       ]
     ],
     "hero_lead": "Book a Mulhuddart assessment for a family home near Ladyswell Road or an apartment close to the village and the River Tolka.",
-    "why_local": "We cover homes around Mulhuddart Village and Ladyswell Road, including the streets near St Luke the Evangelist Church.",
+    "why_local": "I cover homes around Mulhuddart Village and Ladyswell Road, including the streets near St Luke the Evangelist Church.",
     "local_copy": [
       {
         "h": "End houses on a terrace",
-        "p": "Tell us if your home is the last house in a row. The gable wall facing the side passage is part of the heat loss calculation."
+        "p": "Tell me if your home is the last house in a row. The gable wall facing the side passage is part of the heat loss calculation."
       },
       {
         "h": "After a cavity wall upgrade",
@@ -1063,7 +1063,7 @@
       ]
     ],
     "hero_lead": "Get a Malahide BER for a marina apartment, a village rental or a family home near the castle grounds.",
-    "why_local": "We cover homes around Malahide Village and The Green, including the streets near Malahide Castle.",
+    "why_local": "I cover homes around Malahide Village and The Green, including the streets near Malahide Castle.",
     "local_copy": [
       {
         "h": "Balconies and exposed floors",
@@ -1120,7 +1120,7 @@
       ]
     ],
     "hero_lead": "Selling or upgrading in Knocklyon? Arrange a survey for your home on either side of Knocklyon Road or towards Ballycullen Road.",
-    "why_local": "We cover homes around Knocklyon Road and Ballycullen Road, including the streets near Knocklyon Shopping Centre.",
+    "why_local": "I cover homes around Knocklyon Road and Ballycullen Road, including the streets near Knocklyon Shopping Centre.",
     "local_copy": [
       {
         "h": "A bedroom above the garage",
@@ -1172,7 +1172,7 @@
       ]
     ],
     "hero_lead": "Arrange a Howth BER for a village terrace, a home above Balscadden Bay or a house on the slopes of the peninsula.",
-    "why_local": "We cover homes around Howth Village and Balscadden Road, including the streets near Howth Castle.",
+    "why_local": "I cover homes around Howth Village and Balscadden Road, including the streets near Howth Castle.",
     "local_copy": [
       {
         "h": "Split levels on Howth Hill",
@@ -1227,7 +1227,7 @@
       ]
     ],
     "hero_lead": "Arrange a Glasnevin BER for a home by the Botanic Gardens, a rental on Botanic Road or a property further north towards Glasnevin Hill.",
-    "why_local": "We cover homes around Old Finglas Road and Botanic Road, including the streets near National Botanic Gardens.",
+    "why_local": "I cover homes around Old Finglas Road and Botanic Road, including the streets near National Botanic Gardens.",
     "local_copy": [
       {
         "h": "Original brickwork and insulated returns",
@@ -1279,7 +1279,7 @@
       ]
     ],
     "hero_lead": "Get a Firhouse BER quote for a home near the Dodder or on the residential streets between Firhouse Road and Ballycullen Avenue.",
-    "why_local": "We cover homes around Firhouse Road and Ballycullen Avenue, including the streets near Firhouse Shopping Centre.",
+    "why_local": "I cover homes around Firhouse Road and Ballycullen Avenue, including the streets near Firhouse Shopping Centre.",
     "local_copy": [
       {
         "h": "A porch added to the entrance",
@@ -1334,7 +1334,7 @@
       ]
     ],
     "hero_lead": "Request a Dundrum BER for a home around Main Street or an apartment between the Luas stop and the town centre.",
-    "why_local": "We cover homes around Dundrum Village and Taney Road, including the streets near Dundrum Town Centre.",
+    "why_local": "I cover homes around Dundrum Village and Taney Road, including the streets near Dundrum Town Centre.",
     "local_copy": [
       {
         "h": "A mixed-use development",
@@ -1394,7 +1394,7 @@
       ]
     ],
     "hero_lead": "Book a Dublin 24 assessment for a flat in Tallaght town centre or a family home in Oldbawn, Jobstown or Kilnamanagh.",
-    "why_local": "We cover homes around Tallaght and Oldbawn, including the streets near Tallaght Stadium.",
+    "why_local": "I cover homes around Tallaght and Oldbawn, including the streets near Tallaght Stadium.",
     "local_copy": [
       {
         "h": "Town centre apartments",
@@ -1449,7 +1449,7 @@
       ]
     ],
     "hero_lead": "Need a BER in Dublin 22? Arrange a visit in Clondalkin village, Bawnogue or Neilstown before selling, renting or finishing a home upgrade.",
-    "why_local": "We cover homes around Clondalkin Village and Bawnogue, including the streets near St John’s Church.",
+    "why_local": "I cover homes around Clondalkin Village and Bawnogue, including the streets near St John’s Church.",
     "local_copy": [
       {
         "h": "A new porch in Clondalkin",
@@ -1499,7 +1499,7 @@
       ]
     ],
     "hero_lead": "From riverside apartments in Chapelizod to family homes in Palmerstown, get a Dublin 20 BER before a sale or change of tenancy.",
-    "why_local": "We cover homes around Chapelizod Road and Palmerstown Village, including the streets near St Laurence’s Church.",
+    "why_local": "I cover homes around Chapelizod Road and Palmerstown Village, including the streets near St Laurence’s Church.",
     "local_copy": [
       {
         "h": "Riverside blocks in Chapelizod",
@@ -1554,7 +1554,7 @@
       ]
     ],
     "hero_lead": "Get a Dublin 18 BER for a home in Foxrock, Cabinteely or Stepaside, or an apartment near Leopardstown and Carrickmines.",
-    "why_local": "We cover homes around Foxrock and Stepaside, including the streets near Cabinteely Village.",
+    "why_local": "I cover homes around Foxrock and Stepaside, including the streets near Cabinteely Village.",
     "local_copy": [
       {
         "h": "Detached homes around Foxrock",
@@ -1609,7 +1609,7 @@
       ]
     ],
     "hero_lead": "Arrange a Dublin 17 BER assessment for a house in Darndale or Priorswood, a rental near Clarehall or a home in Clonshaugh.",
-    "why_local": "We cover homes around Darndale and Priorswood, including the streets near Clarehall Shopping Centre.",
+    "why_local": "I cover homes around Darndale and Priorswood, including the streets near Clarehall Shopping Centre.",
     "local_copy": [
       {
         "h": "A terrace in Darndale",
@@ -1664,7 +1664,7 @@
       ]
     ],
     "hero_lead": "Selling a terrace near Griffith Park or letting a flat off Drumcondra Road? Arrange a local BER visit for the property you plan to advertise.",
-    "why_local": "We cover homes around Clonliffe Road and Griffith Park, including the streets near Croke Park.",
+    "why_local": "I cover homes around Clonliffe Road and Griffith Park, including the streets near Croke Park.",
     "local_copy": [
       {
         "h": "A rental in a converted house",
@@ -1716,7 +1716,7 @@
       ]
     ],
     "hero_lead": "Get a Clontarf BER for an apartment facing the promenade, a terrace off Vernon Avenue or a family home near Castle Avenue.",
-    "why_local": "We cover homes around Vernon Avenue and Seafield Road, including the streets near Clontarf Castle.",
+    "why_local": "I cover homes around Vernon Avenue and Seafield Road, including the streets near Clontarf Castle.",
     "local_copy": [
       {
         "h": "Windows facing Dublin Bay",
@@ -1724,7 +1724,7 @@
       },
       {
         "h": "An insulated garden room",
-        "p": "Tell us whether the room is attached to the house and how it is heated. The assessor can then establish what belongs in the dwelling survey."
+        "p": "Tell me whether the room is attached to the house and how it is heated. The assessor can then establish what belongs in the dwelling survey."
       }
     ],
     "landmarks": [
@@ -1768,7 +1768,7 @@
       ]
     ],
     "hero_lead": "Arrange a Clonsilla BER for a home around the village, an apartment near the railway station or a house towards Porterstown Road.",
-    "why_local": "We cover homes around Clonsilla Village and Porterstown Road, including the streets near Clonsilla Station.",
+    "why_local": "I cover homes around Clonsilla Village and Porterstown Road, including the streets near Clonsilla Station.",
     "local_copy": [
       {
         "h": "Homes beside the Royal Canal",
@@ -1820,7 +1820,7 @@
       ]
     ],
     "hero_lead": "Book a Citywest BER before advertising an apartment near the Luas or a home between Citywest Road and Fortunestown Lane.",
-    "why_local": "We cover homes around Citywest Business Campus and Fortunestown Way, including the streets near Citywest Shopping Centre.",
+    "why_local": "I cover homes around Citywest Business Campus and Fortunestown Way, including the streets near Citywest Shopping Centre.",
     "local_copy": [
       {
         "h": "A duplex beside the Luas",
@@ -1872,7 +1872,7 @@
       ]
     ],
     "hero_lead": "Request a Churchtown BER for a home between Braemor Road and Nutgrove Avenue, including the streets around the Bottle Tower.",
-    "why_local": "We cover homes around Braemor Road and Nutgrove Avenue, including the streets near The Bottle Tower.",
+    "why_local": "I cover homes around Braemor Road and Nutgrove Avenue, including the streets near The Bottle Tower.",
     "local_copy": [
       {
         "h": "Extending a semi off Braemor Road",
@@ -1924,7 +1924,7 @@
       ]
     ],
     "hero_lead": "Get a local Blackrock BER for a village apartment, a home near Blackrock Park or a property overlooking the seafront.",
-    "why_local": "We cover homes around Newtown Avenue and Blackrock Park, including the streets near Blackrock Market.",
+    "why_local": "I cover homes around Newtown Avenue and Blackrock Park, including the streets near Blackrock Market.",
     "local_copy": [
       {
         "h": "A flat above Main Street",
@@ -1976,7 +1976,7 @@
       ]
     ],
     "hero_lead": "Arrange a Ballsbridge BER for a house close to Herbert Park or an apartment between Shelbourne Road and the RDS.",
-    "why_local": "We cover homes around Merrion Road and Shelbourne Road, including the streets near RDS Arena.",
+    "why_local": "I cover homes around Merrion Road and Shelbourne Road, including the streets near RDS Arena.",
     "local_copy": [
       {
         "h": "A mews behind the main house",
@@ -2033,7 +2033,7 @@
       ]
     ],
     "hero_lead": "Get a Ballinteer BER quote for a home off Broadford Road or a property near the shops and schools along Ballinteer Avenue.",
-    "why_local": "We cover homes around Ballinteer Road and Broadford Road, including the streets near Ballinteer Shopping Centre.",
+    "why_local": "I cover homes around Ballinteer Road and Broadford Road, including the streets near Ballinteer Shopping Centre.",
     "local_copy": [
       {
         "h": "After converting the attic",
@@ -2085,7 +2085,7 @@
       ]
     ],
     "hero_lead": "Arrange a Baldoyle BER for a home near the village, a coastal apartment or a house on the streets off Grange Road.",
-    "why_local": "We cover homes around Baldoyle Village and Moyclare Road, including the streets near Baldoyle Library.",
+    "why_local": "I cover homes around Baldoyle Village and Moyclare Road, including the streets near Baldoyle Library.",
     "local_copy": [
       {
         "h": "A home overlooking the estuary",
@@ -2137,7 +2137,7 @@
       ]
     ],
     "hero_lead": "Book a Balbriggan BER for a house near Bremore, a rental along Dublin Street or an apartment close to the harbour and railway station.",
-    "why_local": "We cover homes around Bridge Street and Dublin Street, including the streets near Balbriggan Lighthouse.",
+    "why_local": "I cover homes around Bridge Street and Dublin Street, including the streets near Balbriggan Lighthouse.",
     "local_copy": [
       {
         "h": "A townhouse near the harbour",
