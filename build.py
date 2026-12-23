@@ -149,9 +149,9 @@ def district_pages(county, districts, zones):
         })
         if slug in zones:
             c.update({
-                "title": f"BER Cert {name} | Local SEAI BER Assessors in {coverage}",
-                "meta_description": d["hero_lead"],
-                "og_description": d["hero_lead"],
+                "title": d.get("title", f"BER Cert {name} | Local SEAI BER Assessors in {coverage}"),
+                "meta_description": d.get("meta_description", d["hero_lead"]),
+                "og_description": d.get("og_description", d["hero_lead"]),
                 "hero_lead": d["hero_lead"],
                 "why_local": d["why_local"],
                 "local_copy": d["local_copy"],
