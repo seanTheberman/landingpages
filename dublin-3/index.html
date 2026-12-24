@@ -208,9 +208,10 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 @media(max-width:600px){.provinces{grid-template-columns:1fr}}
 /* CTA + footer */
 .cta-band{background:linear-gradient(120deg,var(--green-d),var(--green) 60%,#3fae5f);color:#fff;border-radius:26px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta-band>div{flex:1 1 320px;min-width:0}
 .cta-band h2{color:#fff;margin:0}
 .cta-band p{opacity:.9}
-.cta-band .btn{background:#fff;color:var(--green-d)}
+.cta-band .btn{background:#fff;color:var(--green-d);flex:none;white-space:nowrap}
 footer{background:var(--ink);color:#b9cfc3;padding:60px 0 30px;margin-top:90px;font-size:.92rem}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:40px}
 footer .foot-h{color:#fff;margin-bottom:1rem}

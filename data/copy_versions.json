@@ -1,0 +1,437 @@
+{
+  "1": {
+    "label": "Version 1 · Friendly & local",
+    "hero_h1_before": "BER Cert in ",
+    "hero_h1_after": ", Book a Local Assessment",
+    "hero_lead_1": "Sean & the team provide a SEAI-registered BER certificate in [Area] for homeowners who are selling, renting out a property, applying for an SEAI grant or sorting out a green mortgage. From your first Eircode check to the finished certificate, we handle the whole process.",
+    "hero_lead_2": "Whether you own a terraced house, a semi-detached family home, an apartment or a detached property, we carry out BER assessments right across [Area] and the surrounding [EircodePhrase]. Book a BER assessment in [Area] and send your full Eircode when you ask for a quote.",
+    "hero_bullets": [
+      "SEAI-registered & insured",
+      "Certs in est. 48 hours",
+      "No [Area] travel fees",
+      "Open Monday to Sunday"
+    ],
+    "stats": [
+      "Serving the [EircodeList] area",
+      "Open seven days a week",
+      "Usual publication time",
+      "Guide price, apartments"
+    ],
+    "areas_h2": "Areas We Cover Around [Area]",
+    "areas_intro": "Choose a neighbourhood below to see where it sits on the map. When you send your details, add your full Eircode so we can match your enquiry to the right part of [Area].",
+    "landmarks_h2": "Local Landmarks Around [Area]",
+    "landmarks_intro": "Drag the Street View photo to look around each landmark.",
+    "landmarks_captions": [
+      "A well-known spot in [Area], this landmark is a handy way to give directions when family, friends or a surveyor are heading to your home. Use the Street View image to get your bearings around the surrounding streets.",
+      "Part of everyday life in the locality, this spot helps you place the neighbourhood at a glance. The photo above shows the roads around it, so you can point out exactly where you are before your appointment."
+    ],
+    "how_h2": "How Your [Area] BER Appointment Works",
+    "steps": [
+      {
+        "h": "Send your property details",
+        "p": "Fill in the short quote form with your Eircode, property type and preferred day. You will see an estimated price straight away, and we confirm the exact figure with you before booking."
+      },
+      {
+        "h": "Choose a time that suits you",
+        "p": "Pick a morning or afternoon slot any day from Monday to Sunday. Most appointments can be arranged within 2-3 days, and early or evening visits can often be accommodated."
+      },
+      {
+        "h": "We visit your home",
+        "p": "A qualified member of our team calls to your property for a survey that takes around 1-2 hours. We inspect the insulation, windows, doors, heating and ventilation, and we are glad to answer questions along the way."
+      },
+      {
+        "h": "Your certificate is published",
+        "p": "Your BER Certificate and Advisory Report are uploaded to the SEAI register, usually within an estimated 48 hours. We send you the certificate so you can pass it to your solicitor, letting agent, lender or grant adviser."
+      }
+    ],
+    "what_h2": "What Is a Building Energy Rating (BER)?",
+    "what_intro": "A Building Energy Rating (BER) tells you how energy-efficient a home is. The scale runs from A0 for the most efficient homes to G for the least efficient, and since 24 May 2026 new certificates in Ireland use this eight-band A0-G scale. You need a BER whenever a property is sold or rented, and many SEAI grants also depend on it. Whether you are ordering a building energy rating in [Area] for a sale, a new tenancy or a grant application, the process starts with a quick booking.",
+    "what_bullets": [
+      "Required by law when a home is sold or rented",
+      "Valid for up to 10 years",
+      "Comes with an Advisory Report outlining upgrade options",
+      "Needed for many SEAI home energy grants"
+    ],
+    "what_cta": "Request your [Area] BER quote →",
+    "pricing_h2": "BER Cert Cost in [Area]: Simple, Upfront Estimates",
+    "pricing_intro": "Wondering how much is a BER cert in [Area]? Every figure below is an estimate that includes VAT and publication on the SEAI register. The BER cert cost in [Area] depends on the size and type of the property, so we confirm your final price before you book, with no travel or parking charges. After a cheap BER cert in [Area]? Our estimates include the survey, certificate, Advisory Report and SEAI publication, so you can compare the full cost.",
+    "why_h2": "Why [Area] Homeowners Book with Sean & the Team",
+    "why_cards": [
+      {
+        "icon": "pin",
+        "h": "Local knowledge",
+        "p": "We survey homes across [Area] and the surrounding [EircodePhrase] every week, so we know the local roads, estates and apartment blocks. Add any access or parking notes when you book and the visit will run smoothly."
+      },
+      {
+        "icon": "check",
+        "h": "SEAI registered and fully insured",
+        "p": "Our team is registered with the Sustainable Energy Authority of Ireland and fully insured. Your certificate is published on the official SEAI register and accepted by solicitors, letting agents, lenders and grant bodies."
+      },
+      {
+        "icon": "bolt",
+        "h": "Published quickly",
+        "p": "Most BER certificates are published within an estimated 48 hours of the survey, which helps when a sale, letting or grant application is moving fast."
+      },
+      {
+        "icon": "euro",
+        "h": "Clear, honest pricing",
+        "p": "You see an estimated price before booking and we confirm the final figure in advance. There are no travel, call-out or parking charges in [Area]."
+      },
+      {
+        "icon": "home",
+        "h": "Help with grants and green mortgages",
+        "p": "We provide the pre-works and post-works BERs needed for SEAI Better Energy Homes and One Stop Shop grants, and the BER paperwork lenders look for on a green mortgage application."
+      },
+      {
+        "icon": "clock",
+        "h": "Times that fit around you",
+        "p": "We work Monday to Sunday, with early morning and evening appointments available. Most visits can be arranged within 2-3 days."
+      }
+    ],
+    "local_guide_h2": "A Few Local Tips Before You Book",
+    "local_copy": [
+      {
+        "h": "Extensions and converted garages",
+        "p": "If your home has been extended, or a garage has been converted into living space, the newer part may have different walls, floor and roof construction from the original house. Have any drawings, planning papers or dated invoices to hand, and make sure those rooms can be accessed on the day."
+      },
+      {
+        "h": "Attic conversions and insulation",
+        "p": "Where the attic has been converted or floored for storage, keep the hatch and any eaves doors easy to reach. If insulation was added at some stage, an old photo or the installer's receipt can help show what was fitted and when."
+      }
+    ],
+    "faq_h2": "Your [Area] BER Questions Answered",
+    "faqs": [
+      [
+        "How much is a BER cert in [Area]?",
+        "Apartments start at an estimated €150, houses of up to 3 bedrooms at €180 and homes with 4+ bedrooms at €220. The BER cert price in [Area] depends on size and type, and the BER assessment cost in [Area] is confirmed with you before anything is booked. Every estimate includes VAT and publication on the SEAI register, so there is no extra charge for the certificate appearing on the register."
+      ],
+      [
+        "Do I need a BER cert for selling [Area]?",
+        "Yes. A BER cert for selling in [Area] is a legal requirement before a home is advertised, and the rating has to be shown in the ad. The certificate stays valid for up to 10 years and comes with an Advisory Report. Book early so photographs, viewings and the launch of the sale are not held up."
+      ],
+      [
+        "Can I book a BER cert for renting [Area]?",
+        "Yes. Landlords need a valid BER cert for renting in [Area] before a property is advertised for let, and the rating must appear in the listing. We work Monday to Sunday, so if the property is occupied we can arrange access around your tenant. The survey takes about 1-2 hours and the certificate is usually published within an estimated 48 hours."
+      ],
+      [
+        "Is a BER needed for an SEAI grant in [Area]?",
+        "Most SEAI home energy grant schemes need a BER before the works begin and a second one when the work is finished. We complete both stages of the BER cert for SEAI grant in [Area] projects, including Better Energy Homes and One Stop Shop jobs. Certificates issued from 24 May 2026 use the new A0-G scale, so your post-works rating will appear on that scale."
+      ],
+      [
+        "When do I need a BER cert for new build [Area]?",
+        "A BER cert for new build in [Area] is required before a newly completed home is occupied for the first time. Sellers and landlords also need one, and a BER is commonly requested for SEAI grant applications and green mortgages. For a new build, the rating reflects the insulation, glazing, heating and ventilation fitted when the house or apartment was finished."
+      ],
+      [
+        "How can I improve my BER rating in [Area]?",
+        "Start with heat loss: attic insulation, wall insulation, draught-proofing and better windows or doors usually make the biggest difference. If the heating system is old, an upgrade can lift your BER rating in [Area] further still. Your Advisory Report sets out the measures most likely to help, and a post-works BER records the improvement on the SEAI register."
+      ],
+      [
+        "Can I get a same day BER cert [Area]?",
+        "A same day BER cert in [Area] is not guaranteed, because appointments are usually scheduled within 2-3 days. If you are working to a tight deadline, call us and we will tell you honestly whether a slot is free that day. The survey itself takes 1-2 hours, and certificates are typically published within an estimated 48 hours."
+      ],
+      [
+        "Do you carry out a BER cert for apartment [Area] and a BER cert for house [Area]?",
+        "Yes. We provide a BER cert for apartment in [Area], a BER cert for house in [Area] and a BER cert for commercial property in [Area] on request. Apartments and duplexes are estimated from €150, houses of up to 3 bedrooms from €180 and homes with 4+ bedrooms from €220. Commercial buildings are quoted individually because the survey depends on the size and use of the premises."
+      ],
+      [
+        "What should I look for in BER cert [Area] reviews?",
+        "Read BER cert [Area] reviews for the things that affect your booking: a price confirmed before the visit, a clear list of what is included, and a certificate published promptly. We do not display reviews on this website; instead, here is exactly what you get: a SEAI-registered, fully insured team, an estimate including VAT and SEAI publication, no travel or parking charges, and the BER Certificate and Advisory Report in every survey."
+      ]
+    ],
+    "coverage_h2": "BER Cert Coverage Across [Area]",
+    "coverage_intro": "Our SEAI-registered team provides BER certs in [Area] for houses, apartments and duplexes throughout the locality. Homes in [EircodePhrase] are on our regular routes, so a BER cert [Eircode1] is easy to arrange. Searching for a BER cert [AreaCounty]? You have come to the right place. Just send your full Eircode when you request a quote.",
+    "cta_h2": "Ready for Your [Area] BER Cert?",
+    "cta_p": "Ready to book a BER cert [Eircode2]? Send your details in under a minute, or call 01 946 2180 Monday to Sunday to speak to the team about your [Area] home.",
+    "footer_blurb": "Sean & the team are SEAI-registered BER professionals covering [Area], and every survey is carried out by a qualified member of our team."
+  },
+  "2": {
+    "label": "Version 2 · Warm & helpful",
+    "hero_h1_before": "Get Your BER Certificate in ",
+    "hero_h1_after": ", Book Online",
+    "hero_lead_1": "Looking for a BER cert in [Area]? Sean & the team are a SEAI-registered, fully insured local team who look after the survey, the paperwork and the publication on the SEAI register. We help homeowners and landlords with sales, rentals, SEAI grants and green mortgages.",
+    "hero_lead_2": "From the first enquiry to the day your certificate lands in your inbox, we keep things simple. We cover every part of [Area] and the surrounding [EircodePhrase]. Book a BER assessment in [Area] and we will take it from there.",
+    "hero_bullets": [
+      "SEAI registered & insured",
+      "SEAI certs in est. 48 hrs",
+      "Zero [Area] travel fees",
+      "Open 7 days, early & late"
+    ],
+    "stats": [
+      "Homes across [EircodeList]",
+      "Seven-day appointments",
+      "After-survey publication time",
+      "Starting estimate for apartments"
+    ],
+    "areas_h2": "Serving Every Corner of [Area]",
+    "areas_intro": "Tap a local area below to see where it sits on the map. Adding your full Eircode when you enquire helps us confirm coverage and prepare an accurate estimate.",
+    "landmarks_h2": "A Closer Look at [Area]",
+    "landmarks_intro": "Move the Street View image to explore each landmark.",
+    "landmarks_captions": [
+      "This spot is part of the fabric of [Area], and it is the sort of place you use when telling someone where you live. Move the Street View photo above to look around the streets beside it; it can help you describe your address on the day.",
+      "Ask for directions anywhere in [Area] and this landmark is a useful reference point. The interactive image gives a sense of the roads connecting it with the surrounding estates, so you can plan the easiest way to meet us for your appointment."
+    ],
+    "how_h2": "From First Enquiry to Final Certificate: Four Simple Steps",
+    "steps": [
+      {
+        "h": "Share a few details",
+        "p": "Start with the short form: your Eircode, the property type and the best time to reach you. An estimated price is shown straight away, and the final figure is confirmed with you before the appointment is locked in."
+      },
+      {
+        "h": "Pick your preferred day",
+        "p": "Tell us when suits, and we will match you with the nearest available slot. We cover Monday to Sunday and can usually offer a visit within 2-3 days."
+      },
+      {
+        "h": "The survey visit",
+        "p": "A qualified member of our team spends around 1-2 hours at your home checking insulation, windows, heating, ventilation and any extensions or attic rooms. Questions are welcome as we go."
+      },
+      {
+        "h": "Certificate and report issued",
+        "p": "The BER Certificate and Advisory Report are filed on the SEAI register, typically within an estimated 48 hours. You get a copy to share with your solicitor, agent, lender or grant adviser."
+      }
+    ],
+    "what_h2": "What a BER Certificate Tells You",
+    "what_intro": "A Building Energy Rating grades your home from A0, the most efficient, down to G, the least efficient. Certificates issued since 24 May 2026 use this new eight-band A0-G scale. In Ireland, a BER is mandatory when a home is sold or let, and it is also required for many SEAI energy upgrade grants. If you need a building energy rating in [Area] for a sale, a letting or a grant claim, we can take care of it from start to finish.",
+    "what_bullets": [
+      "Legally required for sales and lettings",
+      "Stays valid for up to a decade",
+      "Includes an Advisory Report with practical upgrade ideas",
+      "Required for many SEAI home energy grants"
+    ],
+    "what_cta": "Get my [Area] BER quote →",
+    "pricing_h2": "How Much Is a BER Cert in [Area]?",
+    "pricing_intro": "Here is a simple guide to the BER cert cost in [Area]. Apartments are estimated from €150, houses of up to 3 bedrooms from €180 and larger homes with 4+ bedrooms from €220, all including VAT and SEAI publication. The BER assessment cost in [Area] is confirmed before booking, and there are no travel or parking charges. Looking for a cheap BER cert in [Area]? Check the full picture: every estimate includes the survey, the certificate, the Advisory Report and SEAI registration.",
+    "why_h2": "Six Good Reasons to Book Your BER with Us",
+    "why_cards": [
+      {
+        "icon": "pin",
+        "h": "We know the locality",
+        "p": "Our rounds take in homes throughout [Area] and [EircodePhrase], from established estates to newer apartment blocks. Add a note about parking, gates or keys when you book and we will arrive prepared."
+      },
+      {
+        "icon": "check",
+        "h": "Registered, insured and qualified",
+        "p": "We are SEAI-registered and fully insured, and every survey is completed by a qualified member of the team. The finished certificate is recognised by solicitors, letting agents, lenders and grant schemes."
+      },
+      {
+        "icon": "bolt",
+        "h": "Prompt publication",
+        "p": "Speed matters when you are buying, selling or letting. Most certificates appear on the SEAI register within an estimated 48 hours of the survey."
+      },
+      {
+        "icon": "euro",
+        "h": "Prices agreed upfront",
+        "p": "Your estimate includes VAT and SEAI publication. The exact figure is agreed with you before the survey, and no travel or parking fees are added in [Area]."
+      },
+      {
+        "icon": "home",
+        "h": "Grant and green mortgage paperwork",
+        "p": "Need a BER for SEAI Better Energy Homes or One Stop Shop works? We carry out both the pre-works and post-works surveys. We also provide the certificate that lenders ask for with a green mortgage application."
+      },
+      {
+        "icon": "clock",
+        "h": "Appointments seven days a week",
+        "p": "From Monday to Sunday, with early morning and evening times available. Most appointments can be arranged within 2-3 days of booking."
+      }
+    ],
+    "local_guide_h2": "Before the Survey: Helpful Things to Know",
+    "local_copy": [
+      {
+        "h": "Get the paperwork together",
+        "p": "If you have documents from building work, a new boiler, replacement windows or insulation, leave them out where you can find them. Installer certificates, specification sheets and dated invoices help confirm what was fitted, especially for work that is now hidden behind plaster or under floors."
+      },
+      {
+        "h": "Make access easy on the day",
+        "p": "Check that the attic hatch, boiler, hot water cylinder, ventilation unit and any meter cupboards can be reached. If a room is usually locked or an external store houses the boiler, have a key ready so nothing is missed during the 1-2 hour visit."
+      }
+    ],
+    "faq_h2": "BER Questions, Answered Plainly",
+    "faqs": [
+      [
+        "What is the BER cert price in [Area]?",
+        "The BER cert price in [Area] starts at an estimated €150 for an apartment, €180 for a house with up to 3 bedrooms and €220 for a home with 4+ bedrooms. That figure is an estimate including VAT and publication on the SEAI register, and the exact BER cert cost in [Area] is confirmed before your appointment. There are no travel or parking charges, so the price you agree is the price you pay."
+      ],
+      [
+        "Do I need a BER cert for selling in [Area]?",
+        "Yes. A BER cert for selling in [Area] is required by law before a property is advertised for sale, and the BER rating must be included in the advertisement. It stays valid for up to 10 years, so if a recent certificate exists for the home you may not need a new one. If not, book early. Most appointments are available within 2-3 days and certificates are usually published within an estimated 48 hours."
+      ],
+      [
+        "Do you provide a BER cert for renting [Area]?",
+        "We do. Every property advertised for rent needs a valid BER, so a BER cert for renting in [Area] should be in place before the listing goes live. We survey apartments, houses and duplexes, and we can arrange access around an existing tenant, Monday to Sunday. The certificate and Advisory Report are published on the SEAI register, usually within an estimated 48 hours."
+      ],
+      [
+        "Will I need a BER certificate for an SEAI grant in [Area]?",
+        "For most SEAI home energy grants, yes. A BER cert for SEAI grant in [Area] projects is normally needed before work starts, and a second, post-works BER is needed when the upgrade is finished. We handle both visits for Better Energy Homes and One Stop Shop jobs, so the same SEAI-registered team looks after the whole process."
+      ],
+      [
+        "How do I improve the BER rating in [Area]?",
+        "Begin with the building fabric: attic insulation, cavity or internal wall insulation, draught-proofing and better glazing. Then look at the heating system: swapping an older boiler or storage heaters for a more efficient option can move your BER rating in [Area] up several bands. Your Advisory Report lists the improvements suited to your home, and a BER after the works shows the difference."
+      ],
+      [
+        "Is a same day BER cert [Area] possible?",
+        "A same day BER cert in [Area] depends on that day's availability, so we cannot promise one. Most visits are scheduled within 2-3 days. If your deadline is tight, phone us and we will tell you straight away if there is a cancellation or free slot. Once the survey is done, certificates are usually published within an estimated 48 hours."
+      ],
+      [
+        "Can I book a BER cert for apartment [Area] or a BER cert for house [Area]?",
+        "Yes. We cover a BER cert for apartment in [Area], a BER cert for house in [Area] and a BER cert for commercial property in [Area] on request. Apartments and duplexes start at an estimated €150, houses of up to 3 bedrooms at €180 and homes with 4+ bedrooms at €220. Commercial BERs are quoted individually after we confirm the size and use of the building."
+      ],
+      [
+        "Who needs a BER, including a BER cert for new build [Area]?",
+        "Sellers and landlords must have a valid BER, and a BER cert for new build in [Area] is required before a newly completed home is occupied for the first time. Many SEAI grant applicants and buyers using a green mortgage also need one. It is worth remembering that certificates issued since 24 May 2026 use the eight-band A0-G scale."
+      ],
+      [
+        "Where can I read BER cert [Area] reviews?",
+        "We do not publish customer reviews on this page, so the most useful thing is to compare what each provider includes. When you read BER cert [Area] reviews elsewhere, look for a confirmed price before booking, a SEAI-registered and fully insured team, and the certificate and Advisory Report included. Our own quote covers VAT, SEAI publication and the Advisory Report, with no travel or parking charges."
+      ]
+    ],
+    "coverage_h2": "Areas Served Across [Area]",
+    "coverage_intro": "Our team provides BER certs in [Area] throughout the area, including its estates, townlands and apartment developments. If you need a BER cert [Eircode1], your postcode is on our rounds, so send your full Eircode with your enquiry. For a BER cert [Eircode2] in any part of the locality, book online and we will offer the earliest suitable time. Searching for a BER cert [AreaCounty]? You are in the right place.",
+    "cta_h2": "Let's Get Your [Area] BER Sorted",
+    "cta_p": "Tell us about your property in under a minute, or ring 01 946 2180 Monday to Sunday for a friendly chat about your BER. We will confirm the price and the earliest appointment before you commit to anything.",
+    "footer_blurb": "Sean & the team: SEAI-registered BER professionals serving [Area], with every certificate completed by a qualified team member."
+  },
+  "3": {
+    "label": "Version 3 · Clear & professional",
+    "hero_h1_before": "Book a BER Assessment in ",
+    "hero_h1_after": " with Our SEAI Team",
+    "hero_lead_1": "Need a BER cert in [Area]? Our SEAI-registered, fully insured team carries out the survey, prepares your BER Certificate and Advisory Report, and publishes the result on the SEAI register. We work with homeowners, landlords and buyers on sales, lettings, SEAI grants and green mortgages.",
+    "hero_lead_2": "We survey houses, duplexes and apartments across [Area] and the surrounding [EircodePhrase]. Send your property details and full Eircode for a BER assessment in [Area]; your price is confirmed before booking and there are no travel or parking charges.",
+    "hero_bullets": [
+      "SEAI-registered surveyors",
+      "SEAI listed in est. 48 hrs",
+      "VAT & SEAI fee included",
+      "Open 7 days, Mon to Sun"
+    ],
+    "stats": [
+      "Covering [EircodePhrase]",
+      "Appointments every day of the week",
+      "Typical turnaround after survey",
+      "Apartment estimates start at"
+    ],
+    "areas_h2": "BER Surveys in [Area] and Nearby",
+    "areas_intro": "Select a local area below to view its location on the map. Include your full Eircode in your enquiry so we can confirm the address and give you an accurate estimate.",
+    "landmarks_h2": "Landmarks in and Around [Area]",
+    "landmarks_intro": "Use the Street View photos to look around the locality.",
+    "landmarks_captions": [
+      "A recognisable landmark in [Area], it is useful for giving directions to your home on survey day. The Street View photo above shows the streets around it so you can point out your road, entrance or parking spot with ease.",
+      "This landmark sits close to the residential streets we cover across [Area]. Look around the image above to familiarise yourself with the approach before your appointment."
+    ],
+    "how_h2": "Your BER Certificate in Four Steps",
+    "steps": [
+      {
+        "h": "Request your quote",
+        "p": "Share your Eircode, property type and preferred appointment time through the online form. An estimated price is displayed immediately, and we confirm the final quotation before your booking is finalised."
+      },
+      {
+        "h": "Confirm your appointment",
+        "p": "Select a day and time from Monday to Sunday. Appointments are usually available within 2-3 days, including early morning and evening slots where possible."
+      },
+      {
+        "h": "On-site survey (1-2 hours)",
+        "p": "A qualified member of our team attends your property and records the construction, insulation, windows, heating and ventilation. The visit takes around 1-2 hours, and clear access to the attic hatch, boiler and any extensions is appreciated."
+      },
+      {
+        "h": "Certificate published on the SEAI register",
+        "p": "Your BER Certificate and Advisory Report are published on the SEAI register, usually within an estimated 48 hours. We send you the documents ready to forward to your solicitor, agent, lender or grant adviser."
+      }
+    ],
+    "what_h2": "BER Explained: What It Is and Why It Matters",
+    "what_intro": "A BER, or Building Energy Rating, measures how energy-efficient a property is on a scale from A0 (most efficient) to G (least efficient). New certificates issued since 24 May 2026 use the eight-band A0-G scale. A BER is a legal requirement when selling or renting a property in Ireland, and it is also required for many SEAI home energy grants. To arrange a building energy rating in [Area] or a BER certificate in [Area] for a sale, letting or grant, send us your Eircode and property type to get started.",
+    "what_bullets": [
+      "Mandatory for property sales and lettings in Ireland",
+      "Valid for up to 10 years",
+      "Includes an Advisory Report on possible improvements",
+      "Required for many SEAI grant applications"
+    ],
+    "what_cta": "Book your [Area] BER online →",
+    "pricing_h2": "BER Certificate Prices in [Area]",
+    "pricing_intro": "Our estimates cover the survey, the BER Certificate, the Advisory Report, VAT and publication on the SEAI register. The BER cert price in [Area] depends on the property's size and type: apartments from ~€150, houses of up to 3 bedrooms from ~€180 and homes with 4+ bedrooms from ~€220. The final BER assessment cost in [Area] is agreed before booking, so there are no surprise charges and no travel or parking fees. If you are looking for a cheap BER cert in [Area], compare what is included as well as the headline figure.",
+    "why_h2": "Why Choose Our BER Team for [Area]?",
+    "why_cards": [
+      {
+        "icon": "check",
+        "h": "Registered and insured",
+        "p": "We are SEAI-registered and fully insured. Every survey is carried out by a qualified member of our team, and your certificate is published on the official SEAI register for solicitors, agents, lenders and grant schemes to verify."
+      },
+      {
+        "icon": "pin",
+        "h": "Local coverage",
+        "p": "Homes throughout [Area] and [EircodePhrase] are part of our regular workload, from older terraces to new apartment developments. Tell us about entry, keys or parking when booking and we will plan accordingly."
+      },
+      {
+        "icon": "bolt",
+        "h": "Fast, predictable turnaround",
+        "p": "Surveys take 1-2 hours on site, and most certificates are published within an estimated 48 hours. Appointments are usually available within 2-3 days, Monday to Sunday."
+      },
+      {
+        "icon": "euro",
+        "h": "Transparent estimates",
+        "p": "Your estimate includes VAT and SEAI publication and is confirmed with you before booking. There are no call-out charges, travel fees or parking fees in [Area]."
+      },
+      {
+        "icon": "home",
+        "h": "Grant and green mortgage experience",
+        "p": "We complete pre-works and post-works BERs for SEAI Better Energy Homes and One Stop Shop grants, and provide the BER documentation needed for green mortgage applications."
+      },
+      {
+        "icon": "clock",
+        "h": "Flexible appointment times",
+        "p": "Choose an early morning, daytime or evening visit any day from Monday to Sunday. Most appointments can be arranged within 2-3 days of your enquiry."
+      }
+    ],
+    "local_guide_h2": "Practical Advice for [Area] Homeowners",
+    "local_copy": [
+      {
+        "h": "Older houses with solid walls",
+        "p": "In older homes, walls may be solid rather than cavity-built, and windows may have been upgraded in stages. If you have receipts or specifications for insulation, glazing or heating work, keep them handy so the survey can reflect the improvements accurately."
+      },
+      {
+        "h": "Apartments and shared buildings",
+        "p": "If your apartment is in a managed block, check ahead how the surveyor will get access to the common areas, meter room or roof space, and whether the heating comes from your own boiler or a shared system. A quick call to the building manager can save a second visit."
+      }
+    ],
+    "faq_h2": "BER Certificate FAQs for [Area] Homeowners",
+    "faqs": [
+      [
+        "How much is a BER cert in [Area] for a house or apartment?",
+        "As a guide, an apartment is estimated at €150, a house of up to 3 bedrooms at €180 and a larger home with 4+ bedrooms at €220, including VAT and SEAI publication. The BER cert cost in [Area] is confirmed before you book, and the BER cert price in [Area] is agreed upfront, so the figure you approve is the figure you pay. There are no travel or parking charges."
+      ],
+      [
+        "When do I need a BER cert for selling [Area]?",
+        "A BER cert for selling in [Area] is needed before the property is advertised, and the BER rating must appear in the advertisement. It remains valid for up to 10 years. If a valid certificate already exists for the home you may be able to reuse it; otherwise, book early so the sale is not delayed."
+      ],
+      [
+        "Is a BER cert for renting [Area] required?",
+        "Yes. A valid BER cert for renting in [Area] is required before a property is advertised to let, and the rating must be shown in the letting advertisement. We can arrange the visit around an existing tenant and work Monday to Sunday, with certificates usually published within an estimated 48 hours."
+      ],
+      [
+        "Can you provide a BER cert for SEAI grant [Area] work?",
+        "Yes. SEAI home energy grant schemes usually require a pre-works BER and a post-works BER, so a BER cert for SEAI grant in [Area] projects is needed at both stages. We carry out both surveys for Better Energy Homes and One Stop Shop works and publish the results on the SEAI register."
+      ],
+      [
+        "Do you cover a BER cert for apartment [Area], a BER cert for house [Area] and commercial property?",
+        "Yes. We provide a BER cert for apartment in [Area], a BER cert for house in [Area] and a BER cert for commercial property in [Area] on request. Residential prices start at an estimated €150 for apartments, €180 for houses up to 3 bedrooms and €220 for homes with 4+ bedrooms; commercial BERs are quoted individually based on the size and use of the premises."
+      ],
+      [
+        "Is a BER cert for new build [Area] required?",
+        "A BER cert for new build in [Area] is required before the home is occupied for the first time. Sellers and landlords also need a valid BER, as do many SEAI grant applicants and green mortgage borrowers. Certificates issued since 24 May 2026 use the eight-band A0-G scale."
+      ],
+      [
+        "Can I book a same day BER cert [Area]?",
+        "Most appointments are offered within 2-3 days, so a same day BER cert in [Area] cannot be guaranteed. If you have an urgent deadline, call us and we will check availability straight away. The survey takes 1-2 hours and certificates are typically published within an estimated 48 hours."
+      ],
+      [
+        "What upgrades make the biggest difference to the BER rating in [Area]?",
+        "Insulation is usually the first step (attic and walls), followed by draught-proofing, upgraded windows and doors, and a more efficient heating system. Your Advisory Report sets out the measures that would most improve the BER rating in [Area], and a post-works BER will show the gain once the work is complete."
+      ],
+      [
+        "How do I judge BER cert [Area] reviews?",
+        "When reading BER cert [Area] reviews, look beyond the star rating to what was included: a price confirmed before booking, SEAI registration and insurance, and a certificate published promptly. We do not display reviews here, but every booking includes a SEAI-registered, fully insured team, the BER Certificate and Advisory Report, VAT and SEAI publication, and no travel or parking charges."
+      ]
+    ],
+    "coverage_h2": "BER Cert Coverage in [Area]",
+    "coverage_intro": "Our SEAI-registered team provides BER certs in [Area] for houses, apartments and duplexes throughout the area. A BER cert [Eircode1] is simple to book online. Send your full postcode with your details, and we will confirm the earliest suitable time. The same applies if you are looking for a BER cert [Eircode2] for a larger or older property; both come from the same local team. Searching for a BER cert [AreaCounty]? You have come to the right place.",
+    "cta_h2": "Book Your [Area] BER Certificate",
+    "cta_p": "Send your Eircode and property type for a confirmed estimate, or call 01 946 2180 Monday to Sunday to speak directly with the team. We will confirm your appointment and price before you book.",
+    "footer_blurb": "Sean & the team provide SEAI-registered BER assessments throughout [Area], with every survey completed by a qualified member of the team."
+  }
+}

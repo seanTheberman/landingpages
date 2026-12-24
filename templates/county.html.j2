@@ -73,7 +73,14 @@
     <div class="hero-grid">
       <div>
         <span class="eyebrow">{{ c.county_label }} · {{ c.province }}</span>
-        <h1>Book your BER assessment in <em>{{ c.name }}</em> today</h1>
+        {% if c.page_copy %}<h1>{{ c.page_copy.hero_h1_before }}<em>{{ c.name }}</em>{{ c.page_copy.hero_h1_after }}</h1>
+        <p class="lead">{{ c.page_copy.hero_lead_1 }}</p>
+        <p class="lead">{{ c.page_copy.hero_lead_2 }}</p>
+        <ul class="hero-ticks">
+          {% for bullet in c.page_copy.hero_bullets %}<li><span class="tick">✓</span>{{ bullet }}</li>
+          {% endfor %}
+        </ul>
+        {%- else %}<h1>Book your BER assessment in <em>{{ c.name }}</em> today</h1>
         <p class="lead"><b>Sean &amp; the team.</b> Our team of SEAI-registered assessors carries out BER assessments for homes in {{ c.name }}. Book with us if you're selling, letting, applying for a home energy upgrade grant or looking for a green mortgage.</p>
         <p class="lead">{{ c.hero_lead }}</p>
         <ul class="hero-ticks">
@@ -81,7 +88,7 @@
           <li><span class="tick">✓</span>Certs in est. 48 hours</li>
           <li><span class="tick">✓</span>{{ c.travel_tick }}</li>
           <li><span class="tick">✓</span>Open Monday to Sunday</li>
-        </ul>
+        </ul>{% endif %}
         <div class="hero-cta">
           <a href="#quote" class="btn btn-primary">Get My Free Quote →</a>
           <a href="tel:{{ c.phone_tel }}" class="btn btn-ghost">{{ icon("phone") }} {{ c.phone_display }}</a>
@@ -143,10 +150,10 @@
 
 <section class="stats" aria-label="Key figures">
   <div class="container">
-    {% if c.landmarks %}<div><b>{{ c.eircodes|map(attribute=0)|join(' / ') }}</b><span>{{ c.name }} Eircode area{% if c.eircodes|length > 1 %}s{% endif %}</span></div>
-    <div><b>7 days</b><span>Monday to Sunday</span></div>
-    <div><b>est. 48 hrs</b><span>Typical cert turnaround</span></div>
-    <div><b>~€{{ c.prices.apartment }}</b><span>Estimated starting price for apartments</span></div>
+    {% if c.landmarks %}<div><b>{{ c.eircodes|map(attribute=0)|join(' / ') }}</b><span>{{ c.page_copy.stats[0] if c.page_copy else (c.name ~ ' Eircode area' ~ ('s' if c.eircodes|length > 1 else '')) }}</span></div>
+    <div><b>7 days</b><span>{{ c.page_copy.stats[1] if c.page_copy else 'Monday to Sunday' }}</span></div>
+    <div><b>est. 48 hrs</b><span>{{ c.page_copy.stats[2] if c.page_copy else 'Typical cert turnaround' }}</span></div>
+    <div><b>~€{{ c.prices.apartment }}</b><span>{{ c.page_copy.stats[3] if c.page_copy else 'Estimated starting price for apartments' }}</span></div>
     {%- else %}<div><b>{{ c.stats.completed }}</b><span>BERs completed in {{ c.stats_scope }}</span></div>
     <div><b>est. 48 hrs</b><span>Average cert turnaround</span></div>
     <div><b>{{ c.stats.areas }}</b><span>{{ c.name }} {{ c.area_plural }} covered</span></div>
@@ -158,8 +165,8 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Areas we cover</span>
-      <h2>BER Assessments Across All of {{ c.county_label }}</h2>
-      <p>{{ c.areas_intro }}</p>
+      <h2>{{ c.page_copy.areas_h2 if c.page_copy else ('BER Assessments Across All of ' ~ c.county_label) }}</h2>
+      <p>{{ c.page_copy.areas_intro if c.page_copy else c.areas_intro }}</p>
     </div>
     <div class="map-wrap">
       <div id="map" role="region" aria-label="Map of BER service areas in {{ c.county_label }}"></div>
@@ -177,8 +184,8 @@
     <section id="landmarks" aria-labelledby="landmark-title">
       <div class="section-head">
         <span class="eyebrow">Local landmarks</span>
-        <h2 id="landmark-title">Explore {{ c.name }}</h2>
-        <p>Drag a photo to look around in Google Street View.</p>
+        <h2 id="landmark-title">{{ c.page_copy.landmarks_h2 if c.page_copy else ('Explore ' ~ c.name) }}</h2>
+        <p>{{ c.page_copy.landmarks_intro if c.page_copy else 'Drag a photo to look around in Google Street View.' }}</p>
       </div>
       <div class="landmark-grid">
         {%- for item in c.landmarks %}
@@ -204,13 +211,14 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">How it works</span>
-      <h2>Your {{ c.name }} BER Cert in 4 Simple Steps</h2>
+      <h2>{{ c.page_copy.how_h2 if c.page_copy else ('Your ' ~ c.name ~ ' BER Cert in 4 Simple Steps') }}</h2>
     </div>
     <div class="steps">
-      <div class="step"><h3>Send us your details</h3><p>Tell us your property type and location in {{ c.name }}. You get an estimated price instantly, with no hidden fees. We confirm the final price before booking.</p></div>
+      {% if c.page_copy %}{% for step in c.page_copy.steps %}<div class="step"><h3>{{ step.h }}</h3><p>{{ step.p }}</p></div>
+      {% endfor %}{% else %}<div class="step"><h3>Send us your details</h3><p>Tell us your property type and location in {{ c.name }}. You get an estimated price instantly, with no hidden fees. We confirm the final price before booking.</p></div>
       <div class="step"><h3>Pick a time</h3><p>Choose any day from Monday to Sunday, at a time that suits you. Usually within 2-3 days.</p></div>
       <div class="step"><h3>Home survey</h3><p>Your assessor visits your home for 1-2 hours to inspect insulation, windows, heating and ventilation.</p></div>
-      <div class="step"><h3>Get your BER</h3><p>Your BER Certificate and Advisory Report are published on the SEAI register, typically within an estimated 48 hours.</p></div>
+      <div class="step"><h3>Get your BER</h3><p>Your BER Certificate and Advisory Report are published on the SEAI register, typically within an estimated 48 hours.</p></div>{% endif %}
     </div>
   </div>
 </section>
@@ -219,7 +227,14 @@
   <div class="container ber-grid">
     <div class="ber-copy">
       <span class="eyebrow">What is a BER?</span>
-      <h2>Understanding Your Building Energy Rating</h2>
+      {% if c.page_copy %}<h2>{{ c.page_copy.what_h2 }}</h2>
+      <p>{{ c.page_copy.what_intro }}</p>
+      <ul>
+        {% for item in c.page_copy.what_bullets %}<li>{{ item }}</li>
+        {% endfor %}
+      </ul>
+      <a href="#quote" class="btn btn-primary">{{ c.page_copy.what_cta }}</a>
+      {%- else %}<h2>Understanding Your Building Energy Rating</h2>
       <p>A BER (Building Energy Rating) Certificate rates your home's energy performance on a scale from <b>A0</b> (most efficient, no fossil fuels) to <b>G</b> (least efficient), on the simplified 8-band scale introduced on 24 May 2026. It is legally required in Ireland whenever a property is sold or rented, and is often needed for SEAI home energy grants.</p>
       <ul>
         <li>Mandatory for selling or renting in Ireland</li>
@@ -227,7 +242,7 @@
         <li>Includes an Advisory Report with upgrade recommendations</li>
         <li>Needed for many SEAI retrofit grants</li>
       </ul>
-      <a href="#quote" class="btn btn-primary">Book your {{ c.name }} BER →</a>
+      <a href="#quote" class="btn btn-primary">Book your {{ c.name }} BER →</a>{% endif %}
     </div>
     <div class="scale" aria-label="New BER rating scale A0 to G">
       <p class="scale-note"><b>New BER scale since 24 May 2026</b> · 8 bands, down from 15</p>
@@ -241,8 +256,8 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Transparent pricing</span>
-      <h2>BER Cert Prices in {{ c.name }}</h2>
-      <p><strong>All prices are estimates</strong> including VAT and SEAI publication. Every home is different, so your exact price is always confirmed with you before booking. No surprises, no hidden fees. {{ c.pricing_note }}</p>
+      <h2>{{ c.page_copy.pricing_h2 if c.page_copy else ('BER Cert Prices in ' ~ c.name) }}</h2>
+      <p>{% if c.page_copy %}{{ c.page_copy.pricing_intro }}{% else %}<strong>All prices are estimates</strong> including VAT and SEAI publication. Every home is different, so your exact price is always confirmed with you before booking. No surprises, no hidden fees. {{ c.pricing_note }}{% endif %}</p>
     </div>
     <div class="pricing">
       <div class="plan">
@@ -275,15 +290,16 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Why book with us</span>
-      <h2>Sean &amp; the team, your local {{ c.name }} BER assessors</h2>
+      <h2>{{ c.page_copy.why_h2 if c.page_copy else ('Sean & the team, your local ' ~ c.name ~ ' BER assessors') }}</h2>
     </div>
     <div class="why">
-      <div class="why-card"><div class="ic">{{ icon("pin", 24, "#0b8a4a") }}</div><h3>Truly local</h3><p>{{ c.why_local }}</p></div>
+      {% if c.page_copy %}{% for card in c.page_copy.why_cards %}<div class="why-card"><div class="ic">{{ icon(card.icon, 24, "#0b8a4a") }}</div><h3>{{ card.h }}</h3><p>{{ card.p }}</p></div>
+      {% endfor %}{% else %}<div class="why-card"><div class="ic">{{ icon("pin", 24, "#0b8a4a") }}</div><h3>Truly local</h3><p>{{ c.why_local }}</p></div>
       <div class="why-card"><div class="ic">{{ icon("check", 24, "#0b8a4a") }}</div><h3>SEAI registered</h3><p>Every assessor on the team is registered with the Sustainable Energy Authority of Ireland and fully insured, so your cert is always valid and accepted.</p></div>
       <div class="why-card"><div class="ic">{{ icon("bolt", 24, "#0b8a4a") }}</div><h3>Fast turnaround</h3><p>Most {{ c.name }} BER Certs are published within an estimated 48 hours, ideal when your sale or letting is on a deadline.</p></div>
       <div class="why-card"><div class="ic">{{ icon("euro", 24, "#0b8a4a") }}</div><h3>Estimated, fair prices</h3><p>Clear estimated pricing with no surprise travel or admin fees, wherever you are in {{ c.short }}.</p></div>
       <div class="why-card"><div class="ic">{{ icon("home", 24, "#0b8a4a") }}</div><h3>Grant support</h3><p>Pre- and post-works BERs for SEAI Better Energy Homes and One Stop Shop grants, plus green mortgage paperwork too.</p></div>
-      <div class="why-card"><div class="ic">{{ icon("clock", 24, "#0b8a4a") }}</div><h3>Flexible times</h3><p>Open Monday to Sunday, with early morning and evening appointments to fit around work and viewings.</p></div>
+      <div class="why-card"><div class="ic">{{ icon("clock", 24, "#0b8a4a") }}</div><h3>Flexible times</h3><p>Open Monday to Sunday, with early morning and evening appointments to fit around work and viewings.</p></div>{% endif %}
     </div>
   </div>
 </section>
@@ -291,7 +307,7 @@
 <section class="section bg-soft">
   <div class="container local-copy">
     <span class="eyebrow" style="display:table;margin:0 auto 1rem">Local guide</span>
-    <h2>BER Certificates in {{ c.county_label }}: What You Need to Know</h2>
+    <h2>{{ c.page_copy.local_guide_h2 if c.page_copy else ('BER Certificates in ' ~ c.county_label ~ ': What You Need to Know') }}</h2>
     {% for block in c.local_copy %}<h3>{{ block.h }}</h3>
     <p>{{ block.p }}</p>
     {% endfor %}
@@ -317,7 +333,7 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">FAQ</span>
-      <h2>Frequently Asked Questions about BER Certs in {{ c.name }}</h2>
+      <h2>{{ c.page_copy.faq_h2 if c.page_copy else ('Frequently Asked Questions about BER Certs in ' ~ c.name) }}</h2>
     </div>
     <div class="faq">
       {% for q, a in faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>
@@ -330,8 +346,8 @@
   <div class="container">
     <div class="section-head">
       <span class="eyebrow">Local coverage</span>
-      <h2>{{ c.towns_heading }}</h2>
-      <p>{{ c.towns_intro }}</p>
+      <h2>{{ c.page_copy.coverage_h2 if c.page_copy else c.towns_heading }}</h2>
+      <p>{{ c.page_copy.coverage_intro if c.page_copy else c.towns_intro }}</p>
     </div>
     <nav class="counties towns-grid" aria-label="BER Cert by area in {{ c.name }}">
       {% for t in c.all_towns %}<a href="#quote" data-town="{{ t }}">BER Cert {{ t }}</a>
@@ -364,8 +380,8 @@
 <section class="container">
   <div class="cta-band">
     <div>
-      <h2>Need a BER Cert in {{ c.name }}?</h2>
-      <p>Send us your details. It takes under 60 seconds.</p>
+      <h2>{{ c.page_copy.cta_h2 if c.page_copy else ('Need a BER Cert in ' ~ c.name ~ '?') }}</h2>
+      <p>{{ c.page_copy.cta_p if c.page_copy else 'Send us your details. It takes under 60 seconds.' }}</p>
     </div>
     <a href="#quote" class="btn">Get My Free Quote →</a>
   </div>
@@ -377,7 +393,7 @@
     <div class="cols">
       <div>
         <a href="/" class="logo" style="color:#fff;margin-bottom:1rem"><span class="logo-mark">BER</span>{{ c.name }}</a>
-        <p>Sean &amp; the team: SEAI-registered BER assessors covering {{ c.name }}{% if not c.landmarks %} and the rest of Ireland{% endif %}. Every assessment is carried out by a qualified member of the team.</p>
+        <p>{% if c.page_copy %}{{ c.page_copy.footer_blurb }}{% else %}Sean &amp; the team: SEAI-registered BER assessors covering {{ c.name }}{% if not c.landmarks %} and the rest of Ireland{% endif %}. Every assessment is carried out by a qualified member of the team.{% endif %}</p>
       </div>
       <div><h3 class="foot-h">{{ c.name }} areas</h3>{% for t in c.footer_areas %}<a href="#quote" data-town="{{ t }}">{{ t }}</a>{% endfor %}</div>
       {% if c.landmarks %}<div><h3 class="foot-h">Explore {{ c.name }}</h3><a href="#areas">Coverage map</a><a href="#landmarks">Local landmarks</a><a href="#pricing">BER prices</a><a href="#faq">FAQs</a></div>

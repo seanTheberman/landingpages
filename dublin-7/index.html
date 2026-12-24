@@ -10,8 +10,8 @@
 <!-- Geo targeting -->
 <meta name="geo.region" content="IE-D">
 <meta name="geo.placename" content="Dublin 7">
-<meta name="geo.position" content="53.354560000000006;-6.2841">
-<meta name="ICBM" content="53.354560000000006, -6.2841">
+<meta name="geo.position" content="53.35455999999999;-6.2841000000000005">
+<meta name="ICBM" content="53.35455999999999, -6.2841000000000005">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
@@ -208,9 +208,10 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 @media(max-width:600px){.provinces{grid-template-columns:1fr}}
 /* CTA + footer */
 .cta-band{background:linear-gradient(120deg,var(--green-d),var(--green) 60%,#3fae5f);color:#fff;border-radius:26px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta-band>div{flex:1 1 320px;min-width:0}
 .cta-band h2{color:#fff;margin:0}
 .cta-band p{opacity:.9}
-.cta-band .btn{background:#fff;color:var(--green-d)}
+.cta-band .btn{background:#fff;color:var(--green-d);flex:none;white-space:nowrap}
 footer{background:var(--ink);color:#b9cfc3;padding:60px 0 30px;margin-top:90px;font-size:.92rem}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:40px}
 footer .foot-h{color:#fff;margin-bottom:1rem}
@@ -284,8 +285,8 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 53.354560000000006,
-        "longitude": -6.2841
+        "latitude": 53.35455999999999,
+        "longitude": -6.2841000000000005
       },
       "areaServed": [
         {
@@ -850,7 +851,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
 </div>
 
 <script src="/dublin/boundary.js" defer></script>
-<script>window.PAGE = {"center": [53.354560000000006, -6.2841], "zoom": 13, "focusZoom": 15, "fitTowns": true, "countyName": "Dublin 7", "leadEndpoint": "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead", "mapTowns": [["Smithfield", 53.3478, -6.2785], ["Stoneybatter", 53.352, -6.284], ["Phibsborough", 53.36, -6.273], ["Cabra", 53.364, -6.295], ["Arbour Hill", 53.349, -6.29]]};</script>
+<script>window.PAGE = {"center": [53.35455999999999, -6.2841000000000005], "zoom": 13, "focusZoom": 15, "fitTowns": true, "countyName": "Dublin 7", "leadEndpoint": "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead", "mapTowns": [["Smithfield", 53.3478, -6.2785], ["Stoneybatter", 53.352, -6.284], ["Phibsborough", 53.36, -6.273], ["Cabra", 53.364, -6.295], ["Arbour Hill", 53.349, -6.29]]};</script>
 <script src="/assets/map.js" defer></script>
 </body>
 </html>

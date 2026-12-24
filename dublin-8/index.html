@@ -10,8 +10,8 @@
 <!-- Geo targeting -->
 <meta name="geo.region" content="IE-D">
 <meta name="geo.placename" content="Dublin 8">
-<meta name="geo.position" content="53.338285714285725;-6.295142857142857">
-<meta name="ICBM" content="53.338285714285725, -6.295142857142857">
+<meta name="geo.position" content="53.33828571428571;-6.295142857142857">
+<meta name="ICBM" content="53.33828571428571, -6.295142857142857">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
@@ -208,9 +208,10 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 @media(max-width:600px){.provinces{grid-template-columns:1fr}}
 /* CTA + footer */
 .cta-band{background:linear-gradient(120deg,var(--green-d),var(--green) 60%,#3fae5f);color:#fff;border-radius:26px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta-band>div{flex:1 1 320px;min-width:0}
 .cta-band h2{color:#fff;margin:0}
 .cta-band p{opacity:.9}
-.cta-band .btn{background:#fff;color:var(--green-d)}
+.cta-band .btn{background:#fff;color:var(--green-d);flex:none;white-space:nowrap}
 footer{background:var(--ink);color:#b9cfc3;padding:60px 0 30px;margin-top:90px;font-size:.92rem}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:40px}
 footer .foot-h{color:#fff;margin-bottom:1rem}
@@ -284,7 +285,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 53.338285714285725,
+        "latitude": 53.33828571428571,
         "longitude": -6.295142857142857
       },
       "areaServed": [
@@ -860,7 +861,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
 </div>
 
 <script src="/dublin/boundary.js" defer></script>
-<script>window.PAGE = {"center": [53.338285714285725, -6.295142857142857], "zoom": 13, "focusZoom": 15, "fitTowns": true, "countyName": "Dublin 8", "leadEndpoint": "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead", "mapTowns": [["Kilmainham", 53.342, -6.307], ["Inchicore", 53.339, -6.32], ["Portobello", 53.331, -6.266], ["The Liberties", 53.341, -6.278], ["Rialto", 53.336, -6.295], ["Islandbridge", 53.346, -6.31], ["Dolphin's Barn", 53.333, -6.29]]};</script>
+<script>window.PAGE = {"center": [53.33828571428571, -6.295142857142857], "zoom": 13, "focusZoom": 15, "fitTowns": true, "countyName": "Dublin 8", "leadEndpoint": "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead", "mapTowns": [["Kilmainham", 53.342, -6.307], ["Inchicore", 53.339, -6.32], ["Portobello", 53.331, -6.266], ["The Liberties", 53.341, -6.278], ["Rialto", 53.336, -6.295], ["Islandbridge", 53.346, -6.31], ["Dolphin's Barn", 53.333, -6.29]]};</script>
 <script src="/assets/map.js" defer></script>
 </body>
 </html>

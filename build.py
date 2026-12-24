@@ -4,6 +4,7 @@
 Usage: pip install jinja2 && python3 build.py
 Reads service, county, district and zone profiles plus domains.json.
 """
+import copy
 import datetime
 import json
 import pathlib
@@ -162,17 +163,57 @@ def district_pages(county, districts, zones):
                 "zoom": 16 if "num" not in d else 13,
                 "focus_zoom": 17 if "num" not in d else 15,
                 "nearby": [], "reviews": [], "boundary_slug": None,
+                "copy_version": d.get("copy_version"),
             })
         pages[c["slug"]] = c
     return pages
+
+
+def resolve_copy(c, copy_versions):
+    """Apply the assigned copy version and expand [Area], [Eircode], and [County] placeholders."""
+    ver = c.get("copy_version")
+    if not ver:
+        return None
+    tpl_copy = copy.deepcopy(copy_versions[str(ver)])
+    area = c["name"]
+    codes = [e[0] for e in c["eircodes"]]
+    e1 = codes[0]
+    e2 = codes[1] if len(codes) > 1 else codes[0]
+    elist = " and ".join(codes) if len(codes) > 1 else codes[0]
+    ephrase = f"Eircodes {elist}" if len(codes) > 1 else f"Eircode {elist}"
+    area_county = area if (area == "Cork City" or "Dublin" in area) else f"{area} Dublin"
+    repl = {
+        "[Area]": area,
+        "[Eircode1]": e1,
+        "[Eircode2]": e2,
+        "[EircodeList]": elist,
+        "[EircodePhrase]": ephrase,
+        "[AreaCounty]": area_county,
+    }
+
+    def sub(val):
+        if isinstance(val, str):
+            for k, v in repl.items():
+                val = val.replace(k, v)
+            if "[" in val or "]" in val:
+                raise ValueError(f"Unresolved placeholder in {c['slug']}: {val}")
+            return val
+        if isinstance(val, list):
+            return [sub(x) for x in val]
+        if isinstance(val, dict):
+            return {k: sub(v) for k, v in val.items()}
+        return val
+
+    return sub(tpl_copy)
 
 
 def main():
     domains_cfg = json.loads((ROOT / "domains.json").read_text())["counties"]
     service = json.loads((ROOT / "service.json").read_text())
     data = ROOT / "data"
+    copy_versions = json.loads((data / "copy_versions.json").read_text())
     counties = {p.stem: {**service, **json.loads(p.read_text())}
-                for p in sorted(data.glob("*.json"))}
+                for p in sorted(data.glob("*.json")) if p.stem != "copy_versions"}
     pages = {slug: c for slug, c in counties.items() if not c.get("zones_only")}
     for slug, county in counties.items():
         districts = data / "districts" / f"{slug}.json"
@@ -207,9 +248,19 @@ def main():
         c.setdefault("boundary_slug", slug)
         c.setdefault("stats_scope", c["name"])
         c.setdefault("nearby_heading", "Nearby counties")
+        resolved_copy = resolve_copy(c, copy_versions)
+        c["page_copy"] = resolved_copy
+        if resolved_copy:
+            c["local_copy"] = resolved_copy["local_copy"]
+            c["landmarks"] = [
+                {**lm, "caption": resolved_copy["landmarks_captions"][idx]}
+                for idx, lm in enumerate(c["landmarks"])
+            ]
+            faqs = [(q, a) for q, a in resolved_copy["faqs"]]
+        else:
+            faqs = faqs_for(c)
         canonical = canonical_for(slug)
         brand = f"BER {c['name']}"
-        faqs = faqs_for(c)
         page_js = json.dumps({
             "center": c["center"], "zoom": c["zoom"], "focusZoom": c["focus_zoom"], "fitTowns": c.get("fit_towns", False),
             "countyName": c["name"], "leadEndpoint": LEAD_ENDPOINT, "mapTowns": c["map_towns"],

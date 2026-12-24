@@ -10,8 +10,8 @@
 <!-- Geo targeting -->
 <meta name="geo.region" content="IE-D">
 <meta name="geo.placename" content="Dublin 6W">
-<meta name="geo.position" content="53.311249999999994;-6.293">
-<meta name="ICBM" content="53.311249999999994, -6.293">
+<meta name="geo.position" content="53.31125;-6.293">
+<meta name="ICBM" content="53.31125, -6.293">
 
 <!-- Open Graph / Twitter -->
 <meta property="og:type" content="website">
@@ -208,9 +208,10 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 @media(max-width:600px){.provinces{grid-template-columns:1fr}}
 /* CTA + footer */
 .cta-band{background:linear-gradient(120deg,var(--green-d),var(--green) 60%,#3fae5f);color:#fff;border-radius:26px;padding:56px;display:flex;justify-content:space-between;align-items:center;gap:2rem;flex-wrap:wrap}
+.cta-band>div{flex:1 1 320px;min-width:0}
 .cta-band h2{color:#fff;margin:0}
 .cta-band p{opacity:.9}
-.cta-band .btn{background:#fff;color:var(--green-d)}
+.cta-band .btn{background:#fff;color:var(--green-d);flex:none;white-space:nowrap}
 footer{background:var(--ink);color:#b9cfc3;padding:60px 0 30px;margin-top:90px;font-size:.92rem}
 footer .cols{display:grid;grid-template-columns:2fr 1fr 1fr 1fr;gap:30px;margin-bottom:40px}
 footer .foot-h{color:#fff;margin-bottom:1rem}
@@ -284,7 +285,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
       },
       "geo": {
         "@type": "GeoCoordinates",
-        "latitude": 53.311249999999994,
+        "latitude": 53.31125,
         "longitude": -6.293
       },
       "areaServed": [
@@ -845,7 +846,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
 </div>
 
 <script src="/dublin/boundary.js" defer></script>
-<script>window.PAGE = {"center": [53.311249999999994, -6.293], "zoom": 13, "focusZoom": 15, "fitTowns": true, "countyName": "Dublin 6W", "leadEndpoint": "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead", "mapTowns": [["Terenure", 53.309, -6.283], ["Templeogue", 53.295, -6.31], ["Kimmage", 53.315, -6.3], ["Harold's Cross", 53.326, -6.279]]};</script>
+<script>window.PAGE = {"center": [53.31125, -6.293], "zoom": 13, "focusZoom": 15, "fitTowns": true, "countyName": "Dublin 6W", "leadEndpoint": "https://srvcwpnqjyhnhyeflraj.supabase.co/functions/v1/ber-lead", "mapTowns": [["Terenure", 53.309, -6.283], ["Templeogue", 53.295, -6.31], ["Kimmage", 53.315, -6.3], ["Harold's Cross", 53.326, -6.279]]};</script>
 <script src="/assets/map.js" defer></script>
 </body>
 </html>
