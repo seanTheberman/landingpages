@@ -214,6 +214,11 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 .province a:hover{background:var(--green-l);color:var(--green)}
 .province a.current{background:var(--green);color:#fff;font-weight:700}
 .towns-grid a{font-size:.88rem;font-weight:500}
+.nearby-note{text-align:center;color:var(--muted);font-size:.95rem;margin:-24px auto 18px}
+.counties.domain-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.counties.domain-links a{white-space:nowrap;padding:.7rem 1.15rem;text-align:center;flex:0 1 auto}
+.kw-link{color:var(--green);font-weight:600;text-decoration:underline;text-decoration-color:rgba(10,122,65,.35);text-underline-offset:3px}
+.kw-link:hover{text-decoration-color:var(--green)}
 @media(max-width:960px){.provinces{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.provinces{grid-template-columns:1fr}}
 /* CTA + footer */
@@ -485,7 +490,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
       <div>
         <span class="eyebrow">Balbriggan · County Dublin</span>
         <h1>Book a BER Assessment in <em>Balbriggan</em> with Our SEAI Team</h1>
-        <p class="lead">Need a BER cert in Balbriggan? Our SEAI-registered, fully insured team carries out the survey, prepares your BER Certificate and Advisory Report, and publishes the result on the SEAI register. We work with homeowners, landlords and buyers on sales, lettings, SEAI grants and green mortgages.</p>
+        <p class="lead">Need a <a class="kw-link" href="https://www.theberman.eu/">BER cert in Balbriggan</a>? Our SEAI-registered, fully insured team carries out the survey, prepares your BER Certificate and Advisory Report, and publishes the result on the SEAI register. We work with homeowners, landlords and buyers on sales, lettings, SEAI grants and green mortgages.</p>
         <p class="lead">We survey houses, duplexes and apartments across Balbriggan and the surrounding Eircode K32. Send your property details and full Eircode for a BER assessment in Balbriggan; your price is confirmed before booking and there are no travel or parking charges.</p>
         <ul class="hero-ticks">
           <li><span class="tick">✓</span>SEAI-registered surveyors</li>
@@ -635,7 +640,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
     <div class="ber-copy">
       <span class="eyebrow">What is a BER?</span>
       <h2>BER Explained: What It Is and Why It Matters</h2>
-      <p>A BER, or Building Energy Rating, measures how energy-efficient a property is on a scale from A0 (most efficient) to G (least efficient). New certificates issued since 24 May 2026 use the eight-band A0-G scale. A BER is a legal requirement when selling or renting a property in Ireland, and it is also required for many SEAI home energy grants. To arrange a building energy rating in Balbriggan or a BER certificate in Balbriggan for a sale, letting or grant, send us your Eircode and property type to get started.</p>
+      <p>A BER, or <a class="kw-link" href="https://www.theberman.eu/">Building Energy Rating</a>, measures how energy-efficient a property is on a scale from A0 (most efficient) to G (least efficient). New certificates issued since 24 May 2026 use the eight-band A0-G scale. A BER is a legal requirement when selling or renting a property in Ireland, and it is also required for many SEAI home energy grants. To arrange a building energy rating in Balbriggan or a BER certificate in Balbriggan for a sale, letting or grant, send us your Eircode and property type to get started.</p>
       <ul>
         <li>Mandatory for property sales and lettings in Ireland</li>
         <li>Valid for up to 10 years</li>
@@ -750,13 +755,15 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
     <div class="section-head">
       <span class="eyebrow">Local coverage</span>
       <h2>BER Cert Coverage in Balbriggan</h2>
-      <p>Our SEAI-registered team provides BER certs in Balbriggan for houses, apartments and duplexes throughout the area. A BER cert K32 is simple to book online. Send your full postcode with your details, and we will confirm the earliest suitable time. The same applies if you are looking for a BER cert K32 for a larger or older property; both come from the same local team. Searching for a BER cert Balbriggan Dublin? You have come to the right place.</p>
+      <p>Our SEAI-registered team provides <a class="kw-link" href="https://www.theberman.eu/">BER certs in Balbriggan</a> for houses, apartments and duplexes throughout the area. A BER cert K32 is simple to book online. Send your full postcode with your details, and we will confirm the earliest suitable time. The same applies if you are looking for a BER cert K32 for a larger or older property; both come from the same local team. Searching for a BER cert Balbriggan Dublin? You have come to the right place.</p>
     </div>
-    <nav class="counties towns-grid" aria-label="BER Cert by area in Balbriggan">
-      <a href="#quote" data-town="Bridge Street">BER Cert Bridge Street</a>
-      <a href="#quote" data-town="Dublin Street">BER Cert Dublin Street</a>
-      <a href="#quote" data-town="Balbriggan Harbour">BER Cert Balbriggan Harbour</a>
-      <a href="#quote" data-town="Bremore">BER Cert Bremore</a>
+    <p class="nearby-note">Nearby areas with dedicated BER Cert pages:</p>
+    <nav class="counties towns-grid domain-links" aria-label="Nearby BER Cert areas">
+      <a href="https://www.bercertskerries.ie/">BER Cert Skerries</a>
+      <a href="https://www.bercertrush.ie/">BER Cert Rush</a>
+      <a href="https://www.bercertmalahide.ie/">BER Cert Malahide</a>
+      <a href="https://www.bercertportmarnock.ie/">BER Cert Portmarnock</a>
+      <a href="https://www.bercertdublin17.ie/">BER Cert Dublin 17</a>
 
     </nav>
   </div>

@@ -6,7 +6,9 @@ Reads service, county, district and zone profiles plus domains.json.
 """
 import copy
 import datetime
+import html as html_lib
 import json
+import math
 import pathlib
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -207,6 +209,43 @@ def resolve_copy(c, copy_versions):
     return sub(tpl_copy)
 
 
+def link_keywords(resolved_copy, area):
+    """Add minimal contextual links to https://www.theberman.eu/ on target keywords."""
+    target = "https://www.theberman.eu/"
+    esc_area = html_lib.escape(area)
+
+    def link_first(text, phrase):
+        esc_text = html_lib.escape(text)
+        idx = esc_text.find(phrase)
+        if idx == -1:
+            raise ValueError(f"Keyword phrase {phrase!r} not found in {text!r}")
+        before, after = esc_text[:idx], esc_text[idx + len(phrase):]
+        return f'{before}<a class="kw-link" href="{target}">{phrase}</a>{after}'
+
+    cert_kw = f"BER certificate in {esc_area}" if f"BER certificate in {esc_area}" in html_lib.escape(resolved_copy["hero_lead_1"]) else f"BER cert in {esc_area}"
+    ber_kw = "Building Energy Rating (BER)" if "Building Energy Rating (BER)" in resolved_copy["what_intro"] else "Building Energy Rating"
+    resolved_copy["hero_lead_1_html"] = link_first(resolved_copy["hero_lead_1"], cert_kw)
+    resolved_copy["what_intro_html"] = link_first(resolved_copy["what_intro"], ber_kw)
+    resolved_copy["coverage_intro_html"] = link_first(resolved_copy["coverage_intro"], f"BER certs in {esc_area}")
+
+
+def nearby_domain_links(slug, pages, domains_cfg):
+    """Return 5 nearby (or flagship for Cork) live domain (name, url) pairs for cross-linking."""
+    zone_slugs = [s for s, p in pages.items() if p.get("copy_version") and s != slug and (domains_cfg.get(s) or [])]
+    cur = pages[slug]
+    if slug == "cork-city":
+        picks = [s for s in ("ballsbridge", "blackrock", "dundrum", "ranelagh", "terenure") if s in zone_slugs]
+    else:
+        lat0, lng0 = cur["center"]
+        picks = [
+            s for _, s in sorted(
+                (math.hypot(lat0 - pages[s]["center"][0], lng0 - pages[s]["center"][1]), s)
+                for s in zone_slugs
+            )[:5]
+        ]
+    return [(pages[s]["name"], f"https://{domains_cfg[s][0]}/") for s in picks]
+
+
 def main():
     domains_cfg = json.loads((ROOT / "domains.json").read_text())["counties"]
     service = json.loads((ROOT / "service.json").read_text())
@@ -251,6 +290,9 @@ def main():
         resolved_copy = resolve_copy(c, copy_versions)
         c["page_copy"] = resolved_copy
         if resolved_copy:
+            link_keywords(resolved_copy, c["name"])
+            c["nearby_domains"] = nearby_domain_links(slug, pages, domains_cfg)
+            c["nearby_domains_label"] = "Other Irish BER Cert areas we cover:" if slug == "cork-city" else "Nearby areas with dedicated BER Cert pages:"
             c["local_copy"] = resolved_copy["local_copy"]
             c["landmarks"] = [
                 {**lm, "caption": resolved_copy["landmarks_captions"][idx]}

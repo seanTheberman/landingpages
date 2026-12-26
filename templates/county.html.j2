@@ -74,7 +74,7 @@
       <div>
         <span class="eyebrow">{{ c.county_label }} · {{ c.province }}</span>
         {% if c.page_copy %}<h1>{{ c.page_copy.hero_h1_before }}<em>{{ c.name }}</em>{{ c.page_copy.hero_h1_after }}</h1>
-        <p class="lead">{{ c.page_copy.hero_lead_1 }}</p>
+        <p class="lead">{{ c.page_copy.hero_lead_1_html|safe }}</p>
         <p class="lead">{{ c.page_copy.hero_lead_2 }}</p>
         <ul class="hero-ticks">
           {% for bullet in c.page_copy.hero_bullets %}<li><span class="tick">✓</span>{{ bullet }}</li>
@@ -228,7 +228,7 @@
     <div class="ber-copy">
       <span class="eyebrow">What is a BER?</span>
       {% if c.page_copy %}<h2>{{ c.page_copy.what_h2 }}</h2>
-      <p>{{ c.page_copy.what_intro }}</p>
+      <p>{{ c.page_copy.what_intro_html|safe }}</p>
       <ul>
         {% for item in c.page_copy.what_bullets %}<li>{{ item }}</li>
         {% endfor %}
@@ -347,12 +347,17 @@
     <div class="section-head">
       <span class="eyebrow">Local coverage</span>
       <h2>{{ c.page_copy.coverage_h2 if c.page_copy else c.towns_heading }}</h2>
-      <p>{{ c.page_copy.coverage_intro if c.page_copy else c.towns_intro }}</p>
+      <p>{% if c.page_copy %}{{ c.page_copy.coverage_intro_html|safe }}{% else %}{{ c.towns_intro }}{% endif %}</p>
     </div>
-    <nav class="counties towns-grid" aria-label="BER Cert by area in {{ c.name }}">
-      {% for t in c.all_towns %}<a href="#quote" data-town="{{ t }}">BER Cert {{ t }}</a>
+    {% if c.nearby_domains %}<p class="nearby-note">{{ c.nearby_domains_label }}</p>
+    <nav class="counties towns-grid domain-links" aria-label="Nearby BER Cert areas">
+      {% for name, url in c.nearby_domains %}<a href="{{ url }}">BER Cert {{ name }}</a>
       {% endfor %}
     </nav>
+    {%- else %}<nav class="counties towns-grid" aria-label="BER Cert by area in {{ c.name }}">
+      {% for t in c.all_towns %}<a href="#quote" data-town="{{ t }}">BER Cert {{ t }}</a>
+      {% endfor %}
+    </nav>{% endif %}
   </div>
 </section>
 

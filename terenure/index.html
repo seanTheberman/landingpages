@@ -214,6 +214,11 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 .province a:hover{background:var(--green-l);color:var(--green)}
 .province a.current{background:var(--green);color:#fff;font-weight:700}
 .towns-grid a{font-size:.88rem;font-weight:500}
+.nearby-note{text-align:center;color:var(--muted);font-size:.95rem;margin:-24px auto 18px}
+.counties.domain-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.counties.domain-links a{white-space:nowrap;padding:.7rem 1.15rem;text-align:center;flex:0 1 auto}
+.kw-link{color:var(--green);font-weight:600;text-decoration:underline;text-decoration-color:rgba(10,122,65,.35);text-underline-offset:3px}
+.kw-link:hover{text-decoration-color:var(--green)}
 @media(max-width:960px){.provinces{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.provinces{grid-template-columns:1fr}}
 /* CTA + footer */
@@ -489,7 +494,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
       <div>
         <span class="eyebrow">Terenure · County Dublin</span>
         <h1>Get Your BER Certificate in <em>Terenure</em> Book Online</h1>
-        <p class="lead">Looking for a BER cert in Terenure? Sean &amp; the team are a SEAI-registered, fully insured local team who look after the survey, the paperwork and the publication on the SEAI register. We help homeowners and landlords with sales, rentals, SEAI grants and green mortgages.</p>
+        <p class="lead">Looking for a <a class="kw-link" href="https://www.theberman.eu/">BER cert in Terenure</a>? Sean &amp; the team are a SEAI-registered, fully insured local team who look after the survey, the paperwork and the publication on the SEAI register. We help homeowners and landlords with sales, rentals, SEAI grants and green mortgages.</p>
         <p class="lead">From the first enquiry to the day your certificate lands in your inbox, we keep things simple. We cover every part of Terenure and the surrounding Eircodes D6W and D06. Book a BER assessment in Terenure and we will take it from there.</p>
         <ul class="hero-ticks">
           <li><span class="tick">✓</span>SEAI registered &amp; insured</li>
@@ -639,7 +644,7 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
     <div class="ber-copy">
       <span class="eyebrow">What is a BER?</span>
       <h2>What a BER Certificate Tells You</h2>
-      <p>A Building Energy Rating grades your home from A0, the most efficient, down to G, the least efficient. Certificates issued since 24 May 2026 use this new eight-band A0-G scale. In Ireland, a BER is mandatory when a home is sold or let, and it is also required for many SEAI energy upgrade grants. If you need a building energy rating in Terenure for a sale, a letting or a grant claim, we can take care of it from start to finish.</p>
+      <p>A <a class="kw-link" href="https://www.theberman.eu/">Building Energy Rating</a> grades your home from A0, the most efficient, down to G, the least efficient. Certificates issued since 24 May 2026 use this new eight-band A0-G scale. In Ireland, a BER is mandatory when a home is sold or let, and it is also required for many SEAI energy upgrade grants. If you need a building energy rating in Terenure for a sale, a letting or a grant claim, we can take care of it from start to finish.</p>
       <ul>
         <li>Legally required for sales and lettings</li>
         <li>Stays valid for up to a decade</li>
@@ -754,14 +759,15 @@ footer span.soon{padding:.2rem 0;color:#a9c8b9}
     <div class="section-head">
       <span class="eyebrow">Local coverage</span>
       <h2>Areas Served Across Terenure</h2>
-      <p>Our team provides BER certs in Terenure throughout the area, including its estates, townlands and apartment developments. If you need a BER cert D6W, your postcode is on our rounds, so send your full Eircode with your enquiry. For a BER cert D06 in any part of the locality, book online and we will offer the earliest suitable time. Searching for a BER cert Terenure Dublin? You are in the right place.</p>
+      <p>Our team provides <a class="kw-link" href="https://www.theberman.eu/">BER certs in Terenure</a> throughout the area, including its estates, townlands and apartment developments. If you need a BER cert D6W, your postcode is on our rounds, so send your full Eircode with your enquiry. For a BER cert D06 in any part of the locality, book online and we will offer the earliest suitable time. Searching for a BER cert Terenure Dublin? You are in the right place.</p>
     </div>
-    <nav class="counties towns-grid" aria-label="BER Cert by area in Terenure">
-      <a href="#quote" data-town="Kimmage Road Lower">BER Cert Kimmage Road Lower</a>
-      <a href="#quote" data-town="Bushy Park">BER Cert Bushy Park</a>
-      <a href="#quote" data-town="Terenure Road West">BER Cert Terenure Road West</a>
-      <a href="#quote" data-town="Terenure Road East">BER Cert Terenure Road East</a>
-      <a href="#quote" data-town="Greenlea Road">BER Cert Greenlea Road</a>
+    <p class="nearby-note">Nearby areas with dedicated BER Cert pages:</p>
+    <nav class="counties towns-grid domain-links" aria-label="Nearby BER Cert areas">
+      <a href="https://www.bercertrathgar.ie/">BER Cert Rathgar</a>
+      <a href="https://www.bercerttempleogue.ie/">BER Cert Templeogue</a>
+      <a href="https://www.bercertdublin16.ie/">BER Cert Dublin 16</a>
+      <a href="https://www.bercertchurchtown.ie/">BER Cert Churchtown</a>
+      <a href="https://www.bercertdublin12.ie/">BER Cert Dublin 12</a>
 
     </nav>
   </div>

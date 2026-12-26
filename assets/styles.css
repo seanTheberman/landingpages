@@ -172,6 +172,11 @@ header.nav .container{display:flex;align-items:center;justify-content:space-betw
 .province a:hover{background:var(--green-l);color:var(--green)}
 .province a.current{background:var(--green);color:#fff;font-weight:700}
 .towns-grid a{font-size:.88rem;font-weight:500}
+.nearby-note{text-align:center;color:var(--muted);font-size:.95rem;margin:-24px auto 18px}
+.counties.domain-links{display:flex;flex-wrap:wrap;justify-content:center;gap:12px}
+.counties.domain-links a{white-space:nowrap;padding:.7rem 1.15rem;text-align:center;flex:0 1 auto}
+.kw-link{color:var(--green);font-weight:600;text-decoration:underline;text-decoration-color:rgba(10,122,65,.35);text-underline-offset:3px}
+.kw-link:hover{text-decoration-color:var(--green)}
 @media(max-width:960px){.provinces{grid-template-columns:1fr 1fr}}
 @media(max-width:600px){.provinces{grid-template-columns:1fr}}
 /* CTA + footer */
