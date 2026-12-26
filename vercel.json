@@ -1,52 +1,498 @@
 {
   "cleanUrls": true,
   "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertadamstown.ie"
+        }
+      ],
+      "destination": "https://bercertadamstown.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertartane.ie"
+        }
+      ],
+      "destination": "https://bercertartane.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbalbriggan.ie"
+        }
+      ],
+      "destination": "https://bercertbalbriggan.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertbaldoyle.ie"
+        }
+      ],
+      "destination": "https://bercertbaldoyle.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballinteer.ie"
+        }
+      ],
+      "destination": "https://bercertballinteer.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertballsbridge.ie"
+        }
+      ],
+      "destination": "https://bercertballsbridge.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertblackrock.ie"
+        }
+      ],
+      "destination": "https://bercertblackrock.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertchurchtown.ie"
+        }
+      ],
+      "destination": "https://bercertchurchtown.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcitywest.ie"
+        }
+      ],
+      "destination": "https://bercertcitywest.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclonsilla.ie"
+        }
+      ],
+      "destination": "https://bercertclonsilla.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertclontarf.ie"
+        }
+      ],
+      "destination": "https://bercertclontarf.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertcorkcity.ie"
+        }
+      ],
+      "destination": "https://bercertcorkcity.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdrumcondra.ie"
+        }
+      ],
+      "destination": "https://bercertdrumcondra.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin10.ie"
+        }
+      ],
+      "destination": "https://bercertdublin10.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin11.ie"
+        }
+      ],
+      "destination": "https://bercertdublin11.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin12.ie"
+        }
+      ],
+      "destination": "https://bercertdublin12.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin13.ie"
+        }
+      ],
+      "destination": "https://bercertdublin13.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin14.ie"
+        }
+      ],
+      "destination": "https://bercertdublin14.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin16.ie"
+        }
+      ],
+      "destination": "https://bercertdublin16.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin17.ie"
+        }
+      ],
+      "destination": "https://bercertdublin17.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin18.ie"
+        }
+      ],
+      "destination": "https://bercertdublin18.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin20.ie"
+        }
+      ],
+      "destination": "https://bercertdublin20.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin22.ie"
+        }
+      ],
+      "destination": "https://bercertdublin22.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdublin24.ie"
+        }
+      ],
+      "destination": "https://bercertdublin24.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertdundrum.ie"
+        }
+      ],
+      "destination": "https://bercertdundrum.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertfirhouse.ie"
+        }
+      ],
+      "destination": "https://bercertfirhouse.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertglasnevin.ie"
+        }
+      ],
+      "destination": "https://bercertglasnevin.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerthowth.ie"
+        }
+      ],
+      "destination": "https://bercerthowth.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertknocklyon.ie"
+        }
+      ],
+      "destination": "https://bercertknocklyon.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmalahide.ie"
+        }
+      ],
+      "destination": "https://bercertmalahide.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertmulhuddart.ie"
+        }
+      ],
+      "destination": "https://bercertmulhuddart.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertphibsborough.ie"
+        }
+      ],
+      "destination": "https://bercertphibsborough.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertportmarnock.ie"
+        }
+      ],
+      "destination": "https://bercertportmarnock.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertraheny.ie"
+        }
+      ],
+      "destination": "https://bercertraheny.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertranelagh.ie"
+        }
+      ],
+      "destination": "https://bercertranelagh.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrathgar.ie"
+        }
+      ],
+      "destination": "https://bercertrathgar.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertrush.ie"
+        }
+      ],
+      "destination": "https://bercertrush.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsandyford.ie"
+        }
+      ],
+      "destination": "https://bercertsandyford.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertsantry.ie"
+        }
+      ],
+      "destination": "https://bercertsantry.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertshankill.ie"
+        }
+      ],
+      "destination": "https://bercertshankill.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertskerries.ie"
+        }
+      ],
+      "destination": "https://bercertskerries.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertstillorgan.ie"
+        }
+      ],
+      "destination": "https://bercertstillorgan.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercerttempleogue.ie"
+        }
+      ],
+      "destination": "https://bercerttempleogue.ie/:path*",
+      "permanent": true
+    },
+    {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "www.bercertterenure.ie"
+        }
+      ],
+      "destination": "https://bercertterenure.ie/:path*",
+      "permanent": true
+    }
+  ],
   "rewrites": [
     {
       "source": "/",
       "has": [
         {
           "type": "host",
-          "value": "www.bercertadamstown.ie"
-        }
-      ],
-      "destination": "/adamstown/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertadamstown.ie"
-        }
-      ],
-      "destination": "/seo/adamstown/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertadamstown.ie"
-        }
-      ],
-      "destination": "/seo/adamstown/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertadamstown.ie"
-        }
-      ],
-      "destination": "/seo/adamstown/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertadamstown.ie"
         }
       ],
@@ -81,46 +527,6 @@
         }
       ],
       "destination": "/seo/adamstown/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertartane.ie"
-        }
-      ],
-      "destination": "/artane/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertartane.ie"
-        }
-      ],
-      "destination": "/seo/artane/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertartane.ie"
-        }
-      ],
-      "destination": "/seo/artane/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertartane.ie"
-        }
-      ],
-      "destination": "/seo/artane/llms.txt"
     },
     {
       "source": "/",
@@ -167,46 +573,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertbalbriggan.ie"
-        }
-      ],
-      "destination": "/balbriggan/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertbalbriggan.ie"
-        }
-      ],
-      "destination": "/seo/balbriggan/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertbalbriggan.ie"
-        }
-      ],
-      "destination": "/seo/balbriggan/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertbalbriggan.ie"
-        }
-      ],
-      "destination": "/seo/balbriggan/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertbalbriggan.ie"
         }
       ],
@@ -241,46 +607,6 @@
         }
       ],
       "destination": "/seo/balbriggan/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertbaldoyle.ie"
-        }
-      ],
-      "destination": "/baldoyle/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertbaldoyle.ie"
-        }
-      ],
-      "destination": "/seo/baldoyle/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertbaldoyle.ie"
-        }
-      ],
-      "destination": "/seo/baldoyle/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertbaldoyle.ie"
-        }
-      ],
-      "destination": "/seo/baldoyle/llms.txt"
     },
     {
       "source": "/",
@@ -327,46 +653,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertballinteer.ie"
-        }
-      ],
-      "destination": "/ballinteer/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertballinteer.ie"
-        }
-      ],
-      "destination": "/seo/ballinteer/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertballinteer.ie"
-        }
-      ],
-      "destination": "/seo/ballinteer/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertballinteer.ie"
-        }
-      ],
-      "destination": "/seo/ballinteer/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertballinteer.ie"
         }
       ],
@@ -401,46 +687,6 @@
         }
       ],
       "destination": "/seo/ballinteer/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertballsbridge.ie"
-        }
-      ],
-      "destination": "/ballsbridge/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertballsbridge.ie"
-        }
-      ],
-      "destination": "/seo/ballsbridge/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertballsbridge.ie"
-        }
-      ],
-      "destination": "/seo/ballsbridge/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertballsbridge.ie"
-        }
-      ],
-      "destination": "/seo/ballsbridge/llms.txt"
     },
     {
       "source": "/",
@@ -487,46 +733,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertblackrock.ie"
-        }
-      ],
-      "destination": "/blackrock/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertblackrock.ie"
-        }
-      ],
-      "destination": "/seo/blackrock/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertblackrock.ie"
-        }
-      ],
-      "destination": "/seo/blackrock/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertblackrock.ie"
-        }
-      ],
-      "destination": "/seo/blackrock/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertblackrock.ie"
         }
       ],
@@ -561,46 +767,6 @@
         }
       ],
       "destination": "/seo/blackrock/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertchurchtown.ie"
-        }
-      ],
-      "destination": "/churchtown/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertchurchtown.ie"
-        }
-      ],
-      "destination": "/seo/churchtown/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertchurchtown.ie"
-        }
-      ],
-      "destination": "/seo/churchtown/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertchurchtown.ie"
-        }
-      ],
-      "destination": "/seo/churchtown/llms.txt"
     },
     {
       "source": "/",
@@ -647,46 +813,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertcitywest.ie"
-        }
-      ],
-      "destination": "/citywest/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertcitywest.ie"
-        }
-      ],
-      "destination": "/seo/citywest/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertcitywest.ie"
-        }
-      ],
-      "destination": "/seo/citywest/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertcitywest.ie"
-        }
-      ],
-      "destination": "/seo/citywest/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertcitywest.ie"
         }
       ],
@@ -721,46 +847,6 @@
         }
       ],
       "destination": "/seo/citywest/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertclonsilla.ie"
-        }
-      ],
-      "destination": "/clonsilla/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertclonsilla.ie"
-        }
-      ],
-      "destination": "/seo/clonsilla/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertclonsilla.ie"
-        }
-      ],
-      "destination": "/seo/clonsilla/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertclonsilla.ie"
-        }
-      ],
-      "destination": "/seo/clonsilla/llms.txt"
     },
     {
       "source": "/",
@@ -807,46 +893,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertclontarf.ie"
-        }
-      ],
-      "destination": "/clontarf/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertclontarf.ie"
-        }
-      ],
-      "destination": "/seo/clontarf/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertclontarf.ie"
-        }
-      ],
-      "destination": "/seo/clontarf/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertclontarf.ie"
-        }
-      ],
-      "destination": "/seo/clontarf/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertclontarf.ie"
         }
       ],
@@ -881,46 +927,6 @@
         }
       ],
       "destination": "/seo/clontarf/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertcorkcity.ie"
-        }
-      ],
-      "destination": "/cork-city/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertcorkcity.ie"
-        }
-      ],
-      "destination": "/seo/cork-city/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertcorkcity.ie"
-        }
-      ],
-      "destination": "/seo/cork-city/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertcorkcity.ie"
-        }
-      ],
-      "destination": "/seo/cork-city/llms.txt"
     },
     {
       "source": "/",
@@ -967,46 +973,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertdrumcondra.ie"
-        }
-      ],
-      "destination": "/drumcondra/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdrumcondra.ie"
-        }
-      ],
-      "destination": "/seo/drumcondra/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdrumcondra.ie"
-        }
-      ],
-      "destination": "/seo/drumcondra/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdrumcondra.ie"
-        }
-      ],
-      "destination": "/seo/drumcondra/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertdrumcondra.ie"
         }
       ],
@@ -1041,46 +1007,6 @@
         }
       ],
       "destination": "/seo/drumcondra/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin10.ie"
-        }
-      ],
-      "destination": "/dublin-10/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin10.ie"
-        }
-      ],
-      "destination": "/seo/dublin-10/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin10.ie"
-        }
-      ],
-      "destination": "/seo/dublin-10/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin10.ie"
-        }
-      ],
-      "destination": "/seo/dublin-10/llms.txt"
     },
     {
       "source": "/",
@@ -1127,46 +1053,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertdublin11.ie"
-        }
-      ],
-      "destination": "/dublin-11/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin11.ie"
-        }
-      ],
-      "destination": "/seo/dublin-11/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin11.ie"
-        }
-      ],
-      "destination": "/seo/dublin-11/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin11.ie"
-        }
-      ],
-      "destination": "/seo/dublin-11/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertdublin11.ie"
         }
       ],
@@ -1201,46 +1087,6 @@
         }
       ],
       "destination": "/seo/dublin-11/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin12.ie"
-        }
-      ],
-      "destination": "/dublin-12/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin12.ie"
-        }
-      ],
-      "destination": "/seo/dublin-12/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin12.ie"
-        }
-      ],
-      "destination": "/seo/dublin-12/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin12.ie"
-        }
-      ],
-      "destination": "/seo/dublin-12/llms.txt"
     },
     {
       "source": "/",
@@ -1287,46 +1133,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertdublin13.ie"
-        }
-      ],
-      "destination": "/dublin-13/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin13.ie"
-        }
-      ],
-      "destination": "/seo/dublin-13/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin13.ie"
-        }
-      ],
-      "destination": "/seo/dublin-13/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin13.ie"
-        }
-      ],
-      "destination": "/seo/dublin-13/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertdublin13.ie"
         }
       ],
@@ -1361,46 +1167,6 @@
         }
       ],
       "destination": "/seo/dublin-13/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin14.ie"
-        }
-      ],
-      "destination": "/dublin-14/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin14.ie"
-        }
-      ],
-      "destination": "/seo/dublin-14/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin14.ie"
-        }
-      ],
-      "destination": "/seo/dublin-14/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin14.ie"
-        }
-      ],
-      "destination": "/seo/dublin-14/llms.txt"
     },
     {
       "source": "/",
@@ -1447,46 +1213,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertdublin16.ie"
-        }
-      ],
-      "destination": "/dublin-16/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin16.ie"
-        }
-      ],
-      "destination": "/seo/dublin-16/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin16.ie"
-        }
-      ],
-      "destination": "/seo/dublin-16/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin16.ie"
-        }
-      ],
-      "destination": "/seo/dublin-16/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertdublin16.ie"
         }
       ],
@@ -1521,46 +1247,6 @@
         }
       ],
       "destination": "/seo/dublin-16/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin17.ie"
-        }
-      ],
-      "destination": "/dublin-17/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin17.ie"
-        }
-      ],
-      "destination": "/seo/dublin-17/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin17.ie"
-        }
-      ],
-      "destination": "/seo/dublin-17/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin17.ie"
-        }
-      ],
-      "destination": "/seo/dublin-17/llms.txt"
     },
     {
       "source": "/",
@@ -1607,46 +1293,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertdublin18.ie"
-        }
-      ],
-      "destination": "/dublin-18/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin18.ie"
-        }
-      ],
-      "destination": "/seo/dublin-18/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin18.ie"
-        }
-      ],
-      "destination": "/seo/dublin-18/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin18.ie"
-        }
-      ],
-      "destination": "/seo/dublin-18/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertdublin18.ie"
         }
       ],
@@ -1681,46 +1327,6 @@
         }
       ],
       "destination": "/seo/dublin-18/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin20.ie"
-        }
-      ],
-      "destination": "/dublin-20/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin20.ie"
-        }
-      ],
-      "destination": "/seo/dublin-20/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin20.ie"
-        }
-      ],
-      "destination": "/seo/dublin-20/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin20.ie"
-        }
-      ],
-      "destination": "/seo/dublin-20/llms.txt"
     },
     {
       "source": "/",
@@ -1767,46 +1373,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertdublin22.ie"
-        }
-      ],
-      "destination": "/dublin-22/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin22.ie"
-        }
-      ],
-      "destination": "/seo/dublin-22/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin22.ie"
-        }
-      ],
-      "destination": "/seo/dublin-22/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin22.ie"
-        }
-      ],
-      "destination": "/seo/dublin-22/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertdublin22.ie"
         }
       ],
@@ -1841,46 +1407,6 @@
         }
       ],
       "destination": "/seo/dublin-22/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin24.ie"
-        }
-      ],
-      "destination": "/dublin-24/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin24.ie"
-        }
-      ],
-      "destination": "/seo/dublin-24/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin24.ie"
-        }
-      ],
-      "destination": "/seo/dublin-24/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdublin24.ie"
-        }
-      ],
-      "destination": "/seo/dublin-24/llms.txt"
     },
     {
       "source": "/",
@@ -1927,46 +1453,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertdundrum.ie"
-        }
-      ],
-      "destination": "/dundrum/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdundrum.ie"
-        }
-      ],
-      "destination": "/seo/dundrum/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdundrum.ie"
-        }
-      ],
-      "destination": "/seo/dundrum/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertdundrum.ie"
-        }
-      ],
-      "destination": "/seo/dundrum/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertdundrum.ie"
         }
       ],
@@ -2001,46 +1487,6 @@
         }
       ],
       "destination": "/seo/dundrum/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertfirhouse.ie"
-        }
-      ],
-      "destination": "/firhouse/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertfirhouse.ie"
-        }
-      ],
-      "destination": "/seo/firhouse/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertfirhouse.ie"
-        }
-      ],
-      "destination": "/seo/firhouse/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertfirhouse.ie"
-        }
-      ],
-      "destination": "/seo/firhouse/llms.txt"
     },
     {
       "source": "/",
@@ -2087,46 +1533,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertglasnevin.ie"
-        }
-      ],
-      "destination": "/glasnevin/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertglasnevin.ie"
-        }
-      ],
-      "destination": "/seo/glasnevin/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertglasnevin.ie"
-        }
-      ],
-      "destination": "/seo/glasnevin/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertglasnevin.ie"
-        }
-      ],
-      "destination": "/seo/glasnevin/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertglasnevin.ie"
         }
       ],
@@ -2161,46 +1567,6 @@
         }
       ],
       "destination": "/seo/glasnevin/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercerthowth.ie"
-        }
-      ],
-      "destination": "/howth/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercerthowth.ie"
-        }
-      ],
-      "destination": "/seo/howth/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercerthowth.ie"
-        }
-      ],
-      "destination": "/seo/howth/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercerthowth.ie"
-        }
-      ],
-      "destination": "/seo/howth/llms.txt"
     },
     {
       "source": "/",
@@ -2247,46 +1613,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertknocklyon.ie"
-        }
-      ],
-      "destination": "/knocklyon/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertknocklyon.ie"
-        }
-      ],
-      "destination": "/seo/knocklyon/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertknocklyon.ie"
-        }
-      ],
-      "destination": "/seo/knocklyon/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertknocklyon.ie"
-        }
-      ],
-      "destination": "/seo/knocklyon/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertknocklyon.ie"
         }
       ],
@@ -2321,46 +1647,6 @@
         }
       ],
       "destination": "/seo/knocklyon/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertmalahide.ie"
-        }
-      ],
-      "destination": "/malahide/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertmalahide.ie"
-        }
-      ],
-      "destination": "/seo/malahide/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertmalahide.ie"
-        }
-      ],
-      "destination": "/seo/malahide/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertmalahide.ie"
-        }
-      ],
-      "destination": "/seo/malahide/llms.txt"
     },
     {
       "source": "/",
@@ -2407,46 +1693,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertmulhuddart.ie"
-        }
-      ],
-      "destination": "/mulhuddart/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertmulhuddart.ie"
-        }
-      ],
-      "destination": "/seo/mulhuddart/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertmulhuddart.ie"
-        }
-      ],
-      "destination": "/seo/mulhuddart/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertmulhuddart.ie"
-        }
-      ],
-      "destination": "/seo/mulhuddart/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertmulhuddart.ie"
         }
       ],
@@ -2481,46 +1727,6 @@
         }
       ],
       "destination": "/seo/mulhuddart/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertphibsborough.ie"
-        }
-      ],
-      "destination": "/phibsborough/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertphibsborough.ie"
-        }
-      ],
-      "destination": "/seo/phibsborough/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertphibsborough.ie"
-        }
-      ],
-      "destination": "/seo/phibsborough/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertphibsborough.ie"
-        }
-      ],
-      "destination": "/seo/phibsborough/llms.txt"
     },
     {
       "source": "/",
@@ -2567,46 +1773,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertportmarnock.ie"
-        }
-      ],
-      "destination": "/portmarnock/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertportmarnock.ie"
-        }
-      ],
-      "destination": "/seo/portmarnock/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertportmarnock.ie"
-        }
-      ],
-      "destination": "/seo/portmarnock/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertportmarnock.ie"
-        }
-      ],
-      "destination": "/seo/portmarnock/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertportmarnock.ie"
         }
       ],
@@ -2641,46 +1807,6 @@
         }
       ],
       "destination": "/seo/portmarnock/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertraheny.ie"
-        }
-      ],
-      "destination": "/raheny/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertraheny.ie"
-        }
-      ],
-      "destination": "/seo/raheny/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertraheny.ie"
-        }
-      ],
-      "destination": "/seo/raheny/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertraheny.ie"
-        }
-      ],
-      "destination": "/seo/raheny/llms.txt"
     },
     {
       "source": "/",
@@ -2727,46 +1853,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertranelagh.ie"
-        }
-      ],
-      "destination": "/ranelagh/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertranelagh.ie"
-        }
-      ],
-      "destination": "/seo/ranelagh/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertranelagh.ie"
-        }
-      ],
-      "destination": "/seo/ranelagh/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertranelagh.ie"
-        }
-      ],
-      "destination": "/seo/ranelagh/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertranelagh.ie"
         }
       ],
@@ -2801,46 +1887,6 @@
         }
       ],
       "destination": "/seo/ranelagh/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertrathgar.ie"
-        }
-      ],
-      "destination": "/rathgar/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertrathgar.ie"
-        }
-      ],
-      "destination": "/seo/rathgar/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertrathgar.ie"
-        }
-      ],
-      "destination": "/seo/rathgar/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertrathgar.ie"
-        }
-      ],
-      "destination": "/seo/rathgar/llms.txt"
     },
     {
       "source": "/",
@@ -2887,46 +1933,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertrush.ie"
-        }
-      ],
-      "destination": "/rush/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertrush.ie"
-        }
-      ],
-      "destination": "/seo/rush/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertrush.ie"
-        }
-      ],
-      "destination": "/seo/rush/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertrush.ie"
-        }
-      ],
-      "destination": "/seo/rush/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertrush.ie"
         }
       ],
@@ -2961,46 +1967,6 @@
         }
       ],
       "destination": "/seo/rush/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertsandyford.ie"
-        }
-      ],
-      "destination": "/sandyford/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertsandyford.ie"
-        }
-      ],
-      "destination": "/seo/sandyford/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertsandyford.ie"
-        }
-      ],
-      "destination": "/seo/sandyford/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertsandyford.ie"
-        }
-      ],
-      "destination": "/seo/sandyford/llms.txt"
     },
     {
       "source": "/",
@@ -3047,46 +2013,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertsantry.ie"
-        }
-      ],
-      "destination": "/santry/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertsantry.ie"
-        }
-      ],
-      "destination": "/seo/santry/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertsantry.ie"
-        }
-      ],
-      "destination": "/seo/santry/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertsantry.ie"
-        }
-      ],
-      "destination": "/seo/santry/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertsantry.ie"
         }
       ],
@@ -3121,46 +2047,6 @@
         }
       ],
       "destination": "/seo/santry/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertshankill.ie"
-        }
-      ],
-      "destination": "/shankill/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertshankill.ie"
-        }
-      ],
-      "destination": "/seo/shankill/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertshankill.ie"
-        }
-      ],
-      "destination": "/seo/shankill/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertshankill.ie"
-        }
-      ],
-      "destination": "/seo/shankill/llms.txt"
     },
     {
       "source": "/",
@@ -3207,46 +2093,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercertskerries.ie"
-        }
-      ],
-      "destination": "/skerries/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertskerries.ie"
-        }
-      ],
-      "destination": "/seo/skerries/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertskerries.ie"
-        }
-      ],
-      "destination": "/seo/skerries/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertskerries.ie"
-        }
-      ],
-      "destination": "/seo/skerries/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercertskerries.ie"
         }
       ],
@@ -3281,46 +2127,6 @@
         }
       ],
       "destination": "/seo/skerries/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertstillorgan.ie"
-        }
-      ],
-      "destination": "/stillorgan/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertstillorgan.ie"
-        }
-      ],
-      "destination": "/seo/stillorgan/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertstillorgan.ie"
-        }
-      ],
-      "destination": "/seo/stillorgan/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertstillorgan.ie"
-        }
-      ],
-      "destination": "/seo/stillorgan/llms.txt"
     },
     {
       "source": "/",
@@ -3367,46 +2173,6 @@
       "has": [
         {
           "type": "host",
-          "value": "www.bercerttempleogue.ie"
-        }
-      ],
-      "destination": "/templeogue/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercerttempleogue.ie"
-        }
-      ],
-      "destination": "/seo/templeogue/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercerttempleogue.ie"
-        }
-      ],
-      "destination": "/seo/templeogue/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercerttempleogue.ie"
-        }
-      ],
-      "destination": "/seo/templeogue/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
           "value": "bercerttempleogue.ie"
         }
       ],
@@ -3441,46 +2207,6 @@
         }
       ],
       "destination": "/seo/templeogue/llms.txt"
-    },
-    {
-      "source": "/",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertterenure.ie"
-        }
-      ],
-      "destination": "/terenure/"
-    },
-    {
-      "source": "/robots.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertterenure.ie"
-        }
-      ],
-      "destination": "/seo/terenure/robots.txt"
-    },
-    {
-      "source": "/sitemap.xml",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertterenure.ie"
-        }
-      ],
-      "destination": "/seo/terenure/sitemap.xml"
-    },
-    {
-      "source": "/llms.txt",
-      "has": [
-        {
-          "type": "host",
-          "value": "www.bercertterenure.ie"
-        }
-      ],
-      "destination": "/seo/terenure/llms.txt"
     },
     {
       "source": "/",

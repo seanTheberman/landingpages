@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertadamstown.ie/sitemap.xml
+Sitemap: https://bercertadamstown.ie/sitemap.xml

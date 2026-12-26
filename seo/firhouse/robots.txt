@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertfirhouse.ie/sitemap.xml
+Sitemap: https://bercertfirhouse.ie/sitemap.xml

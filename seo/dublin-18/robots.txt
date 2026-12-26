@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertdublin18.ie/sitemap.xml
+Sitemap: https://bercertdublin18.ie/sitemap.xml

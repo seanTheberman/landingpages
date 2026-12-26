@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertclontarf.ie/sitemap.xml
+Sitemap: https://bercertclontarf.ie/sitemap.xml

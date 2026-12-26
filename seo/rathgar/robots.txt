@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertrathgar.ie/sitemap.xml
+Sitemap: https://bercertrathgar.ie/sitemap.xml

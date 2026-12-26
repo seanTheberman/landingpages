@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertknocklyon.ie/sitemap.xml
+Sitemap: https://bercertknocklyon.ie/sitemap.xml

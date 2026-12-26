@@ -375,7 +375,8 @@ def main():
         '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n</urlset>\n')
     (ROOT / "seo" / "home" / "llms.txt").write_text("# BER Cert Ireland\n\n> Local BER landing pages by area. Each domain serves one zone.\n")
 
-    # Vercel: each domain serves its page folder at "/".
+    # Vercel: redirect www. aliases to root domain, and serve each domain's page folder at "/".
+    redirects = []
     rewrites = []
     host_map = {}
 
@@ -388,11 +389,21 @@ def main():
     for slug, hosts in domains_cfg.items():
         if slug not in pages:
             raise SystemExit(f"domains.json maps to '{slug}' but no such page exists")
+        if len(hosts) > 1:
+            primary = hosts[0]
+            for alias in hosts[1:]:
+                redirects.append({
+                    "source": "/:path*",
+                    "has": [{"type": "host", "value": alias}],
+                    "destination": f"https://{primary}/:path*",
+                    "permanent": True,
+                })
         for host in hosts:
             if host in host_map:
                 raise SystemExit(f"{host} already maps to {host_map[host]}")
             host_map[host] = slug
-            host_routes(slug, host)
+        if hosts:
+            host_routes(slug, hosts[0])
     # Any other domain containing the page name opens it, e.g. bercertdublin10.ie -> /dublin-10/.
     # Longest keys first so "dublin10" wins over "dublin1" and "dublin".
     keys = sorted(((slug.replace("-", ""), slug) for slug in pages), key=lambda k: -len(k[0]))
@@ -402,9 +413,9 @@ def main():
     rewrites.append({"source": "/", "destination": "/home/"})
     for f in ("robots.txt", "sitemap.xml", "llms.txt"):
         rewrites.append({"source": f"/{f}", "destination": f"/seo/home/{f}"})
-    vercel = {"cleanUrls": True, "trailingSlash": True, "rewrites": rewrites}
+    vercel = {"cleanUrls": True, "trailingSlash": True, "redirects": redirects, "rewrites": rewrites}
     (ROOT / "vercel.json").write_text(json.dumps(vercel, indent=2) + "\n")
-    print("wrote vercel.json with", len(rewrites) - 1, "host rewrites")
+    print("wrote vercel.json with", len(redirects), "redirects and", len(rewrites) - 1, "host rewrites")
 
     # Fallback home page (preview URLs / unmapped domains).
     links = "\n".join(f'      <li><a href="/{s}/">BER Cert {c["name"]}</a></li>' for s, c in pages.items())

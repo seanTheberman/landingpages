@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertglasnevin.ie/sitemap.xml
+Sitemap: https://bercertglasnevin.ie/sitemap.xml

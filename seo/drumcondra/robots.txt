@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertdrumcondra.ie/sitemap.xml
+Sitemap: https://bercertdrumcondra.ie/sitemap.xml

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertmalahide.ie/sitemap.xml
+Sitemap: https://bercertmalahide.ie/sitemap.xml

@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertartane.ie/sitemap.xml
+Sitemap: https://bercertartane.ie/sitemap.xml

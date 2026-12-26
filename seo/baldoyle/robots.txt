@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertbaldoyle.ie/sitemap.xml
+Sitemap: https://bercertbaldoyle.ie/sitemap.xml

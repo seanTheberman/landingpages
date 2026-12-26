@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.bercertskerries.ie/sitemap.xml
+Sitemap: https://bercertskerries.ie/sitemap.xml
