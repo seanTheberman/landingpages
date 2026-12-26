@@ -10,6 +10,7 @@ import html as html_lib
 import json
 import math
 import pathlib
+import random
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -209,10 +210,11 @@ def resolve_copy(c, copy_versions):
     return sub(tpl_copy)
 
 
-def link_keywords(resolved_copy, area):
-    """Add minimal contextual links to https://www.theberman.eu/ on target keywords."""
+def link_keywords(slug, resolved_copy, area):
+    """Randomly pick 5-7 distinct keyword anchors to https://www.theberman.eu/ per domain."""
     target = "https://www.theberman.eu/"
     esc_area = html_lib.escape(area)
+    rng = random.Random(f"kw:{slug}:20261226")
 
     def link_first(text, phrase):
         esc_text = html_lib.escape(text)
@@ -225,31 +227,80 @@ def link_keywords(resolved_copy, area):
     cert_kw = f"BER certificate in {esc_area}" if f"BER certificate in {esc_area}" in html_lib.escape(resolved_copy["hero_lead_1"]) else f"BER cert in {esc_area}"
     ber_kw = "Building Energy Rating (BER)" if "Building Energy Rating (BER)" in resolved_copy["what_intro"] else "Building Energy Rating"
     price_kw = f"BER cert cost in {esc_area}" if f"BER cert cost in {esc_area}" in html_lib.escape(resolved_copy["pricing_intro"]) else f"BER cert price in {esc_area}"
-    resolved_copy["hero_lead_1_html"] = link_first(resolved_copy["hero_lead_1"], cert_kw)
-    resolved_copy["what_intro_html"] = link_first(resolved_copy["what_intro"], ber_kw)
-    resolved_copy["pricing_intro_html"] = link_first(resolved_copy["pricing_intro"], price_kw)
-    resolved_copy["coverage_intro_html"] = link_first(resolved_copy["coverage_intro"], f"BER certs in {esc_area}")
+    seai_idx = 0 if "official SEAI register" in resolved_copy["why_cards"][0]["p"] else 1
+    seai_kw = "official SEAI register" if "official SEAI register" in resolved_copy["why_cards"][seai_idx]["p"] else "SEAI-registered"
+    grant_kw = rng.choice(["SEAI Better Energy Homes", "One Stop Shop", "green mortgage"])
+    faq0_kw = f"BER cert cost in {esc_area}" if price_kw == f"BER cert price in {esc_area}" else f"BER cert price in {esc_area}"
+
+    visible_slots = [
+        ("hero_lead_1", cert_kw),
+        ("hero_lead_2", f"BER assessment in {esc_area}"),
+        ("step_3", "BER Certificate and Advisory Report"),
+        ("what_intro", ber_kw),
+        ("pricing_intro", price_kw),
+        ("why_seai", seai_kw),
+        ("why_grant", grant_kw),
+        ("coverage_intro", f"BER certs in {esc_area}"),
+    ]
+    faq_slots = [
+        ("faq_0", faq0_kw),
+        ("faq_1", f"BER cert for selling in {esc_area}"),
+        ("faq_2", f"BER cert for renting in {esc_area}"),
+        ("faq_3", f"BER cert for SEAI grant in {esc_area}"),
+    ]
+    total = rng.choice([5, 6, 7])
+    n_faq = rng.randint(1, min(3, total - 3))
+    n_vis = total - n_faq
+    chosen = dict(rng.sample(visible_slots, n_vis) + rng.sample(faq_slots, n_faq))
+
+    for field in ("hero_lead_1", "hero_lead_2", "what_intro", "pricing_intro", "coverage_intro"):
+        resolved_copy[f"{field}_html"] = link_first(resolved_copy[field], chosen[field]) if field in chosen else html_lib.escape(resolved_copy[field])
     for i, step in enumerate(resolved_copy["steps"]):
-        step["p_html"] = link_first(step["p"], "BER Certificate and Advisory Report") if i == 3 else html_lib.escape(step["p"])
+        step["p_html"] = link_first(step["p"], chosen["step_3"]) if (i == 3 and "step_3" in chosen) else html_lib.escape(step["p"])
     for i, card in enumerate(resolved_copy["why_cards"]):
-        card["p_html"] = link_first(card["p"], "SEAI Better Energy Homes") if i == 4 else html_lib.escape(card["p"])
+        if i == seai_idx and "why_seai" in chosen:
+            card["p_html"] = link_first(card["p"], chosen["why_seai"])
+        elif i == 4 and "why_grant" in chosen:
+            card["p_html"] = link_first(card["p"], chosen["why_grant"])
+        else:
+            card["p_html"] = html_lib.escape(card["p"])
+    resolved_copy["faqs_html"] = [
+        (q, link_first(a, chosen[f"faq_{i}"]) if f"faq_{i}" in chosen else html_lib.escape(a))
+        for i, (q, a) in enumerate(resolved_copy["faqs"])
+    ]
 
 
-def nearby_domain_links(slug, pages, domains_cfg):
-    """Return 5 nearby (or flagship for Cork) live domain (name, url) pairs for cross-linking."""
-    zone_slugs = [s for s, p in pages.items() if p.get("copy_version") and s != slug and (domains_cfg.get(s) or [])]
-    cur = pages[slug]
-    if slug == "cork-city":
-        picks = [s for s in ("ballsbridge", "blackrock", "dundrum", "ranelagh", "terenure") if s in zone_slugs]
-    else:
-        lat0, lng0 = cur["center"]
-        picks = [
-            s for _, s in sorted(
-                (math.hypot(lat0 - pages[s]["center"][0], lng0 - pages[s]["center"][1]), s)
-                for s in zone_slugs
-            )[:5]
-        ]
-    return [(pages[s]["name"], f"https://{domains_cfg[s][0]}/") for s in picks]
+def build_domain_link_map(pages, domains_cfg):
+    """Assign each zone 4-5 varied domain links (mix of nearby & wider areas) with balanced inbound links."""
+    zone_slugs = sorted(s for s, p in pages.items() if p.get("copy_version") and (domains_cfg.get(s) or []))
+    rng = random.Random(20261226)
+    inbound = {s: 0 for s in zone_slugs}
+    order = list(zone_slugs)
+    rng.shuffle(order)
+    result = {}
+
+    for idx, slug in enumerate(order):
+        k = 4 if idx % 2 == 0 else 5
+        lat0, lng0 = pages[slug]["center"]
+        by_dist = sorted(
+            (s for s in zone_slugs if s != slug),
+            key=lambda s: math.hypot(lat0 - pages[s]["center"][0], lng0 - pages[s]["center"][1]),
+        )
+        near_pool = by_dist[:10] if slug != "cork-city" else by_dist
+        wide_pool = [s for s in by_dist if s not in near_pool]
+
+        # Prioritize under-linked domains + randomized selection so every domain differs and none are orphaned.
+        n_near = 3 if (slug != "cork-city" and k == 5) else (2 if slug != "cork-city" else k)
+        near_ranked = sorted(near_pool, key=lambda s: (inbound[s], rng.random()))
+        picks = near_ranked[:n_near]
+        rem_pool = [s for s in (wide_pool or by_dist) if s not in picks]
+        wide_ranked = sorted(rem_pool, key=lambda s: (inbound[s], rng.random()))
+        picks.extend(wide_ranked[: k - len(picks)])
+        rng.shuffle(picks)
+        for p in picks:
+            inbound[p] += 1
+        result[slug] = [(pages[s]["name"], f"https://{domains_cfg[s][0]}/") for s in picks]
+    return result
 
 
 def main():
@@ -288,6 +339,7 @@ def main():
     env = Environment(loader=FileSystemLoader(ROOT / "templates"), autoescape=select_autoescape(["j2", "html"]))
     tpl = env.get_template("county.html.j2")
     year = datetime.date.today().year
+    domain_links_map = build_domain_link_map(pages, domains_cfg)
 
     for slug, c in pages.items():
         c.setdefault("boundary_slug", slug)
@@ -296,9 +348,10 @@ def main():
         resolved_copy = resolve_copy(c, copy_versions)
         c["page_copy"] = resolved_copy
         if resolved_copy:
-            link_keywords(resolved_copy, c["name"])
-            c["nearby_domains"] = nearby_domain_links(slug, pages, domains_cfg)
-            c["nearby_domains_label"] = "Other Irish BER Cert areas we cover:" if slug == "cork-city" else "Nearby areas with dedicated BER Cert pages:"
+            link_keywords(slug, resolved_copy, c["name"])
+            c["nearby_domains"] = domain_links_map[slug]
+            has_cork = any(name == "Cork City" for name, _ in c["nearby_domains"])
+            c["nearby_domains_label"] = "Other Irish BER Cert areas we cover:" if (slug == "cork-city" or has_cork) else "Explore other Dublin BER Cert areas:"
             c["local_copy"] = resolved_copy["local_copy"]
             c["landmarks"] = [
                 {**lm, "caption": resolved_copy["landmarks_captions"][idx]}

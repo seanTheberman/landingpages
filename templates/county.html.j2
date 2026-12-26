@@ -75,7 +75,7 @@
         <span class="eyebrow">{{ c.county_label }} · {{ c.province }}</span>
         {% if c.page_copy %}<h1>{{ c.page_copy.hero_h1_before }}<em>{{ c.name }}</em>{{ c.page_copy.hero_h1_after }}</h1>
         <p class="lead">{{ c.page_copy.hero_lead_1_html|safe }}</p>
-        <p class="lead">{{ c.page_copy.hero_lead_2 }}</p>
+        <p class="lead">{{ c.page_copy.hero_lead_2_html|safe }}</p>
         <ul class="hero-ticks">
           {% for bullet in c.page_copy.hero_bullets %}<li><span class="tick">✓</span>{{ bullet }}</li>
           {% endfor %}
@@ -336,8 +336,9 @@
       <h2>{{ c.page_copy.faq_h2 if c.page_copy else ('Frequently Asked Questions about BER Certs in ' ~ c.name) }}</h2>
     </div>
     <div class="faq">
-      {% for q, a in faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>
-      {% endfor %}
+      {% if c.page_copy %}{% for q, a_html in c.page_copy.faqs_html %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a_html|safe }}</p></details>
+      {% endfor %}{% else %}{% for q, a in faqs %}<details{% if loop.first %} open{% endif %}><summary>{{ q }}</summary><p>{{ a }}</p></details>
+      {% endfor %}{% endif %}
     </div>
   </div>
 </section>
