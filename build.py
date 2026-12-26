@@ -289,7 +289,7 @@ def main():
                 '<?xml version="1.0" encoding="UTF-8"?>\n'
                 '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
                 f"  <url><loc>{canonical}</loc><lastmod>{lastmod}</lastmod>"
-                "<changefreq>monthly</changefreq><priority>1.0</priority></url>\n</urlset>\n")
+                "<changefreq>daily</changefreq><priority>1.0</priority></url>\n</urlset>\n")
             areas = ", ".join(c["all_towns"][:8])
             eircodes = " and ".join(e[0] for e in c["eircodes"])
             (seo / "llms.txt").write_text(f"""# BER Cert {c['name']}
