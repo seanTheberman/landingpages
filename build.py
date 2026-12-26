@@ -224,9 +224,15 @@ def link_keywords(resolved_copy, area):
 
     cert_kw = f"BER certificate in {esc_area}" if f"BER certificate in {esc_area}" in html_lib.escape(resolved_copy["hero_lead_1"]) else f"BER cert in {esc_area}"
     ber_kw = "Building Energy Rating (BER)" if "Building Energy Rating (BER)" in resolved_copy["what_intro"] else "Building Energy Rating"
+    price_kw = f"BER cert cost in {esc_area}" if f"BER cert cost in {esc_area}" in html_lib.escape(resolved_copy["pricing_intro"]) else f"BER cert price in {esc_area}"
     resolved_copy["hero_lead_1_html"] = link_first(resolved_copy["hero_lead_1"], cert_kw)
     resolved_copy["what_intro_html"] = link_first(resolved_copy["what_intro"], ber_kw)
+    resolved_copy["pricing_intro_html"] = link_first(resolved_copy["pricing_intro"], price_kw)
     resolved_copy["coverage_intro_html"] = link_first(resolved_copy["coverage_intro"], f"BER certs in {esc_area}")
+    for i, step in enumerate(resolved_copy["steps"]):
+        step["p_html"] = link_first(step["p"], "BER Certificate and Advisory Report") if i == 3 else html_lib.escape(step["p"])
+    for i, card in enumerate(resolved_copy["why_cards"]):
+        card["p_html"] = link_first(card["p"], "SEAI Better Energy Homes") if i == 4 else html_lib.escape(card["p"])
 
 
 def nearby_domain_links(slug, pages, domains_cfg):

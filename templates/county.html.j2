@@ -214,7 +214,7 @@
       <h2>{{ c.page_copy.how_h2 if c.page_copy else ('Your ' ~ c.name ~ ' BER Cert in 4 Simple Steps') }}</h2>
     </div>
     <div class="steps">
-      {% if c.page_copy %}{% for step in c.page_copy.steps %}<div class="step"><h3>{{ step.h }}</h3><p>{{ step.p }}</p></div>
+      {% if c.page_copy %}{% for step in c.page_copy.steps %}<div class="step"><h3>{{ step.h }}</h3><p>{{ step.p_html|safe }}</p></div>
       {% endfor %}{% else %}<div class="step"><h3>Send us your details</h3><p>Tell us your property type and location in {{ c.name }}. You get an estimated price instantly, with no hidden fees. We confirm the final price before booking.</p></div>
       <div class="step"><h3>Pick a time</h3><p>Choose any day from Monday to Sunday, at a time that suits you. Usually within 2-3 days.</p></div>
       <div class="step"><h3>Home survey</h3><p>Your assessor visits your home for 1-2 hours to inspect insulation, windows, heating and ventilation.</p></div>
@@ -257,7 +257,7 @@
     <div class="section-head">
       <span class="eyebrow">Transparent pricing</span>
       <h2>{{ c.page_copy.pricing_h2 if c.page_copy else ('BER Cert Prices in ' ~ c.name) }}</h2>
-      <p>{% if c.page_copy %}{{ c.page_copy.pricing_intro }}{% else %}<strong>All prices are estimates</strong> including VAT and SEAI publication. Every home is different, so your exact price is always confirmed with you before booking. No surprises, no hidden fees. {{ c.pricing_note }}{% endif %}</p>
+      <p>{% if c.page_copy %}{{ c.page_copy.pricing_intro_html|safe }}{% else %}<strong>All prices are estimates</strong> including VAT and SEAI publication. Every home is different, so your exact price is always confirmed with you before booking. No surprises, no hidden fees. {{ c.pricing_note }}{% endif %}</p>
     </div>
     <div class="pricing">
       <div class="plan">
@@ -293,7 +293,7 @@
       <h2>{{ c.page_copy.why_h2 if c.page_copy else ('Sean & the team, your local ' ~ c.name ~ ' BER assessors') }}</h2>
     </div>
     <div class="why">
-      {% if c.page_copy %}{% for card in c.page_copy.why_cards %}<div class="why-card"><div class="ic">{{ icon(card.icon, 24, "#0b8a4a") }}</div><h3>{{ card.h }}</h3><p>{{ card.p }}</p></div>
+      {% if c.page_copy %}{% for card in c.page_copy.why_cards %}<div class="why-card"><div class="ic">{{ icon(card.icon, 24, "#0b8a4a") }}</div><h3>{{ card.h }}</h3><p>{{ card.p_html|safe }}</p></div>
       {% endfor %}{% else %}<div class="why-card"><div class="ic">{{ icon("pin", 24, "#0b8a4a") }}</div><h3>Truly local</h3><p>{{ c.why_local }}</p></div>
       <div class="why-card"><div class="ic">{{ icon("check", 24, "#0b8a4a") }}</div><h3>SEAI registered</h3><p>Every assessor on the team is registered with the Sustainable Energy Authority of Ireland and fully insured, so your cert is always valid and accepted.</p></div>
       <div class="why-card"><div class="ic">{{ icon("bolt", 24, "#0b8a4a") }}</div><h3>Fast turnaround</h3><p>Most {{ c.name }} BER Certs are published within an estimated 48 hours, ideal when your sale or letting is on a deadline.</p></div>
